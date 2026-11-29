@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScan": "2026-11-24T16:45:26.564Z",
+  "lastScan": "2026-11-29T22:48:18.686Z",
   "sourcesScanned": 340,
   "opportunities": [
     {
@@ -4825,6 +4825,45 @@
           "type": "Official transformation and staffing signal",
           "detail": "TUI Group’un resmî ilânı, çok yıllı ACE dönüşümü kapsamında beş TUI havayolu için Crew Roster Optimisation projesinin gereksinimlerden hedef süreç/sistem tasarımına, test, rollout ve eğitime kadar uçtan uca uygulama aşamalarını kapsadığını; başvuruların 9 Aralık 2026’da kapandığını belirtir.",
           "sourceUrl": "https://careers.tuigroup.com/en/job/luton/crew-roster-optimisation-sme/2937/37352982784"
+        }
+      ]
+    },
+    {
+      "id": "mena-airline-jordan-aoc-preoperational-technology-readiness-2026",
+      "title": "MENA Airline – AOC Sertifikasyonu ve Operasyonel Teknoloji Hazırlığı",
+      "organization": "MENA Airline",
+      "country": "Ürdün",
+      "category": "Startup / PSS, IBE ve DCS hazırlığı",
+      "publishedDate": "2026-10",
+      "deadline": null,
+      "detectedAt": "2026-11-29T22:48:18.686Z",
+      "relevance": "Medium",
+      "summary": "MENA Airline’ın resmî yatırımcı merkezi, Ürdün Sivil Havacılık Düzenleme Komisyonu (CARC) tarafından Preliminary Economic Operating Licence (PEOL) verildiğini; şirketin AOC sertifikasyonu ve operasyonel hazırlık aşamasına geçtiğini doğruluyor. Şirket ticari uçuş işletmiyor; planlanan ATR 72-600 filosu ve gelecekteki operasyonları sertifikasyon, finansman ve ticari düzenlemelere bağlı. Resmî kaynak teknoloji etkin kurumsal altyapı ve gelecekteki havayolu operasyonları için hazırlık yürütüldüğünü belirtiyor; satın alma/RFP takvimi ile mevcut sağlayıcılar açıklanmadı.",
+      "products": [
+        "Crane PAX - Passenger Service System",
+        "Crane IBE - Internet Booking Engine",
+        "Crane DCS - Departure Control System"
+      ],
+      "sourceName": "MENA Airline Resmî Yatırımcı Merkezi",
+      "url": "https://investors.menaairline.com/media/updates/independent-business-evaluation-process-progressing",
+      "official": true,
+      "status": "AOC sertifikasyonu / pre-operational",
+      "procurementType": "Startup operasyon ve teknoloji hazırlığı",
+      "commercialPriority": "P2",
+      "recommendation": "Pursue",
+      "incumbent": null,
+      "incumbentPss": "Unknown",
+      "incumbentDcs": "Unknown",
+      "incumbentConfidence": "Unknown",
+      "contractEndBasis": "Uygulanamaz; yeni ve faaliyete geçmemiş havayolu.",
+      "renewalSignal": "CARC PEOL sonrası AOC sertifikasyonu ile operasyonel hazırlığa geçildiği ve ticari uçuşun ancak sertifikasyon ile operasyonel hazırlık tamamlanınca başlayacağı resmî olarak yayımlandı.",
+      "qualificationNotes": "AOC hazırlığı ve başlangıç filosu doğrulanmıştır; ancak PSS, IBE veya DCS için RFP/RFI/EOI, bütçe, tedarik takvimi ve karar vericiler açıklanmamıştır. İlk temas, başlangıç operasyonu için PSS, dijital satış ve havalimanı süreçlerinin mimarisini doğrulamaya odaklanmalıdır.",
+      "futureRationale": "Ticari uçuşa başlamamış bir taşıyıcının AOC ve operasyonel hazırlık aşamasına girmesi, ilk PSS, IBE ve DCS kurulumları için geleceğe dönük, belgelenmiş ihtiyaç sinyalidir.",
+      "evidence": [
+        {
+          "date": "2026-10",
+          "statement": "MENA Airline, CARC’den PEOL aldığını, AOC sertifikasyonu ve ilişkili operasyonel hazırlık faaliyetlerine ilerlediğini; henüz ticari uçuş işletmediğini resmî yatırımcı duyurusunda bildiriyor.",
+          "url": "https://investors.menaairline.com/media/updates/independent-business-evaluation-process-progressing"
         }
       ]
     }
