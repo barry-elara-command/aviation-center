@@ -4787,6 +4787,46 @@
           "url": "https://procurement.rj.com/"
         }
       ]
+    },
+    {
+      "id": "tui-airline-advanced-crew-ecosystem-roster-optimisation-2026",
+      "title": "TUI Airline – Advanced Crew Ecosystem (ACE) ve Crew Roster Optimisation",
+      "organization": "TUI Airline (beş TUI havayolu)",
+      "country": "Birleşik Krallık / Avrupa",
+      "category": "Crew Management / Operations",
+      "publishedDate": null,
+      "deadline": "2026-12-09",
+      "detectedAt": "2026-11-29T20:42:55.697Z",
+      "relevance": "Medium",
+      "summary": "TUI’nin resmî kariyer duyurusu, beş TUI havayolunu kapsayan Advanced Crew Ecosystem (ACE) dönüşümü içinde çok yıllı Crew Roster Optimisation projesinin yürütüldüğünü doğruluyor. Duyuru; gereksinim kapsamı, mevcut ve hedef süreç/sistem tasarımı, sistem tasarımı, test, dokümantasyon, rollout ve eğitim aşamalarını açıkça sayıyor. Tedarik yöntemi, mevcut sağlayıcı ve sözleşme takvimi açıklanmadı.",
+      "products": [
+        "Crane CREW - Crew Management",
+        "Crane OCC - Operations Control Center",
+        "Crane BPI - Business Performance Index"
+      ],
+      "sourceName": "TUI Group resmî kariyer sayfası",
+      "url": "https://careers.tuigroup.com/en/job/luton/crew-roster-optimisation-sme/2937/37352982784",
+      "official": true,
+      "status": "Pre-RFP / implementation hazırlığı",
+      "procurementType": "Crew roster optimisation ve crew ecosystem dönüşümü",
+      "commercialPriority": "P2",
+      "recommendation": "Pursue",
+      "incumbent": "Kamuya açıklanmadı; ilanda Jeppesen deneyimi tercih nedeni olarak belirtiliyor, ancak seçilmiş veya mevcut sağlayıcı teyidi değildir.",
+      "incumbentPss": "Unknown",
+      "incumbentDcs": "Unknown",
+      "incumbentConfidence": "Unknown",
+      "contractEndBasis": "Unknown",
+      "renewalSignal": "Çok yıllı ACE dönüşümü kapsamında yeni crew roster optimisation sistem tasarımı, test ve rollout hazırlığı resmî olarak doğrulandı.",
+      "qualificationNotes": "Resmî ilan geleceğe dönük sistem dönüşümünü doğrular; ancak RFP/RFI/EOI, sağlayıcı seçimi, sözleşme bitişi, bütçe ve uygulama tarihi yayımlanmamıştır. Bu nedenle doğrudan ihale değil, erken aşama çözümleme ve uygulama hazırlığı fırsatı olarak izlenmelidir.",
+      "futureRationale": "TUI’nin beş havayolusuna yayılan çok yıllı ACE dönüşümünde crew roster optimisation için gereksinim, hedef süreç/sistem tasarımı, test ve rollout aşamalarının planlanması; Crane Crew ve OCC için belgelenmiş geleceğe dönük bir sistem değişikliği sinyalidir.",
+      "evidence": [
+        {
+          "date": "2026-12-09",
+          "type": "Official transformation and staffing signal",
+          "detail": "TUI Group’un resmî ilânı, çok yıllı ACE dönüşümü kapsamında beş TUI havayolu için Crew Roster Optimisation projesinin gereksinimlerden hedef süreç/sistem tasarımına, test, rollout ve eğitime kadar uçtan uca uygulama aşamalarını kapsadığını; başvuruların 9 Aralık 2026’da kapandığını belirtir.",
+          "sourceUrl": "https://careers.tuigroup.com/en/job/luton/crew-roster-optimisation-sme/2937/37352982784"
+        }
+      ]
     }
   ]
 }
