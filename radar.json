@@ -275,6 +275,87 @@
           "url": "https://karryon.com.au/industry-news/airline/cherrie-aviation-crews-2027/"
         }
       ]
+    },
+    {
+      "id": "namibia-air-national-airline-launch-2027",
+      "title": "Namibia Air ulusal havayolu kuruluşu",
+      "organization": "Namibia Air",
+      "country": "Namibya",
+      "category": "Startup / national airline relaunch",
+      "publishedDate": null,
+      "deadline": null,
+      "detectedAt": "2026-12-06T10:47:51.617Z",
+      "relevance": "Medium",
+      "summary": "Namibya Ulaştırma Bakanlığı, yeni ulusal havayolunun planlanan lansmanını uçak tedarikindeki gecikmeler nedeniyle Aralık 2026'dan Haziran 2027'ye erteledi. Uçak teslimatı AOC sürecinin tamamlanması ve ticari operasyonların başlaması için ön koşul.",
+      "products": [
+        "Crane PAX",
+        "Crane IBE",
+        "Crane DCS",
+        "Crane WB"
+      ],
+      "sourceName": "The Namibian; Bakanlık açıklaması",
+      "url": "https://www.namibian.com.na/namibia-air-launch-postponed-to-june-2027/",
+      "official": false,
+      "status": "Pre-launch",
+      "procurementType": "Startup sales opportunity",
+      "commercialPriority": "P2",
+      "recommendation": "Qualify",
+      "incumbent": null,
+      "incumbentPss": null,
+      "incumbentDcs": null,
+      "contractEndBasis": "Bilinmiyor",
+      "renewalSignal": "Bağımsız teknoloji tedarikçisi veya ihale açıklanmadı.",
+      "futureRationale": "Planlanan yolcu uçuşları rezervasyon, satış, check-in ve ağırlık denge sistemleri için potansiyel talep doğurabilir; tedarik modeli, ortaklık ve sistem seçimleri teyit edilmelidir.",
+      "evidence": [
+        {
+          "date": "2026-11-27",
+          "statement": "Bakanlık, uçak temini gecikmesi ve AOC ön koşulları nedeniyle Haziran 2027 lansman hedefini açıkladı.",
+          "url": "https://www.namibian.com.na/namibia-air-launch-postponed-to-june-2027/"
+        }
+      ]
+    },
+    {
+      "id": "mena-airline-jordan-pre-operational-aoc",
+      "title": "MENA Airline Ürdün havayolu kuruluşu",
+      "organization": "MENA Airline",
+      "country": "Ürdün",
+      "category": "Startup airline / Passenger operations",
+      "publishedDate": null,
+      "deadline": null,
+      "detectedAt": "2026-12-06T10:47:51.617Z",
+      "relevance": "Medium",
+      "summary": "MENA Airline, Ürdün sivil havacılık otoritesinden ön ekonomik işletme lisansı aldığını ve AOC sertifikasyon aşamasına geçtiğini açıkladı. Şirket ticari uçuş yapmadığını belirtiyor; lansman tarihi ve filo taahhüdü açıklanmadı.",
+      "products": [
+        "Crane PAX",
+        "Crane IBE",
+        "Crane DCS",
+        "Crane WB"
+      ],
+      "sourceName": "MENA Airline resmî yatırımcı açıklamaları",
+      "url": "https://investors.menaairline.com/corporate-fact-sheet",
+      "official": true,
+      "status": "Pre-launch",
+      "procurementType": "Startup sales opportunity",
+      "commercialPriority": "P2",
+      "recommendation": "Qualify",
+      "incumbent": null,
+      "incumbentPss": null,
+      "incumbentDcs": null,
+      "contractEndBasis": "Bilinmiyor",
+      "renewalSignal": "Teknoloji alımı veya mevcut sağlayıcı açıklanmadı.",
+      "futureRationale": "Olası yolcu operasyonunda rezervasyon, satış, check-in ve ağırlık denge ihtiyacı doğabilir; yatırım, tedarik planı ve hizmet kapsamı teyit edilmelidir.",
+      "evidence": [
+        {
+          "date": null,
+          "statement": "Şirket, CARC ön ekonomik işletme lisansını aldığını, AOC sahibi olmadığını ve ticari uçuş yapmadığını bildiriyor.",
+          "url": "https://investors.menaairline.com/corporate-fact-sheet"
+        },
+        {
+          "date": null,
+          "statement": "Şirket lansman tarihi veya uçak taahhüdü açıklamadığını belirtiyor.",
+          "url": "https://investors.menaairline.com/terms"
+        }
+      ]
     }
   ]
 }
