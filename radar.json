@@ -232,6 +232,49 @@
           "url": "https://www.e-smartlogistics.com/news/first-european-fully-electric-all-cargo-airline-clearsky"
         }
       ]
+    },
+    {
+      "id": "cherrie-aviation-australian-startup-2027",
+      "title": "Cherrie Aviation Avustralya iç hat havayolu kuruluşu",
+      "organization": "Cherrie Aviation",
+      "country": "Avustralya",
+      "category": "Startup airline / Domestic passenger operations",
+      "publishedDate": "2026-12-03",
+      "deadline": null,
+      "detectedAt": "2026-12-06T08:43:05.622Z",
+      "relevance": "Medium",
+      "summary": "Vietjet destekli Cherrie Aviation, Avustralya iç hatlarında 2027 lansmanı için hazırlık yapıyor. Şirket CASA'ya AOC başvurusu yaptığını ve ilk ekiplerin eğitimini tamamladığını açıkladı. Hatlar ve bilet fiyatları henüz açıklanmadı; ticari uçuş ve satış başlamadı.",
+      "products": [
+        "Crane PAX",
+        "Crane IBE",
+        "Crane DCS",
+        "Crane WB"
+      ],
+      "sourceName": "Australian Aviation ve Karryon",
+      "url": "https://australianaviation.com.au/2026/12/cherrie-ramps-up-recruitment-hints-at-2027-launch/",
+      "official": false,
+      "status": "Pre-launch",
+      "procurementType": "Startup sales opportunity",
+      "commercialPriority": "P2",
+      "recommendation": "Qualify",
+      "incumbent": null,
+      "incumbentPss": null,
+      "incumbentDcs": null,
+      "contractEndBasis": "Bilinmiyor",
+      "renewalSignal": "Sistem tedarikçisi veya bağımsız teknoloji ihalesi açıklanmadı.",
+      "futureRationale": "Planlanan yolcu operasyonu rezervasyon, satış, check-in ve ağırlık denge süreçleri için potansiyel sistem ihtiyacı yaratır. Grup sistemlerinin kullanımı, ürün uyumu ve satın alma planı teyit edilmelidir.",
+      "evidence": [
+        {
+          "date": "2026-12-03",
+          "statement": "Şirket açıklamasına göre CASA AOC başvurusu yapıldı ve ilk kabin ekibi eğitimini tamamladı.",
+          "url": "https://australianaviation.com.au/2026/12/cherrie-ramps-up-recruitment-hints-at-2027-launch/"
+        },
+        {
+          "date": "2026-12-04",
+          "statement": "Yerel haber kaynağı, 2027 iç hat planının düzenleyici onaya bağlı olduğunu; hatların, fiyatların ve AOC'nin henüz bulunmadığını bildiriyor.",
+          "url": "https://karryon.com.au/industry-news/airline/cherrie-aviation-crews-2027/"
+        }
+      ]
     }
   ]
 }
