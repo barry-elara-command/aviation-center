@@ -356,6 +356,49 @@
           "url": "https://investors.menaairline.com/terms"
         }
       ]
+    },
+    {
+      "id": "ghana-proposed-national-airline-2027",
+      "title": "Gana yeni ulusal havayolu kuruluşu",
+      "organization": "Gana planlanan ulusal havayolu",
+      "country": "Gana",
+      "category": "Startup / national airline",
+      "publishedDate": "2026-11-25",
+      "deadline": null,
+      "detectedAt": "2026-12-06T12:46:50.101Z",
+      "relevance": "Medium",
+      "summary": "Gana hükümeti yeni ulusal havayolu için stratejik yatırımcı seçimini yürütüyor; Boeing ile filo planlama, uçak temini, finansman ve AOC desteği dahil operasyonel hazırlıkları görüşüyor. Proje henüz kuruluş aşamasında. Basında 2027'nin ilk çeyreği hedefi bildiriliyor; ortak ve filo henüz kesinleşmedi.",
+      "products": [
+        "Crane PAX",
+        "Crane IBE",
+        "Crane DCS",
+        "Crane WB"
+      ],
+      "sourceName": "Gana Hükümeti Bilgi Hizmetleri Departmanı",
+      "url": "https://www.isd.gov.gh/government-advances-plans-for-new-national-airline/",
+      "official": true,
+      "status": "Pre-launch",
+      "procurementType": "Startup sales opportunity",
+      "commercialPriority": "P2",
+      "recommendation": "Qualify",
+      "incumbent": null,
+      "incumbentPss": null,
+      "incumbentDcs": null,
+      "contractEndBasis": "Bilinmiyor",
+      "renewalSignal": "Teknoloji ihalesi veya sistem tedarikçisi açıklanmadı.",
+      "futureRationale": "Planlanan yolcu havayolunun rezervasyon, satış, check-in ve ağırlık denge sistemlerine ihtiyacı oluşabilir. Ortak seçimi, finansman ve satın alma kararları teyit edilmelidir.",
+      "evidence": [
+        {
+          "date": "2026-11-25",
+          "statement": "Hükümet stratejik yatırımcı seçiminin sürdüğünü; filo, uçak temini ve AOC hazırlığı için Boeing ile görüşmeler yürütüldüğünü bildirdi.",
+          "url": "https://www.isd.gov.gh/government-advances-plans-for-new-national-airline/"
+        },
+        {
+          "date": "2026-11-26",
+          "statement": "Basında altı adayın değerlendirildiği ve 2027 ilk çeyrek hedefi bildirildi; hedef hükümet açıklamasında doğrulanmadı.",
+          "url": "https://nairametrics.com/2026/11/26/ghana-shortlists-six-bidders-for-proposed-national-airline-project/"
+        }
+      ]
     }
   ]
 }
