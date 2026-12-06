@@ -447,6 +447,47 @@
           "url": "https://en.traicy.com/posts/2026110241862/"
         }
       ]
+    },
+    {
+      "id": "avi8-airways-cambodia-acmi-cargo-2027",
+      "title": "AVi8 Airways Kamboçya ACMI ve kargo havayolu kuruluşu",
+      "organization": "AVi8 Airways",
+      "country": "Kamboçya",
+      "category": "Startup airline / ACMI and cargo",
+      "publishedDate": null,
+      "deadline": null,
+      "detectedAt": "2026-12-06T14:40:06.630Z",
+      "relevance": "Medium",
+      "summary": "AVi8 Airways, Phnom Penh merkezli ACMI, charter ve kargo havayolunun sertifikasyonunu yürütüyor ve ticari operasyonları 2027'de başlatmayı planlıyor. Şirketin sitesi Mayıs 2027 hedefini ve planlanan Airbus filosunu aktarıyor; CAPA sivil havacılık otoritesinin prensip desteğini ve AOC hazırlığını bildiriyor.",
+      "products": [
+        "Crane CGO"
+      ],
+      "sourceName": "AVi8 Airways resmî sitesi ve CAPA",
+      "url": "https://www.avi8airways.com/",
+      "official": true,
+      "status": "Pre-launch",
+      "procurementType": "Startup sales opportunity",
+      "commercialPriority": "P2",
+      "recommendation": "Qualify",
+      "incumbent": null,
+      "incumbentPss": null,
+      "incumbentDcs": null,
+      "contractEndBasis": "Bilinmiyor",
+      "renewalSignal": "Kargo yönetimi ihalesi veya sağlayıcısı açıklanmadı.",
+      "qualificationNotes": "Şirket GeoSpatios ile dispatch ve crew dahil operasyon sistemi geliştirdiğini açıklıyor; Crane OCC ve Crew için mevcut taahhüt ve entegrasyon durumu doğrulanmadan fırsat varsayılmamalı.",
+      "futureRationale": "Planlanan kargo ve charter operasyonları için Crane CGO olası bir eşleşmedir; kargo sistem ihtiyacı, satışın başlamamış olması ve satın alma takvimi şirketle teyit edilmelidir.",
+      "evidence": [
+        {
+          "date": null,
+          "statement": "Şirket 2027 ticari operasyon hedefini ve devam eden sertifikasyonu açıklıyor; sitesinde Mayıs 2027 hedefli filo planına yer veriyor.",
+          "url": "https://www.avi8airways.com/"
+        },
+        {
+          "date": null,
+          "statement": "CAPA, Kamboçya sivil havacılık otoritesinin prensip desteğini ve AOC hazırlığını bildiriyor.",
+          "url": "https://centreforaviation.com/news/avi8-airways-enters-cooperation-with-chapman-freeborn-airchartering-1380968"
+        }
+      ]
     }
   ]
 }
