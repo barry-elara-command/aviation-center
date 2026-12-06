@@ -399,6 +399,54 @@
           "url": "https://nairametrics.com/2026/11/26/ghana-shortlists-six-bidders-for-proposed-national-airline-project/"
         }
       ]
+    },
+    {
+      "id": "jcas-airways-japan-launch-2028",
+      "title": "JCAS Airways Japonya bölgesel havayolu kuruluşu",
+      "organization": "JCAS Airways",
+      "country": "Japonya",
+      "category": "Startup airline / Regional passenger operations",
+      "publishedDate": "2026-11-02",
+      "deadline": null,
+      "detectedAt": "2026-12-06T13:48:02.703Z",
+      "relevance": "Medium",
+      "summary": "JCAS Airways, 30 Ekim 2026'da Osaka Havacılık Bürosuna hava taşımacılığı işletme izni için başvurdu. Şirket, Avation ile ATR 72-600 uçağın Ağustos 2027'de teslim alınması konusunda anlaştığını ve 2028 ilkbaharında uçuşlara başlamayı hedeflediğini açıkladı. Plan düzenleyici onaylara bağlı.",
+      "products": [
+        "Crane PAX",
+        "Crane IBE",
+        "Crane DCS",
+        "Crane WB"
+      ],
+      "sourceName": "JCAS Airways resmî basın açıklaması",
+      "url": "https://prtimes.jp/main/html/rd/p/000000019.000139566.html",
+      "official": true,
+      "status": "Pre-launch",
+      "procurementType": "Startup sales opportunity",
+      "commercialPriority": "P2",
+      "recommendation": "Qualify",
+      "incumbent": null,
+      "incumbentPss": null,
+      "incumbentDcs": null,
+      "contractEndBasis": "Bilinmiyor",
+      "renewalSignal": "Teknoloji ihalesi veya mevcut sağlayıcı açıklanmadı.",
+      "futureRationale": "Planlanan bölgesel yolcu uçuşları rezervasyon, online satış, check-in ve ağırlık denge süreçleri için potansiyel ihtiyaç yaratabilir. Mevcut sistem seçimleri ve satın alma takvimi teyit edilmelidir.",
+      "evidence": [
+        {
+          "date": "2026-10-30",
+          "statement": "Şirket Osaka Havacılık Bürosuna hava taşımacılığı işletme izni başvurusu yaptığını açıkladı.",
+          "url": "https://prtimes.jp/main/html/rd/p/000000019.000139566.html"
+        },
+        {
+          "date": "2027-08",
+          "statement": "Şirket, Avation ile ilk ATR 72-600 uçağın Ağustos 2027'de teslimi için anlaşma ve 2028 ilkbaharında uçuş hedefi açıkladı.",
+          "url": "https://prtimes.jp/main/html/rd/p/000000019.000139566.html"
+        },
+        {
+          "date": "2026-11-02",
+          "statement": "Yerel havacılık kaynağı planlanan başlangıcı Mart 2028 ve rotaları Kansai–Toyama ve Kansai–Yonago olarak bildiriyor.",
+          "url": "https://en.traicy.com/posts/2026110241862/"
+        }
+      ]
     }
   ]
 }
