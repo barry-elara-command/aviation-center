@@ -148,6 +148,90 @@
           "url": "https://procurement.rj.com/"
         }
       ]
+    },
+    {
+      "id": "air-indo-india-regional-airline-launch-2027",
+      "title": "Air Indo Airlines bölgesel havayolu kuruluşu",
+      "organization": "Air Indo Airlines",
+      "country": "Hindistan",
+      "category": "Startup airline / Regional passenger operations",
+      "publishedDate": null,
+      "deadline": null,
+      "detectedAt": "2026-12-06T07:45:18.190Z",
+      "relevance": "Medium",
+      "summary": "Air Indo, Mayıs 2027 için bölgesel yolcu operasyonu hedefliyor; şirket ilk NOC ve güvenlik izni aldığını, DGCA işletme izni sürecinin sürdüğünü bildiriyor. Altı ATR 72-600 uçaklık filo önerisi teslimat anlaşmalarına ve izinlere bağlı; ticari uçuşlar henüz başlamadı.",
+      "products": [
+        "Crane PAX",
+        "Crane IBE",
+        "Crane DCS",
+        "Crane WB"
+      ],
+      "sourceName": "Air Indo Airlines resmî güvenlik ve filo sayfaları",
+      "url": "https://airindo.in/safety",
+      "official": true,
+      "status": "Pre-launch",
+      "procurementType": "Startup sales opportunity",
+      "commercialPriority": "P2",
+      "recommendation": "Qualify",
+      "incumbent": null,
+      "incumbentPss": null,
+      "incumbentDcs": null,
+      "contractEndBasis": "Bilinmiyor",
+      "renewalSignal": "Henüz bir teknoloji ihalesi veya tedarikçi seçimi açıklanmadı.",
+      "futureRationale": "Planlanan yolcu operasyonu rezervasyon, satış, check-in ve yük dengeleme süreçleri için potansiyel teknoloji ihtiyacı doğurabilir; satın alma planı ve mevcut sistemler ayrıca doğrulanmalıdır.",
+      "evidence": [
+        {
+          "date": null,
+          "statement": "Şirket, ilk NOC ve güvenlik iznini aldığını, DGCA AOP sürecinin sürdüğünü açıklıyor.",
+          "url": "https://airindo.in/safety"
+        },
+        {
+          "date": null,
+          "statement": "Şirket, altı ATR 72-600 uçaklık planın düzenleyici izinlere ve teslimat anlaşmalarına bağlı olduğunu, ticari operasyonların başlamadığını açıklıyor.",
+          "url": "https://www.airindo.in/fleet"
+        },
+        {
+          "date": null,
+          "statement": "Şirket Mayıs 2027 lansmanını hedefliyor.",
+          "url": "https://www.airindo.in/newsroom"
+        }
+      ]
+    },
+    {
+      "id": "clearsky-e-smart-avia-electric-cargo-launch-2027",
+      "title": "ClearSky Airlines elektrikli kargo havayolu kuruluşu",
+      "organization": "e-Smart Avia / ClearSky Airlines",
+      "country": "Hollanda",
+      "category": "Startup airline / Air cargo operations",
+      "publishedDate": "2026-07-21",
+      "deadline": null,
+      "detectedAt": "2026-12-06T07:45:18.190Z",
+      "relevance": "Medium",
+      "summary": "e-Smart Avia, ClearSky markasıyla 2027 üçüncü çeyreğinde elektrikli bölgesel kargo ağı başlatmayı planlıyor. Şirket, 2027'de AOC almayı hedeflediğini ve ilk filo finansmanı için SLI ortaklığını açıkladı; operasyon, sertifikasyon ve onaylara bağlı.",
+      "products": [
+        "Crane CGO",
+        "Crane OCC"
+      ],
+      "sourceName": "e-Smart Logistics resmî duyurusu",
+      "url": "https://www.e-smartlogistics.com/news/first-european-fully-electric-all-cargo-airline-clearsky",
+      "official": true,
+      "status": "Pre-launch",
+      "procurementType": "Startup sales opportunity",
+      "commercialPriority": "P2",
+      "recommendation": "Qualify",
+      "incumbent": null,
+      "incumbentPss": null,
+      "incumbentDcs": null,
+      "contractEndBasis": "Bilinmiyor",
+      "renewalSignal": "Teknoloji satın alımı veya sistem sağlayıcısı açıklanmadı.",
+      "futureRationale": "Planlanan kargo ağı için kargo yönetimi ve operasyon kontrolü olası ürün eşleşmeleridir; satın alma ihtiyacı ve mevcut çözümler doğrulanmalıdır.",
+      "evidence": [
+        {
+          "date": "2026-07-21",
+          "statement": "Şirket, 2027 üçüncü çeyrek lansman hedefini, AOC hazırlığını ve ilk filo finansmanı ortaklığını açıkladı.",
+          "url": "https://www.e-smartlogistics.com/news/first-european-fully-electric-all-cargo-airline-clearsky"
+        }
+      ]
     }
   ]
 }
