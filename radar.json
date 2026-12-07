@@ -488,6 +488,84 @@
           "url": "https://centreforaviation.com/news/avi8-airways-enters-cooperation-with-chapman-freeborn-airchartering-1380968"
         }
       ]
+    },
+    {
+      "id": "palyra-sri-lanka-regional-startup",
+      "title": "Palyra Sri Lanka bölgesel yolcu havayolu kuruluşu",
+      "organization": "Palyra",
+      "country": "Sri Lanka",
+      "category": "Startup airline / Regional passenger operations",
+      "publishedDate": null,
+      "deadline": null,
+      "detectedAt": "2026-12-07T03:41:24.101Z",
+      "relevance": "Medium",
+      "summary": "Sri Lanka Sivil Havacılık Otoritesi, Palyra'nın AOC ön başvuru aşamasında olduğunu ve ATR 72 uçaklarıyla iç hat ağı planladığını açıkladı. Şirket sitesi sertifikasyonun sürdüğünü belirtiyor; başlangıç tarihi açıklanmadı.",
+      "products": [
+        "Crane PAX",
+        "Crane IBE",
+        "Crane DCS",
+        "Crane WB"
+      ],
+      "sourceName": "Palyra resmî sitesi",
+      "url": "https://www.flypalyra.com/",
+      "official": true,
+      "status": "Pre-launch",
+      "procurementType": "Startup sales opportunity",
+      "commercialPriority": "P2",
+      "recommendation": "Qualify",
+      "incumbent": null,
+      "incumbentPss": null,
+      "incumbentDcs": null,
+      "contractEndBasis": "Bilinmiyor",
+      "renewalSignal": "Teknoloji ihalesi ve sağlayıcı seçimi açıklanmadı.",
+      "futureRationale": "Planlanan bölgesel yolcu ağı rezervasyon, satış, check-in ve ağırlık denge çözümleri için potansiyel talep yaratabilir; satın alma planı ve mevcut sistem kararları teyit edilmeli.",
+      "evidence": [
+        {
+          "date": "2026-10-07",
+          "statement": "CAASL, şirketin AOC ön başvurusunu ve ATR 72 ile iç hat planını doğruladı.",
+          "url": "https://www.caa.lk/si/downloads/fees-charges/11-news/705-two-new-airlines-advance-plans-to-commence-operations-in-sri-lanka"
+        },
+        {
+          "date": null,
+          "statement": "Şirket kendi sitesinde CAASL sertifikasyonunun devam ettiğini bildiriyor.",
+          "url": "https://www.flypalyra.com/"
+        }
+      ]
+    },
+    {
+      "id": "we-air-sri-lanka-cargo-startup",
+      "title": "We Air Sri Lanka uluslararası kargo havayolu kuruluşu",
+      "organization": "We Air",
+      "country": "Sri Lanka",
+      "category": "Startup airline / Air cargo operations",
+      "publishedDate": null,
+      "deadline": null,
+      "detectedAt": "2026-12-07T03:41:24.101Z",
+      "relevance": "Medium",
+      "summary": "Sri Lanka Sivil Havacılık Otoritesi, We Air'ın AOC ön başvuru aşamasında olduğunu ve Boeing 737-800 uçaklarıyla Asya-Pasifik uluslararası kargo uçuşları planladığını bildirdi. Uçak tedariki ve lansman tarihi açıklanmadı.",
+      "products": [
+        "Crane CGO"
+      ],
+      "sourceName": "Sri Lanka Sivil Havacılık Otoritesi",
+      "url": "https://www.caa.lk/si/downloads/fees-charges/11-news/705-two-new-airlines-advance-plans-to-commence-operations-in-sri-lanka",
+      "official": true,
+      "status": "Pre-launch",
+      "procurementType": "Startup sales opportunity",
+      "commercialPriority": "P2",
+      "recommendation": "Qualify",
+      "incumbent": null,
+      "incumbentPss": null,
+      "incumbentDcs": null,
+      "contractEndBasis": "Bilinmiyor",
+      "renewalSignal": "Kargo teknoloji ihalesi veya sağlayıcısı açıklanmadı.",
+      "futureRationale": "Planlanan kargo operasyonu Crane CGO için potansiyel eşleşme sunar; satış ve uçuş başlangıcı, sistem ihtiyacı ve satın alma takvimi teyit edilmeli.",
+      "evidence": [
+        {
+          "date": "2026-10-07",
+          "statement": "CAASL, ön başvuru aşamasını, 737-800 planını ve Asya-Pasifik kargo hedefini açıkladı.",
+          "url": "https://www.caa.lk/si/downloads/fees-charges/11-news/705-two-new-airlines-advance-plans-to-commence-operations-in-sri-lanka"
+        }
+      ]
     }
   ]
 }
