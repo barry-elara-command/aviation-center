@@ -566,6 +566,49 @@
           "url": "https://www.caa.lk/si/downloads/fees-charges/11-news/705-two-new-airlines-advance-plans-to-commence-operations-in-sri-lanka"
         }
       ]
+    },
+    {
+      "id": "cruzair-bolivia-regional-startup-2027",
+      "title": "Cruzair Bolivya yolcu havayolu kuruluşu",
+      "organization": "Cruzair",
+      "country": "Bolivya",
+      "category": "Startup airline / Regional passenger operations",
+      "publishedDate": "2026-12-06",
+      "deadline": null,
+      "detectedAt": "2026-12-13T12:48:36.647Z",
+      "relevance": "Medium",
+      "summary": "Bolivya merkezli Cruzair, üç kiralık Airbus A320 ile iç ve bölgesel hatlarda ticari uçuşları Mart sonu veya Nisan 2027 başında başlatmayı hedefliyor. DGAC yetkilisi sertifikasyonun devam ettiğini bildirdi; hedef uçak teslimatına ve onaylara bağlı.",
+      "products": [
+        "Crane PAX",
+        "Crane IBE",
+        "Crane DCS",
+        "Crane WB"
+      ],
+      "sourceName": "ERBOL ve Bolivya DGAC açıklamasını aktaran Eju",
+      "url": "https://erbol.com.bo/node/50015",
+      "official": false,
+      "status": "Pre-launch",
+      "procurementType": "Startup sales opportunity",
+      "commercialPriority": "P2",
+      "recommendation": "Qualify",
+      "incumbent": null,
+      "incumbentPss": null,
+      "incumbentDcs": null,
+      "contractEndBasis": "Bilinmiyor",
+      "renewalSignal": "Teknoloji ihalesi, mevcut sağlayıcı ve satın alma takvimi doğrulanmadı.",
+      "futureRationale": "Planlanan tarifeli yolcu operasyonu için rezervasyon, dijital satış, check-in ve ağırlık denge çözümleri potansiyel eşleşmedir; mevcut sistem kararları, bilet satışının durumu ve tedarik planı teyit edilmelidir.",
+      "evidence": [
+        {
+          "date": "2026-12-06",
+          "statement": "Kurucu, üç kiralık uçakla ticari uçuşları Mart sonu veya Nisan 2027 başında başlatmayı hedeflediklerini açıkladı.",
+          "url": "https://erbol.com.bo/node/50015"
+        },
+        {
+          "date": "2026-12-02",
+          "statement": "DGAC başkanı, Cruzair sertifikasyonunun devam ettiğini ve üç A320 planlandığını bildirdi.",
+          "url": "https://eju.tv/2026/12/cinco-lineas-aereas-iniciaron-su-certificacion-para-operar-en-bolivia-la-mas-avanzada-es-cruzair-con-tres-aeronaves/"
+        }
+      ]
     }
   ]
 }
