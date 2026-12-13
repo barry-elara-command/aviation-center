@@ -609,6 +609,49 @@
           "url": "https://eju.tv/2026/12/cinco-lineas-aereas-iniciaron-su-certificacion-para-operar-en-bolivia-la-mas-avanzada-es-cruzair-con-tres-aeronaves/"
         }
       ]
+    },
+    {
+      "id": "go-airline-bolivia-potosi-startup",
+      "title": "Go Airline Bolivya bölgesel havayolu kuruluşu",
+      "organization": "Go Airline",
+      "country": "Bolivya",
+      "category": "Startup airline / Regional passenger operations",
+      "publishedDate": "2026-11-30",
+      "deadline": null,
+      "detectedAt": "2026-12-13T13:43:58.887Z",
+      "relevance": "Medium",
+      "summary": "Bolivya merkezli Go Airline, Potosí bağlantılı yolcu uçuşları için DGAC sertifikasyonunu sürdürüyor. Şirket BAe 146-200 ile sertifikasyon test uçuşları yaptı; şirket yönetimi Ekim 2026'da bilet satışı veya rezervasyon almadığını açıkladı. Ticari başlangıç düzenleyici onaya bağlı.",
+      "products": [
+        "Crane PAX",
+        "Crane IBE",
+        "Crane DCS",
+        "Crane WB"
+      ],
+      "sourceName": "Bolivya Bayındırlık Bakanlığı ve Aviacionline",
+      "url": "https://www.oopp.gob.bo/nota_prensa/somos-los-mas-interesados-de-que-entren-lineas-aereas-ministro-zamora-sobre-cielos-abiertos/",
+      "official": true,
+      "status": "Pre-launch",
+      "procurementType": "Startup sales opportunity",
+      "commercialPriority": "P2",
+      "recommendation": "Qualify",
+      "incumbent": null,
+      "incumbentPss": null,
+      "incumbentDcs": null,
+      "contractEndBasis": "Bilinmiyor",
+      "renewalSignal": "Teknoloji ihalesi veya sistem sağlayıcısı açıklanmadı.",
+      "futureRationale": "Planlanan yolcu operasyonu rezervasyon, çevrimiçi satış, check-in ve ağırlık denge çözümleri için olası ihtiyaç yaratır; satın alma takvimi ve mevcut sistemler doğrulanmalıdır.",
+      "evidence": [
+        {
+          "date": "2026-11-30",
+          "statement": "Bakanlık Go Airline'ın sertifikasyon sürecinde olduğunu bildirdi.",
+          "url": "https://www.oopp.gob.bo/nota_prensa/somos-los-mas-interesados-de-que-entren-lineas-aereas-ministro-zamora-sobre-cielos-abiertos/"
+        },
+        {
+          "date": "2026-10-23",
+          "statement": "Şirket yönetimi bilet satmadığını ve rezervasyon almadığını açıkladı; BAe 146-200 ile sertifikasyon test uçuşları yapıldı.",
+          "url": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/bolivia/go-airline-advierte-que-no-vende-pasajes-mientras-completa-su-certificacion-ante-la-dgac_a6adbfc2bbf5b0cd3a0986500"
+        }
+      ]
     }
   ]
 }
