@@ -652,6 +652,49 @@
           "url": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/bolivia/go-airline-advierte-que-no-vende-pasajes-mientras-completa-su-certificacion-ante-la-dgac_a6adbfc2bbf5b0cd3a0986500"
         }
       ]
+    },
+    {
+      "id": "tus-il-israel-startup-2027",
+      "title": "TUS.IL İsrail yolcu havayolu kuruluşu",
+      "organization": "TUS IL Airways",
+      "country": "İsrail",
+      "category": "Startup airline / Passenger operations",
+      "publishedDate": "2026-12-13",
+      "deadline": null,
+      "detectedAt": "2026-12-14T00:49:31.524Z",
+      "relevance": "Medium",
+      "summary": "Holiday Lines grubunun yeni İsrail havayolu TUS.IL, ilk Airbus A320 uçağını Tel Aviv'e getirdi; lisans ve gösteri uçuşları tamamlandıktan sonra 2027'de ticari operasyon hedefliyor. Yerel basına göre bilet satışının önümüzdeki haftalarda açılması bekleniyor.",
+      "products": [
+        "Crane PAX",
+        "Crane IBE",
+        "Crane DCS",
+        "Crane WB"
+      ],
+      "sourceName": "Ynet News ve Calcalist",
+      "url": "https://www.ynetnews.com/travel/article/hkyhw00hlxg",
+      "official": false,
+      "status": "Pre-launch",
+      "procurementType": "Startup sales opportunity",
+      "commercialPriority": "P2",
+      "recommendation": "Qualify",
+      "incumbent": null,
+      "incumbentPss": null,
+      "incumbentDcs": null,
+      "contractEndBasis": "Bilinmiyor",
+      "renewalSignal": "Teknoloji ihalesi veya mevcut sağlayıcı açıklanmadı; grup çözümlerinin kullanımı teyit edilmeli.",
+      "futureRationale": "Planlanan yolcu operasyonları rezervasyon, çevrimiçi satış, check-in ve ağırlık denge için potansiyel ihtiyaç yaratır; bilet satışı başlamadan mevcut sistem ve satın alma kararları doğrulanmalıdır.",
+      "evidence": [
+        {
+          "date": "2026-12-13",
+          "statement": "İlk A320 İsrail'e ulaştı; yerel basın bilet satışının haftalar içinde açılmasının beklendiğini ve 2027 ticari uçuş hedefini bildirdi.",
+          "url": "https://www.ynetnews.com/travel/article/hkyhw00hlxg"
+        },
+        {
+          "date": "2026-12-13",
+          "statement": "Şirketin düzenleyici lisans ve gösteri uçuşlarını tamamlama aşamasında olduğu bildirildi.",
+          "url": "https://www.calcalist.co.il/local_news/article/b1kvh00hxql"
+        }
+      ]
     }
   ]
 }
