@@ -695,6 +695,48 @@
           "url": "https://www.calcalist.co.il/local_news/article/b1kvh00hxql"
         }
       ]
+    },
+    {
+      "id": "koala-airlines-australia-launch-2027",
+      "title": "Koala Airlines Avustralya yolcu havayolu kuruluşu",
+      "organization": "Koala Airlines",
+      "country": "Avustralya",
+      "category": "Startup airline / passenger charter operations",
+      "publishedDate": "2026-11-27",
+      "deadline": null,
+      "detectedAt": "2026-12-15T17:47:43.917Z",
+      "relevance": "Medium",
+      "summary": "Koala Airlines, Avustralya'da Boeing 737 MAX 8 ile yolcu operasyonu başlatma hedefini 2027'ye erteledi. Şirketin devraldığı AOC büyük jet operasyonlarını kapsamıyor; CASA onayı ve uçak kiralama düzenlemeleri tamamlanmalı. Ticari jet operasyonu henüz başlamadı.",
+      "products": [
+        "Crane PAX",
+        "Crane DCS",
+        "Crane WB"
+      ],
+      "sourceName": "Koala Airlines ve Zii Air",
+      "url": "https://koalaair.com.au/",
+      "official": true,
+      "status": "Pre-launch",
+      "procurementType": "Startup sales opportunity",
+      "commercialPriority": "P2",
+      "recommendation": "Qualify",
+      "incumbent": null,
+      "incumbentPss": null,
+      "incumbentDcs": null,
+      "contractEndBasis": "Bilinmiyor",
+      "renewalSignal": "Teknoloji tedarikçisi veya satın alma ihalesi açıklanmadı.",
+      "futureRationale": "Planlanan yolcu operasyonları için rezervasyon, yolcu kabulü ve ağırlık-denge çözümleri potansiyel eşleşmedir; charter iş modeli, mevcut sistemler ve satın alma ihtiyacı ayrıca doğrulanmalıdır.",
+      "evidence": [
+        {
+          "date": null,
+          "statement": "Şirket, devralınan AOC ile Boeing 737-8 operasyonları için CASA onayının gerektiğini açıklıyor.",
+          "url": "https://koalaair.com.au/"
+        },
+        {
+          "date": "2026-11-27",
+          "statement": "Yerel havacılık kaynağı, jet lansmanının 2027'ye ertelendiğini ve kiralama ile düzenleyici onayın sürdüğünü bildiriyor.",
+          "url": "https://ziiair.com/news/2026-11-27-koala-airlines-delays-launch-to-2027"
+        }
+      ]
     }
   ]
 }
