@@ -785,6 +785,49 @@
           "url": "https://www.businessairnews.com/hb_news_story.html?release=99877"
         }
       ]
+    },
+    {
+      "id": "bluestar-air-group-us-startup-2027",
+      "title": "BlueStar Air Group ABD yolcu havayolu kuruluşu",
+      "organization": "BlueStar Air Group",
+      "country": "ABD",
+      "category": "Startup airline / passenger operations",
+      "publishedDate": null,
+      "deadline": null,
+      "detectedAt": "2026-12-16T04:40:01.474Z",
+      "relevance": "Medium",
+      "summary": "BlueStar Air Group, Florida Sanford merkezli yolcu uçuşlarını 1 Nisan 2027'de başlatmayı hedefliyor. Şirket, ilk A320 uçağının temini ve işletilmesi için GlobalX ile niyet mektubu imzaladığını ve kendi FAA havayolu sertifikasını hedeflediğini bildiriyor. Uçuş ve bilet satışı henüz başlamadı; takvim ve filo hedefleri değişebilir.",
+      "products": [
+        "Crane PAX",
+        "Crane IBE",
+        "Crane DCS",
+        "Crane WB"
+      ],
+      "sourceName": "BlueStar Air Group yatırımcı ve resmî şirket sayfaları",
+      "url": "https://bluestarairgroup.com/investors",
+      "official": true,
+      "status": "Pre-launch",
+      "procurementType": "Startup sales opportunity",
+      "commercialPriority": "P2",
+      "recommendation": "Qualify",
+      "incumbent": null,
+      "incumbentPss": null,
+      "incumbentDcs": null,
+      "contractEndBasis": "Bilinmiyor",
+      "renewalSignal": "Bağımsız PSS, satış, DCS veya ağırlık-denge ihalesi ve tedarikçileri açıklanmadı.",
+      "futureRationale": "Planlanan yolcu hizmetleri rezervasyon, satış ve yer operasyonları için potansiyel teknoloji ihtiyacı yaratır. İlk uçuşların GlobalX tarafından işletilmesi, mevcut sağlayıcılar ve satın alma yetkisi nedeniyle ürün uyumu ve karar verici teyit edilmelidir.",
+      "evidence": [
+        {
+          "date": null,
+          "statement": "Şirket, GlobalX ile ilk A320 için niyet mektubu, 1 Nisan 2027 hedefi ve kendi FAA sertifikası planını açıklıyor; tarihler hedef niteliğinde.",
+          "url": "https://bluestarairgroup.com/investors"
+        },
+        {
+          "date": null,
+          "statement": "Şirket sitesi, yolcu havayolunun geliştirilmekte olduğunu ve bekleme listesinin uçuş rezervasyonu oluşturmadığını belirtiyor.",
+          "url": "https://bluestarairgroup.com/"
+        }
+      ]
     }
   ]
 }
