@@ -828,6 +828,53 @@
           "url": "https://bluestarairgroup.com/"
         }
       ]
+    },
+    {
+      "id": "jazeera-airways-ksa-charter-airline-2027",
+      "title": "Jazeera Airways KSA Suudi Arabistan charter havayolu kuruluşu",
+      "organization": "Jazeera Airways KSA",
+      "country": "Suudi Arabistan",
+      "category": "Startup airline / charter operations",
+      "publishedDate": "2026-12-15",
+      "deadline": null,
+      "detectedAt": "2026-12-16T19:41:58.801Z",
+      "relevance": "Medium",
+      "summary": "Jazeera Airways, Suudi Arabistan'daki yeni charter havayolu için AOC onay sürecini yürütüyor ve 2027'nin ikinci yarısında lansman hedefliyor. GACA, Jazeera ortaklığına 2025'te charter taşıyıcı lisansı vermişti. Girişimin kendi ticari operasyonları henüz başlamadı.",
+      "products": [
+        "Crane DCS",
+        "Crane WB",
+        "Crane PAX"
+      ],
+      "sourceName": "Aviation Week, GACA ve Jazeera Airways",
+      "url": "https://aviationweek.com/air-transport/airlines-lessors/jazeera-airways-ceo-outlines-saudi-airline-plans",
+      "official": false,
+      "status": "Pre-launch",
+      "procurementType": "Startup sales opportunity",
+      "commercialPriority": "P2",
+      "recommendation": "Qualify",
+      "incumbent": "Kuwait ana şirketinin PSS yükseltmesi 2025'te açıklandı; Suudi girişimin sistem seçimi bilinmiyor",
+      "incumbentPss": null,
+      "incumbentDcs": null,
+      "contractEndBasis": "Bilinmiyor",
+      "renewalSignal": "Suudi girişimi için bağımsız teknoloji ihalesi veya tedarikçi seçimi açıklanmadı.",
+      "futureRationale": "Planlanan charter operasyonu yolcu yönetimi, check-in ve ağırlık-denge sistemleri için potansiyel talep doğurabilir. Grup PSS'sinin kullanımı, charter iş modeli ve satın alma yetkisi teyit edilmelidir.",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "statement": "Jazeera CEO'su Suudi havayolunun AOC sürecini ve 2027 ikinci yarı lansman hedefini açıkladı.",
+          "url": "https://aviationweek.com/air-transport/airlines-lessors/jazeera-airways-ceo-outlines-saudi-airline-plans"
+        },
+        {
+          "date": null,
+          "statement": "GACA, Jazeera ortaklığının ulusal tarifesiz charter taşıyıcı ihalesini kazandığını duyurdu.",
+          "url": "https://www.linkedin.com/posts/civil-aviation-authority_2_gaca-aviationprogram-activity-7404518696368558080-4DVF"
+        },
+        {
+          "date": null,
+          "statement": "Ana şirket, 2025'te yeni PSS'ye geçiş yaptığını duyurdu; bu bilgi Suudi girişim için sistem seçimini doğrulamaz.",
+          "url": "https://www.jazeeraairways.com/en-sa/media/latest-news/jazeera-airways-delivers-robust-q1-2025-results-with-kd-4-7-million-net-profit"
+        }
+      ]
     }
   ]
 }
