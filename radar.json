@@ -916,6 +916,48 @@
           "url": "https://airlinehistory.co.uk/airline/ascent-airways/"
         }
       ]
+    },
+    {
+      "id": "pan-am-worldwide-airways-us-charter-relaunch-2027",
+      "title": "Pan Am ABD charter havayolu yeniden kuruluşu",
+      "organization": "Pan American Worldwide Airways Operations",
+      "country": "ABD",
+      "category": "Startup / airline relaunch / passenger charter",
+      "publishedDate": "2026-12-01",
+      "deadline": null,
+      "detectedAt": "2026-12-17T13:42:23Z",
+      "relevance": "Medium",
+      "summary": "Pan American Worldwide Airways Operations, ABD Ulaştırma Bakanlığına yolcu charter yetkisi için başvurdu. Şirket 2027'de bir kiralık Airbus A320 ile başlamayı hedefliyor; uçak henüz temin edilmedi ve DOT ile FAA izinleri bekleniyor. Başvuru, ticari uçuşların başladığı anlamına gelmiyor.",
+      "products": [
+        "Crane PAX",
+        "Crane DCS",
+        "Crane WB"
+      ],
+      "sourceName": "FLYING Magazine ve Air Data News",
+      "url": "https://www.flyingmag.com/pan-am-comeback-domestic-charter-request-a320/",
+      "official": false,
+      "status": "Pre-launch",
+      "procurementType": "Startup sales opportunity",
+      "commercialPriority": "P2",
+      "recommendation": "Qualify",
+      "incumbent": null,
+      "incumbentPss": null,
+      "incumbentDcs": null,
+      "contractEndBasis": "Bilinmiyor",
+      "renewalSignal": "Teknoloji ihalesi veya sistem sağlayıcısı açıklanmadı.",
+      "futureRationale": "Planlanan yolcu charter operasyonu için rezervasyon, yolcu kabulü ve ağırlık-denge çözümleri potansiyel eşleşmedir; ilk yıl tüm uçak charter modeli, sistem seçimi ve satın alma niyeti doğrulanmalıdır.",
+      "evidence": [
+        {
+          "date": "2026-11-25",
+          "statement": "Şirket ABD Ulaştırma Bakanlığına charter uçuş yetkisi başvurusunda bulundu.",
+          "url": "https://www.flyingmag.com/pan-am-comeback-domestic-charter-request-a320/"
+        },
+        {
+          "date": "2026-12-05",
+          "statement": "Havacılık kaynağı, 2027'de bir kiralık A320 ile başlangıç hedefini ve uçak ile işletme izinlerinin henüz sağlanmadığını bildiriyor.",
+          "url": "https://www.airdatanews.com/pan-am-revival-moves-forward-with-plans-for-just-one-airbus-a320/"
+        }
+      ]
     }
   ]
 }
