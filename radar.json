@@ -958,6 +958,49 @@
           "url": "https://www.airdatanews.com/pan-am-revival-moves-forward-with-plans-for-just-one-airbus-a320/"
         }
       ]
+    },
+    {
+      "id": "shankh-air-india-launch-2027",
+      "title": "Shankh Air Hindistan yolcu havayolu kuruluşu",
+      "organization": "Shankh Air / Shankh Aviation Private Limited",
+      "country": "Hindistan",
+      "category": "Startup airline / Scheduled passenger operations",
+      "publishedDate": "2026-12-09",
+      "deadline": null,
+      "detectedAt": "2026-12-17T14:40:22Z",
+      "relevance": "Medium",
+      "summary": "Shankh Air henüz ticari uçuşlara başlamadı. Hindistan Sivil Havacılık Bakanlığı şirkete ilk NOC verdiğini daha önce bildirdi; 9 Aralık 2026 tarihli yerel habere göre sertifikasyon sürüyor ve iki A320 için kiralama planı kesinleşmedi. Şirket kaynağı Aralık 2027 öncesinde lansman hedefliyor.",
+      "products": [
+        "Crane PAX",
+        "Crane IBE",
+        "Crane DCS",
+        "Crane WB"
+      ],
+      "sourceName": "Hindistan Parlamentosu ve The New Indian Express",
+      "url": "https://www.newindianexpress.com/amp/story/india/2026/Dec/09/tnie-exclusive-three-new-airlines-announced-after-indigo-crisis-yet-to-take-off",
+      "official": false,
+      "status": "Pre-launch",
+      "procurementType": "Startup sales opportunity",
+      "commercialPriority": "P2",
+      "recommendation": "Qualify",
+      "incumbent": null,
+      "incumbentPss": null,
+      "incumbentDcs": null,
+      "contractEndBasis": "Bilinmiyor",
+      "renewalSignal": "Teknoloji ihalesi veya sistem sağlayıcısı açıklanmadı.",
+      "futureRationale": "Planlanan tarifeli yolcu operasyonları rezervasyon, çevrimiçi satış, yolcu kabulü ve ağırlık-denge sistemleri için potansiyel ihtiyaç yaratabilir; finansman, NOC geçerliliği, mevcut sistem seçimleri ve satın alma takvimi doğrulanmalıdır.",
+      "evidence": [
+        {
+          "date": null,
+          "statement": "Bakanlığın parlamento yanıtı ilk NOC verildiğini ve yanıt tarihinde DGCA AOC'sinin henüz alınmadığını bildiriyor; belgenin güncel geçerliliği teyit edilmedi.",
+          "url": "https://sansad.in/getFile/annex/267/AU2569_iD4oS3.pdf?source=pqars"
+        },
+        {
+          "date": "2026-12-09",
+          "statement": "Yerel gazete, henüz başlamamış operasyonlar, süren sertifikasyon, planlanan iki A320 kiralaması ve Aralık 2027 öncesi hedefi aktarıyor.",
+          "url": "https://www.newindianexpress.com/amp/story/india/2026/Dec/09/tnie-exclusive-three-new-airlines-announced-after-indigo-crisis-yet-to-take-off"
+        }
+      ]
     }
   ]
 }
