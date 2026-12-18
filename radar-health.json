@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
   "status": "ok",
-  "lastSuccessfulScan": "2026-12-18T20:42:19Z",
+  "lastSuccessfulScan": "2026-12-18T21:43:40Z",
   "lastSuccessfulRadarCommit": "65dd5c18d69b92e136580fda8d1a355a513f24ba",
-  "lastSuccessfulHeartbeat": "2026-12-18T20:42:19Z",
+  "lastSuccessfulHeartbeat": "2026-12-18T21:43:40Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-18T20:42:19Z",
+  "lastRunCompletedAt": "2026-12-18T21:43:40Z",
   "lastRunResult": "no_change",
   "lastErrorType": "source_connector_error",
   "lastErrorAt": "2026-12-18T01:45:06Z",
@@ -34,6 +34,11 @@
     {
       "organization": "South African Airways",
       "url": "https://voyager.flysaa.com/en/web/south-african-airways/about-us/leading-carrier/saa-tenders",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Air Astana",
+      "url": "https://tender.airastana.com/en/reference",
       "priority": "rotate"
     }
   ]
