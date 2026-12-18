@@ -47,26 +47,67 @@ table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:9px;borde
 .chat{height:520px;overflow:auto;background:#041019;border:1px solid #12384a;border-radius:8px;padding:12px}.msg{padding:10px 12px;margin:8px 0;border-radius:8px;max-width:85%}.user{margin-left:auto;background:#0b3850}.ai{background:#08251f;border:1px solid #0e6f5b}.chatbar{display:flex;gap:8px;margin-top:10px}.chatbar input{flex:1}.note{font-size:12px;color:var(--warn)}.dangerText{color:var(--danger);font-weight:700}
 @media(max-width:1100px){.app{grid-template-columns:1fr}.side{display:flex;align-items:flex-start;overflow:auto}.brand{display:none}.side>.nav{min-width:130px}.nav-section{min-width:175px}.grid,.command-grid,.crm,.finance,.budget,.dashboard-grid,.aviation-dashboard{grid-template-columns:1fr}.command-overview>div{height:auto}.bottom{grid-template-columns:1fr 1fr}.finance-summary,.budget-summary,.dashboard-kpis{grid-template-columns:1fr 1fr}.calendar-wrap{overflow-x:auto}.calendar-week,.calendar-grid{min-width:900px}}
 @media(max-width:620px){.bottom,.finance-summary,.budget-summary,.dashboard-kpis,.twocol{grid-template-columns:1fr}.finance-toolbar input,.calendar-toolbar input{width:100%}}
-/* Monthly finance sheet */
-.finance-sheet{margin-bottom:16px}
-.finance-sheet-header{flex-wrap:wrap;align-items:center}
-.finance-sheet-header small{display:block;color:var(--muted);margin-top:5px}
-.finance-sheet-actions{display:flex;gap:7px;flex-wrap:wrap}
-.finance-sheet-wrap{max-height:none;overflow-x:auto;margin-top:12px}
-.finance-sheet-table{min-width:880px;width:100%;border-collapse:collapse}
-.finance-sheet-table th,.finance-sheet-table td{padding:9px 10px;vertical-align:middle}
-.finance-sheet-table th{white-space:nowrap}
-.finance-sheet-table .finance-number{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
-.finance-sheet-table .sheet-group th{text-align:left;background:rgba(53,175,194,.10);color:var(--cyan);font-size:12px;letter-spacing:.05em}
-.finance-sheet-table .sheet-subtotal td{font-weight:700;border-top:1px solid var(--muted)}
-.finance-sheet-table .sheet-income{color:var(--aqua)}
-.finance-sheet-table .sheet-negative{color:var(--danger)}
-.finance-sheet-table .sheet-edit{padding:4px 8px;font-size:11px}
-.finance-sheet-summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:9px;margin-top:13px}
-.finance-sheet-summary>div{border:1px solid rgba(113,150,166,.28);border-radius:10px;padding:11px}
-.finance-sheet-summary small{display:block;color:var(--muted);margin-bottom:5px}
-.finance-sheet-summary b{display:block;font-size:17px;font-variant-numeric:tabular-nums}
-.finance-sheet-foot{margin:10px 0 0}
+/* Personal finance workspace */
+#financeDashboard{max-width:1580px;margin:0 auto}
+.fp-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:20px;flex-wrap:wrap}
+.fp-eyebrow{text-transform:uppercase;letter-spacing:.15em;color:var(--aqua);font-size:11px;font-weight:700}
+.fp-top h2{font-size:29px;margin:5px 0 4px;letter-spacing:-.03em}
+.fp-top p{color:var(--muted);margin:0}
+.fp-controls,.fp-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.fp-controls select{width:auto;min-width:130px;margin:0}
+.fp-controls .btn,.fp-actions .btn{white-space:nowrap}
+.fp-notice{padding:11px 14px;border:1px solid rgba(255,179,71,.35);border-radius:10px;background:rgba(255,179,71,.07);color:var(--warn);margin-bottom:14px;font-size:13px}
+.fp-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:16px}
+.fp-kpi{padding:17px 15px;background:linear-gradient(150deg,rgba(12,34,48,.92),rgba(6,16,26,.94));border:1px solid rgba(112,172,188,.3);border-radius:14px;min-width:0}
+.fp-kpi small{font-size:12px;color:var(--muted);display:block}
+.fp-kpi b{display:block;font-size:clamp(17px,2vw,26px);margin:8px 0 5px;letter-spacing:-.04em;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.fp-kpi span{font-size:11px;color:var(--muted)}
+.fp-positive{color:var(--aqua)}.fp-negative{color:var(--danger)}
+.fp-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,330px);gap:16px;align-items:start}
+.fp-panel{border:1px solid rgba(112,172,188,.25);border-radius:14px;background:var(--panel);padding:16px;min-width:0}
+.fp-panel h3{margin:0;font-size:17px}
+.fp-panel h4{margin:0 0 8px;font-size:14px}
+.fp-panel p{color:var(--muted);font-size:12px}
+.fp-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:13px}
+.fp-head small{display:block;color:var(--muted);margin-top:4px}
+.fp-filter{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:10px 0 12px}
+.fp-filter button{border:1px solid rgba(112,172,188,.26);background:transparent;color:var(--muted);border-radius:8px;padding:7px 11px;cursor:pointer}
+.fp-filter button[aria-pressed=true]{color:var(--text);background:#113347;border-color:var(--cyan)}
+.fp-filter input{width:180px;max-width:100%;margin:0 0 0 auto}
+.fp-table-wrap{overflow-x:auto}
+.fp-table{width:100%;border-collapse:collapse;min-width:620px;font-size:13px}
+.fp-table th,.fp-table td{text-align:left;vertical-align:middle;padding:11px 8px;border-bottom:1px solid rgba(112,172,188,.14)}
+.fp-table thead th{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.04em;white-space:nowrap}
+.fp-table .fp-amount{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.fp-table td small{display:block;color:var(--muted);margin-top:3px;font-size:11px}
+.fp-table .fp-group th{background:rgba(40,132,156,.09);color:var(--cyan);font-weight:700;font-size:12px;padding:10px 8px}
+.fp-table .fp-edit{font-size:12px;padding:6px 9px}
+.fp-row-title{font-weight:600}
+.fp-empty{color:var(--muted);padding:18px 8px!important;text-align:left}
+.fp-pill{display:inline-block;border-radius:20px;padding:3px 7px;font-size:10px;white-space:nowrap;border:1px solid rgba(112,172,188,.25);color:var(--muted)}
+.fp-pill.done{color:var(--aqua)}.fp-pill.late{color:var(--danger)}.fp-pill.soon{color:var(--warn)}
+.fp-aside{display:grid;gap:14px}
+.fp-scenario{padding:12px 0;border-bottom:1px solid rgba(112,172,188,.16)}
+.fp-scenario label{color:var(--muted);font-size:12px;display:block;margin:0}
+.fp-scenario b{display:block;font-size:20px;font-variant-numeric:tabular-nums;margin-top:4px}
+.fp-scenario small{display:block;color:var(--muted);font-size:11px;margin:4px 0 0}
+.fp-event{display:flex;align-items:center;justify-content:space-between;gap:8px;border-bottom:1px solid rgba(112,172,188,.15);padding:10px 0}
+.fp-event b{display:block;font-size:12px}.fp-event small{display:block;color:var(--muted);font-size:11px;margin-top:3px}.fp-event strong{font-size:12px;white-space:nowrap}
+.fp-progress{height:7px;border-radius:10px;background:rgba(112,172,188,.15);overflow:hidden;margin:10px 0}.fp-progress span{display:block;background:var(--aqua);height:100%;border-radius:10px}
+.fp-dialog{padding:0;border:1px solid var(--line);border-radius:16px;background:#091824;color:var(--text);width:min(570px,calc(100vw - 24px));max-height:90vh;overflow:auto}
+.fp-dialog::backdrop{background:rgba(0,5,12,.78);backdrop-filter:blur(3px)}
+.fp-dialog form{padding:20px}.fp-dialog h3{margin:0 0 4px}.fp-dialog label{display:block;font-size:12px;color:var(--muted);margin:10px 0 4px}
+.fp-dialog input,.fp-dialog select,.fp-dialog textarea{margin:0}
+.fp-dialog .fp-check{display:flex;align-items:center;gap:8px;margin:13px 0;line-height:1.4}
+.fp-check input{width:auto!important}
+.fp-fields{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
+.fp-dialog-actions{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap;margin-top:18px}
+.fp-dialog-actions .danger{margin-right:auto}
+.fp-error{color:var(--danger);font-size:12px;min-height:16px;margin-top:10px}
+.fp-fine{color:var(--muted);font-size:11px;line-height:1.55}
+#fpFlash{font-size:12px;color:var(--aqua);min-height:18px;margin:4px 0}
+@media(max-width:1100px){.fp-layout{grid-template-columns:minmax(0,1fr)}.fp-aside{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){.fp-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.fp-aside{grid-template-columns:1fr}.fp-filter input{width:100%;margin:0}.fp-fields{grid-template-columns:1fr}.fp-top h2{font-size:24px}.fp-panel{padding:12px}}
 </style>
 </head>
 <body>
@@ -84,7 +125,7 @@ table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:9px;borde
 <div class="nav-section">
 <button class="nav-group finance-group" data-group="finance" onclick="toggleNavGroup('finance')">Finans <span class="nav-chevron">›</span></button>
 <div id="nav-finance" class="nav-sub hidden">
-<button class="nav" data-v="financeDashboard">Finans Dashboard</button>
+<button class="nav" data-v="financeDashboard">Finans Yönetim Merkezi</button>
 <button class="nav" data-v="finance">Kredi Kartları</button>
 <button class="nav" data-v="budget">Gelir &amp; Gider</button>
 <button class="nav" data-v="paymentCalendar">Ödeme Takvimi</button>
@@ -166,29 +207,23 @@ table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:9px;borde
 </section>
 
 <section id="financeDashboard" class="view hidden">
-<div class="card finance-sheet">
- <div class="dashboard-section-title finance-sheet-header"><div><h3>Aylık Finans Tablosu</h3><small id="financeSheetPeriod"></small></div><div class="finance-sheet-actions"><button class="btn" onclick="openFinanceSheetBudget('income')">+ Gelir</button><button class="btn" onclick="openFinanceSheetBudget('expense')">+ Gider</button><button class="btn primary" onclick="openFinanceSheetCard()">+ Kart</button><button id="financeSheetVaultButton" class="btn" onclick="toggleFinanceSheetVault()">Kasayı Aç</button></div></div>
- <div id="financeSheetNotice" class="note" aria-live="polite"></div>
- <div class="tablewrap finance-sheet-wrap"><table class="finance-sheet-table"><thead><tr><th>Kişi</th><th>Kalem / Kart</th><th class="finance-number">Min. ödeme</th><th class="finance-number">Max. ödeme</th><th class="finance-number">Gelir</th><th>Son ödeme / tahsilat</th><th class="finance-number">Ödenen / Alınan</th><th></th></tr></thead><tbody id="financeSheetBody"></tbody></table></div>
- <div id="financeSheetSummary" class="finance-sheet-summary"></div>
- <p class="note finance-sheet-foot">Min. = kart asgarisi; Max. = hesap özeti borcu. Diğer giderler her iki senaryoda planlanan tutarıyla hesaplanır. Tutarlar farklı para birimlerinde ayrı tutulur. Kart ödemelerini gelir/gider kayıtlarına ayrıca eklemeyin; aksi halde iki kez sayılır.</p>
-</div>
-<div class="dashboard-kpis">
-<div class="card">Toplam Hesap Özeti<b id="dashCardDebt">₺0,00</b></div>
-<div class="card">Kalan Hesap Özeti<b id="dashStatementRemaining">₺0,00</b></div>
-<div class="card">Toplam Asgari Ödeme<b id="dashMinimum">₺0,00</b></div>
-<div class="card">30 Günlük Ödeme<b id="dashDue30">₺0,00</b></div>
-</div>
-<div class="dashboard-grid">
-<div>
-<div class="card"><h3>Yaklaşan Ödemeler</h3><div id="dashboardUpcoming" class="list"></div></div>
-<div class="card" style="margin-top:14px"><h3>Kart Borç Dağılımı</h3><div id="dashboardCards"></div></div>
-</div>
-<div>
-<div class="card"><h3>Şifreli Aylık Bütçe</h3><div id="dashboardBudget"></div></div>
-<div class="card" style="margin-top:14px"><h3>Finansal Kontrol</h3><div id="dashboardWarnings" class="list"></div></div>
-</div>
-</div>
+ <header class="fp-top"><div><div class="fp-eyebrow">ELARA / Personal Finance</div><h2>Finans Yönetim Merkezi</h2><p>Aylık nakit akışı, borçlar ve ödemeler tek ekranda.</p></div><div class="fp-controls"><select id="fpPeriod" aria-label="Finans dönemi" onchange="fpSelectPeriod(this.value)"></select><button class="btn" id="fpNewMonth" onclick="fpOpenMonth()">Yeni dönem</button><button class="btn" id="fpVault" onclick="fpToggleVault()">Kasayı Aç</button></div></header>
+ <div id="fpNotice" class="fp-notice hidden" role="status"></div><div id="fpFlash" role="status" aria-live="polite"></div>
+ <div id="fpKpis" class="fp-kpis"></div>
+ <div class="fp-layout">
+  <div class="fp-panel"><div class="fp-head"><div><h3>Aylık işlemler</h3><small>Planlanan ve gerçekleşen tutarları takip edin.</small></div><div class="fp-actions"><button class="btn" id="fpAddIncome" onclick="fpEdit('income')">+ Gelir</button><button class="btn" id="fpAddExpense" onclick="fpEdit('expense')">+ Gider</button><button class="btn primary" id="fpAddCard" onclick="fpEdit('card')">+ Kart</button></div></div>
+   <div class="fp-filter"><button data-fp-filter="all" onclick="fpFilter('all')" aria-pressed="true">Tümü</button><button data-fp-filter="income" onclick="fpFilter('income')" aria-pressed="false">Gelirler</button><button data-fp-filter="expense" onclick="fpFilter('expense')" aria-pressed="false">Giderler</button><button data-fp-filter="card" onclick="fpFilter('card')" aria-pressed="false">Kartlar</button><input type="search" id="fpSearch" placeholder="Kalem veya kişi ara" aria-label="İşlemleri ara" oninput="fpRenderRows()"></div>
+   <div class="fp-table-wrap"><table class="fp-table"><thead><tr><th>Kalem / kişi</th><th class="fp-amount">Plan / borç</th><th class="fp-amount">Alınan / ödenen</th><th class="fp-amount">Kalan</th><th>Vade / durum</th><th></th></tr></thead><tbody id="fpRows"></tbody></table></div>
+  </div>
+  <aside class="fp-aside">
+   <div class="fp-panel"><div class="fp-head"><div><h3>Ödeme senaryoları</h3><small>Aylık plan üzerinden, TRY</small></div></div><div id="fpScenarios"></div></div>
+   <div class="fp-panel"><div class="fp-head"><div><h3>Ödeme takibi</h3><small>Gecikmiş ve yaklaşan vadeler</small></div><button class="btn" onclick="show('paymentCalendar')">Takvim</button></div><div id="fpUpcoming"></div></div>
+   <div class="fp-panel"><h3>Kart özeti</h3><div id="fpCardTotals"></div><p>Yabancı para tutarları ayrı hesaplanır.</p></div>
+   <div class="fp-panel"><h4>Diğer işlemler</h4><div class="fp-actions"><button class="btn" onclick="show('budget')">Bütçe / Ek hesaplar</button><button class="btn" onclick="show('finance')">Kart arşivi</button><button class="btn" onclick="show('travelAdvances')">Seyahat avansları</button></div><p>Geçmiş kayıtlar, ayrıntılı bütçe ve mevcut şifreli dosya korunur.</p></div>
+  </aside>
+ </div>
+ <p class="fp-fine">Aylık nakit akışı, girilen gelir ve giderlerin netini gösterir; banka hesap bakiyesi değildir. Kart ödemeleri başka bir gider kaydında yer alıyorsa o kaydı nakit akışı dışında bırakabilirsiniz.</p>
+ <dialog class="fp-dialog" id="fpDialog"><form id="fpForm" onsubmit="event.preventDefault();fpSubmit()"><div class="fp-head"><div><h3 id="fpDialogTitle"></h3><small id="fpDialogSubtitle"></small></div><button type="button" class="btn" onclick="fpClose()">Kapat</button></div><div id="fpFields"></div><div id="fpError" class="fp-error" role="alert"></div><div class="fp-dialog-actions"><button type="button" id="fpDelete" class="btn danger hidden" onclick="fpRemove()">Sil</button><button type="button" class="btn" onclick="fpClose()">Vazgeç</button><button type="submit" id="fpSave" class="btn primary">Kaydet</button></div></form></dialog>
 </section>
 
 <section id="paymentCalendar" class="view hidden">
@@ -682,11 +717,11 @@ function deleteOverdraft(){const id=Number(overdraftId.value);if(!id||!budgetDat
 function saveDebtBudget(){if(!budgetData)return;budgetData.debtExtraPayment=Number(debtExtraPayment.value||0);saveBudget()}
 function openNewBudgetItemForm(){clearBudgetForm();budgetItemFormPanel.classList.remove('hidden');budgetLayout.classList.remove('record-closed');budgetItemName.focus()}
 function closeBudgetItemForm(){budgetItemFormPanel.classList.add('hidden');budgetLayout.classList.add('record-closed');clearBudgetForm()}
-function saveBudgetItem(){if(!budgetData)return;const id=Number(budgetItemId.value)||Date.now(),x=normalizeBudgetItem({id,type:budgetItemType.value,name:budgetItemName.value.trim(),planned:budgetItemPlanned.value,actual:budgetItemActual.value,date:budgetItemDate.value,completed:budgetItemCompleted.checked,fixed:budgetItemFixed.checked,notes:budgetItemNotes.value.trim()});if(!x.name)return alert('Kalem adı zorunlu.');const i=budgetData.items.findIndex(y=>y.id===id);i>=0?budgetData.items[i]=x:budgetData.items.push(x);saveBudget();closeBudgetItemForm()}
+function saveBudgetItem(){if(!budgetData)return;const id=Number(budgetItemId.value)||Date.now(),x=normalizeBudgetItem({...budgetData.items.find(y=>y.id===id),id,type:budgetItemType.value,name:budgetItemName.value.trim(),planned:budgetItemPlanned.value,actual:budgetItemActual.value,date:budgetItemDate.value,completed:budgetItemCompleted.checked,fixed:budgetItemFixed.checked,notes:budgetItemNotes.value.trim()});if(!x.name)return alert('Kalem adı zorunlu.');const i=budgetData.items.findIndex(y=>y.id===id);i>=0?budgetData.items[i]=x:budgetData.items.push(x);saveBudget();closeBudgetItemForm()}
 function editBudgetItem(id){const x=budgetData.items.find(y=>y.id===id);if(!x)return;budgetItemId.value=x.id;budgetItemType.value=x.type;budgetItemName.value=x.name;budgetItemPlanned.value=x.planned;budgetItemActual.value=x.actual;budgetItemDate.value=x.date;budgetItemCompleted.checked=x.completed;budgetItemFixed.checked=x.fixed;budgetItemNotes.value=x.notes;budgetItemFormPanel.classList.remove('hidden');budgetLayout.classList.remove('record-closed');budgetItemFormPanel.scrollIntoView?.({behavior:'smooth',block:'start'})}
 function clearBudgetForm(){budgetItemId.value='';budgetItemType.value='income';budgetItemName.value='';budgetItemPlanned.value='';budgetItemActual.value='';budgetItemDate.value='';budgetItemCompleted.checked=false;budgetItemFixed.checked=false;budgetItemNotes.value=''}
 function deleteBudgetItem(){const id=Number(budgetItemId.value);if(!id)return;if(confirm('Bu gelir/gider kalemi aktif dönemden silinsin mi?')){budgetData.items=budgetData.items.filter(x=>x.id!==id);saveBudget();closeBudgetItemForm()}}
-async function startNewBudgetPeriod(){if(!budgetData)return;const next=budgetPeriod.value;if(!next)return alert('Yeni dönemi seçin.');if(next===budgetData.activePeriod)return alert('Bu dönem zaten aktif.');if(!confirm(`${budgetData.activePeriod} dönemi şifreli geçmişe kaydedilsin ve ${next} dönemi açılsın mı?`)){budgetPeriod.value=budgetData.activePeriod;return}const snapshot={period:budgetData.activePeriod,closedAt:new Date().toISOString(),items:budgetData.items.map(x=>({...x}))},old=budgetData.history.findIndex(x=>x.period===snapshot.period);old>=0?budgetData.history[old]=snapshot:budgetData.history.push(snapshot);budgetData.items=budgetData.items.map(x=>normalizeBudgetItem({id:x.id,type:x.type,name:x.name,planned:x.fixed?x.planned:0,actual:0,date:'',completed:false,fixed:x.fixed,notes:''}));budgetData.activePeriod=next;await saveBudget();clearBudgetForm();alert(`${next} bütçe dönemi açıldı.`)}
+async function startNewBudgetPeriod(){if(!budgetData)return;const next=budgetPeriod.value;if(!next)return alert('Yeni dönemi seçin.');if(next===budgetData.activePeriod)return alert('Bu dönem zaten aktif.');if(!confirm(`${budgetData.activePeriod} dönemi şifreli geçmişe kaydedilsin ve ${next} dönemi açılsın mı?`)){budgetPeriod.value=budgetData.activePeriod;return}const snapshot={period:budgetData.activePeriod,closedAt:new Date().toISOString(),items:budgetData.items.map(x=>({...x}))},old=budgetData.history.findIndex(x=>x.period===snapshot.period);old>=0?budgetData.history[old]=snapshot:budgetData.history.push(snapshot);budgetData.items=budgetData.items.map(x=>normalizeBudgetItem({...x,planned:x.fixed?x.planned:0,actual:0,date:'',completed:false,notes:''}));budgetData.activePeriod=next;await saveBudget();clearBudgetForm();alert(`${next} bütçe dönemi açıldı.`)}
 function exportBudgetCSV(){if(!budgetData||!allowPlainExport())return;const all=[{period:budgetData.activePeriod,items:budgetData.items},...budgetData.history],rows=[['Period','Type','Item','Planned Amount','Actual Amount','Date','Completed','Copy to Next Month','Notes']];all.forEach(p=>p.items.forEach(x=>rows.push([p.period,x.type==='income'?'Gelir':'Gider',x.name,x.planned,x.actual,x.date,x.completed?'Evet':'Hayır',x.fixed?'Evet':'Hayır',x.notes])));const csv=rows.map(r=>r.map(v=>`"${String(v??'').replaceAll('"','""')}"`).join(',')).join('\n'),b=new Blob(['\ufeff'+csv],{type:'text/csv'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=`elara_butce_${budgetData.activePeriod}.csv`;a.click();URL.revokeObjectURL(a.href)}
 function paymentEvents(){
  const events=[];finance.cards.forEach(x=>{if(x.dueDate&&cardRemaining(x)>0)events.push({date:x.dueDate,type:'card',title:`${x.bank} ${x.name}`,amount:cardRemaining(x),currency:x.currency,done:false,id:x.id})});
@@ -694,61 +729,181 @@ function paymentEvents(){
  return events.sort((a,b)=>a.date.localeCompare(b.date))
 }
 function daysFromToday(date){const a=new Date(todayISO()+'T00:00:00'),b=new Date(date+'T00:00:00');return Math.round((b-a)/86400000)}
-function openFinanceSheetBudget(type,id){
- show('budget');if(!budgetData)return;
- if(id!=null)editBudgetItem(id);else{openNewBudgetItemForm();budgetItemType.value=type}
+
+let fpPeriodSelected='',fpMode='all',fpEditor=null,fpBusy=false;
+function fpEl(id){return document.getElementById(id)}
+function fpMoney(value,currency='TRY'){return value===null?'—':escapeHTML(financeMoney(value,currency))}
+function fpCents(value){return Math.round((Number.isFinite(Number(value))?Number(value):0)*100)}
+function fpTotal(rows,field){return rows.reduce((sum,row)=>sum+fpCents(typeof field==='function'?field(row):row[field]),0)/100}
+function fpDate(value){return value?escapeHTML(String(value).slice(0,10).split('-').reverse().join('.')):'Tarih yok'}
+function fpPeriodLabel(value){if(!/^\d{4}-\d{2}$/.test(value||''))return 'Dönem yok';return new Date(value+'-15T12:00:00').toLocaleDateString('tr-TR',{month:'long',year:'numeric'})}
+function fpPeriods(){return [...new Set([finance.activePeriod,...(finance.history||[]).map(x=>x.period),...(budgetData?[budgetData.activePeriod,...(budgetData.history||[]).map(x=>x.period)]:[])].filter(x=>/^\d{4}-\d{2}$/.test(x||'')))].sort().reverse()}
+function fpData(period=fpPeriodSelected){
+ const c=period===finance.activePeriod?finance:(finance.history||[]).find(x=>x.period===period);
+ const b=budgetData?(period===budgetData.activePeriod?budgetData:(budgetData.history||[]).find(x=>x.period===period)):null;
+ return {period,cards:c?.cards||[],items:b?.items||[],hasCards:!!c,hasBudget:!!b,cardEditable:period===finance.activePeriod,budgetEditable:!!budgetData&&period===budgetData.activePeriod};
 }
-function openFinanceSheetCard(id,owner='Barış'){
- show('finance');if(id!=null)editCard(id);else{openNewCardForm();cardOwnerSelect.value=owner}
+function fpMetrics(d){
+ const income=d.items.filter(x=>x.type==='income'),expenses=d.items.filter(x=>x.type==='expense'&&!x.excludeFromCashFlow);
+ const groups={};for(const x of d.cards){const c=x.currency||'TRY';(groups[c]||=[]).push(x)}
+ const cardTotals=Object.entries(groups).map(([currency,rows])=>({currency,count:rows.length,statement:fpTotal(rows,'statementDebt'),min:fpTotal(rows,'minimumPayment'),paid:fpTotal(rows,'paidAmount'),remaining:fpTotal(rows,x=>Math.max(0,fpCents(x.statementDebt)-fpCents(x.paidAmount))/100),minRemaining:fpTotal(rows,x=>Math.max(0,fpCents(x.minimumPayment)-fpCents(x.paidAmount))/100)}));
+ const t=cardTotals.find(x=>x.currency==='TRY')||{statement:0,min:0,paid:0,remaining:0,minRemaining:0};
+ const expected=fpTotal(income,'planned'),received=fpTotal(income,'actual'),out=fpTotal(expenses,'planned'),spent=fpTotal(expenses,'actual');
+ const expenseRemaining=fpTotal(expenses,x=>x.completed?0:Math.max(0,fpCents(x.planned)-fpCents(x.actual))/100);
+ const minBudget=fpCents(out)+fpCents(t.min),fullBudget=fpCents(out)+fpCents(t.statement),actualOut=fpCents(spent)+fpCents(t.paid);
+ return {expected,received,out,spent,expenseRemaining,cardTotals,tryCards:t,actualOut:actualOut/100,netActual:(fpCents(received)-actualOut)/100,minBudget:minBudget/100,fullBudget:fullBudget/100,minBalance:(fpCents(expected)-minBudget)/100,fullBalance:(fpCents(expected)-fullBudget)/100,minRemaining:(fpCents(expenseRemaining)+fpCents(t.minRemaining))/100,fullRemaining:(fpCents(expenseRemaining)+fpCents(t.remaining))/100};
 }
-function toggleFinanceSheetVault(){if(budgetData){lockBudget();renderFinanceDashboard()}else show('budget')}
-function financeSheetTotals(cards,items){
- const sum=(rows,field)=>rows.reduce((total,x)=>total+Math.round(Number(x[field]||0)*100),0)/100;
- const incomes=items.filter(x=>x.type==='income'),expenses=items.filter(x=>x.type==='expense');
- const income=sum(incomes,'planned'),expense=sum(expenses,'planned'),byCurrency={};
- for(const card of cards){const c=card.currency||'TRY';if(!byCurrency[c])byCurrency[c]=[];byCurrency[c].push(card)}
- const cardTotals=Object.entries(byCurrency).map(([currency,rows])=>({currency,min:sum(rows,'minimumPayment'),max:sum(rows,'statementDebt'),paid:sum(rows,'paidAmount')}));
- const tryCards=cardTotals.find(x=>x.currency==='TRY')||{min:0,max:0,paid:0};
- const minimumOut=(Math.round(expense*100)+Math.round(tryCards.min*100))/100,maximumOut=(Math.round(expense*100)+Math.round(tryCards.max*100))/100;
- return {income,expense,cardTotals,minimumOut,maximumOut,minBalance:(Math.round(income*100)-Math.round(minimumOut*100))/100,maxBalance:(Math.round(income*100)-Math.round(maximumOut*100))/100};
+function fpSelectPeriod(value){fpPeriodSelected=value;fpMode='all';fpEl('fpSearch').value='';renderFinanceDashboard()}
+function fpFilter(value){fpMode=value;fpRenderRows()}
+function fpStatus(row){
+ const done=row.kind==='card'?row.remaining===0:row.completed;
+ if(done)return ['done',row.kind==='income'?'Alındı':row.kind==='card'&&row.plan===0?'Borç yok':'Tamamlandı'];
+ if(row.kind==='income'&&row.remaining===0&&row.actual>0)return ['done','Alındı'];
+ if(row.kind==='expense'&&row.remaining===0&&row.actual>0)return ['done','Tamamlandı'];
+ if(row.date&&row.date<todayISO())return ['late','Gecikti'];
+ if(row.date&&daysFromToday(row.date)<=7)return ['soon','Yaklaşıyor'];
+ return ['',row.actual>0?'Kısmi':'Bekliyor'];
 }
-function renderFinanceSheet(){
- const body=document.getElementById('financeSheetBody'),summary=document.getElementById('financeSheetSummary'),notice=document.getElementById('financeSheetNotice');if(!body||!summary||!notice)return;
- const unlocked=!!budgetData,matching=unlocked&&finance.activePeriod===budgetData.activePeriod,items=unlocked?budgetData.items||[]:[],cards=finance.cards||[],totals=financeSheetTotals(cards,items);
- document.getElementById('financeSheetPeriod').textContent='Kart dönemi: '+finance.activePeriod+(unlocked?' · Bütçe dönemi: '+budgetData.activePeriod:'');
- document.getElementById('financeSheetVaultButton').textContent=unlocked?'Kasayı Kilitle':'Kasayı Aç';
- notice.textContent=!unlocked?'Bütçe kasası kilitli. Gelir/gider ve birleşik bakiyeler gizli.':!matching?'Kart ve bütçe dönemleri farklı. Birleşik hesaplama için dönemleri eşitleyin.':'Kayıtları düzenlemek için ilgili satırdaki Düzenle düğmesini kullanın.';
- const money=(value,c='TRY')=>escapeHTML(financeMoney(value,c)),date=value=>value?escapeHTML(value.slice(0,10).split('-').reverse().join('.')):'—';
- const cell=(value='',cls='')=>'<td class="'+cls+'">'+value+'</td>',num=(value,c='TRY',cls='')=>cell(value==null?'—':money(value,c),'finance-number '+cls);
- const section=(label)=>'<tr class="sheet-group"><th colspan="8" scope="rowgroup">'+escapeHTML(label)+'</th></tr>';
- const empty=(message)=>'<tr><td colspan="8" class="note">'+escapeHTML(message)+'</td></tr>';
- const budgetRows=(type)=>items.filter(x=>x.type===type).map(x=>{
-  const inc=type==='income',id=Number(x.id);
-  return '<tr>'+cell('—')+cell(escapeHTML(x.name))+num(inc?null:x.planned)+num(inc?null:x.planned)+num(inc?x.planned:null,'TRY','sheet-income')+cell(date(x.date))+num(x.actual)+cell('<button class="btn sheet-edit" onclick="openFinanceSheetBudget(\''+type+'\','+id+')">Düzenle</button>')+'</tr>';
- }).join('')||empty('Henüz kayıt yok.');
- const cardRows=(owner)=>{
-  const rows=cards.filter(x=>cardOwner(x)===owner);
-  let result=rows.map(x=>'<tr>'+cell(escapeHTML(owner))+cell('<b>'+escapeHTML(x.bank)+' '+escapeHTML(x.name)+'</b>'+(x.last4?'<small> · •••• '+escapeHTML(x.last4)+'</small>':'')+'<small> · '+escapeHTML(x.currency)+'</small>')+num(x.minimumPayment,x.currency)+num(x.statementDebt,x.currency)+num(null)+cell(date(x.dueDate)+(x.dueDate&&x.dueDate<todayISO()&&cardRemaining(x)>0?' <span class="dangerText">Gecikti</span>':''))+num(x.paidAmount,x.currency)+cell('<button class="btn sheet-edit" onclick="openFinanceSheetCard('+Number(x.id)+')">Düzenle</button>')+'</tr>').join('');
-  if(!result)result=empty('Bu kişiye ait kart kaydı yok.');
-  result+=financeSheetTotals(rows,[]).cardTotals.map(t=>'<tr class="sheet-subtotal">'+cell('')+cell('Kart toplamı · '+escapeHTML(t.currency))+num(t.min,t.currency)+num(t.max,t.currency)+num(null)+cell('')+num(t.paid,t.currency)+cell('')+'</tr>').join('');
-  return result;
+function fpRowsFor(d){
+ return [...d.items.map(x=>({kind:x.type,id:x.id,title:x.name,subtitle:x.type==='expense'&&x.excludeFromCashFlow?'Nakit akışı dışında':x.fixed?'Her ay tekrarlanır':'',currency:'TRY',plan:Number(x.planned||0),actual:Number(x.actual||0),remaining:x.completed?0:Math.max(0,fpCents(x.planned)-fpCents(x.actual))/100,date:x.date,completed:x.completed,editable:d.budgetEditable,excluded:!!x.excludeFromCashFlow})),
+ ...d.cards.map(x=>({kind:'card',id:x.id,title:[x.bank,x.name].filter(Boolean).join(' '),subtitle:cardOwner(x)+(x.last4?' · •••• '+x.last4:''),owner:cardOwner(x),currency:x.currency||'TRY',plan:Number(x.statementDebt||0),actual:Number(x.paidAmount||0),remaining:Math.max(0,fpCents(x.statementDebt)-fpCents(x.paidAmount))/100,min:Number(x.minimumPayment||0),minRemaining:Math.max(0,fpCents(x.minimumPayment)-fpCents(x.paidAmount))/100,date:x.dueDate,editable:d.cardEditable}))];
+}
+function fpRenderRows(){
+ const d=fpData(),search=String(fpEl('fpSearch').value||'').trim().toLocaleLowerCase('tr-TR'),all=fpRowsFor(d),rows=all.filter(x=>(fpMode==='all'||x.kind===fpMode)&&(!search||[x.title,x.subtitle,x.owner].join(' ').toLocaleLowerCase('tr-TR').includes(search)));
+ document.querySelectorAll('[data-fp-filter]').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.fpFilter===fpMode)));
+ const groups=[['income','Gelirler'],['expense','Giderler'],['card','Kredi kartları · Nalan','Nalan'],['card','Kredi kartları · Barış','Barış']];
+ const render=(r)=>{
+  const [cls,label]=fpStatus(r),money=value=>fpMoney(value,r.currency),action=r.editable?'<button class="btn fp-edit" onclick="fpEdit(\''+r.kind+'\','+Number(r.id)+')">Düzenle</button>':'<span class="fp-fine">Arşiv</span>';
+  return '<tr><td><span class="fp-row-title">'+escapeHTML(r.title)+'</span><small>'+escapeHTML(r.subtitle||({income:'Gelir',expense:'Gider',card:'Kart'})[r.kind])+'</small></td><td class="fp-amount">'+money(r.plan)+(r.kind==='card'?'<small>Asgari '+money(r.min)+'</small>':'')+'</td><td class="fp-amount">'+money(r.actual)+'</td><td class="fp-amount">'+money(r.remaining)+(r.kind==='card'?'<small>Asgari kalan '+money(r.minRemaining)+'</small>':'')+'</td><td>'+fpDate(r.date)+'<br><span class="fp-pill '+cls+'">'+escapeHTML(label)+'</span></td><td>'+action+'</td></tr>';
  };
- body.innerHTML=section('GELİRLER')+(unlocked?budgetRows('income')+'<tr class="sheet-subtotal">'+cell('')+cell('Toplam gelir')+num(null)+num(null)+num(totals.income,'TRY','sheet-income')+cell('')+num(null)+cell('')+'</tr>':empty('Gelirleri görmek için bütçe kasasını açın.'))+
- section('SABİT / DİĞER GİDERLER')+(unlocked?budgetRows('expense')+'<tr class="sheet-subtotal">'+cell('')+cell('Toplam gider')+num(totals.expense)+num(totals.expense)+num(null)+cell('')+num(null)+cell('')+'</tr>':empty('Giderleri görmek için bütçe kasasını açın.'))+
- section('NALAN · KREDİ KARTLARI')+cardRows('Nalan')+section('BARIŞ · KREDİ KARTLARI')+cardRows('Barış');
- const tile=(label,value,c='TRY')=>'<div><small>'+escapeHTML(label)+'</small><b class="'+(value<0?'dangerText':'')+'">'+money(value,c)+'</b></div>';
- summary.innerHTML=(matching?tile('Toplam planlanan gelir',totals.income)+tile('Min. toplam ödeme (TRY)',totals.minimumOut)+tile('Max. toplam ödeme (TRY)',totals.maximumOut)+tile('Min. ödeme sonrası bakiye (TRY)',totals.minBalance)+tile('Max. ödeme sonrası bakiye (TRY)',totals.maxBalance):'')+
- totals.cardTotals.map(t=>tile('Kart asgari toplamı · '+t.currency,t.min,t.currency)+tile('Kart hesap özeti toplamı · '+t.currency,t.max,t.currency)).join('');
+ fpEl('fpRows').innerHTML=groups.filter(g=>fpMode==='all'||fpMode===g[0]).map(([kind,title,owner])=>{
+  const group=rows.filter(r=>r.kind===kind&&(!owner||r.owner===owner));
+  const available=kind==='card'?d.hasCards:d.hasBudget;
+  const empty=!available?(kind==='card'?'Bu döneme ait kart kaydı yok.':!budgetData?'Gelir ve giderler için kasayı açın.':'Bu döneme ait bütçe kaydı yok.'):search?'Eşleşme yok.':'Henüz kayıt yok.';
+  return '<tr class="fp-group"><th colspan="6">'+title+' <span class="fp-fine">· '+group.length+'</span></th></tr>'+(group.length?group.map(render).join(''):'<tr><td colspan="6" class="fp-empty">'+escapeHTML(empty)+'</td></tr>');
+ }).join('');
 }
 function renderFinanceDashboard(){
- renderFinanceSheet();
- dashCardDebt.textContent=groupTotals('statementDebt');dashStatementRemaining.textContent=groupTotals('remaining');dashMinimum.textContent=groupTotals('minimumPayment');
- const due30Cards=finance.cards.filter(x=>x.dueDate&&daysFromToday(x.dueDate)>=0&&daysFromToday(x.dueDate)<=30);dashDue30.textContent=groupTotals('remaining',due30Cards);
- const upcoming=paymentEvents().filter(x=>daysFromToday(x.date)<=30).slice(0,10);dashboardUpcoming.innerHTML=upcoming.map(x=>{const d=daysFromToday(x.date),late=d<0&&!x.done;return `<div class="item ${late?'overdue':''}"><b>${escapeHTML(x.title)}</b>${late?' <span class="dangerText">GECİKTİ</span>':''}<br><small>${x.date} · ${financeMoney(x.amount,x.currency)} · ${x.type==='card'?'Kredi kartı':'Gider'}${x.done?' · Tamamlandı':''}</small></div>`}).join('')||'<p>Önümüzdeki 30 gün için ödeme bulunmuyor.</p>';
- const max=Math.max(1,...finance.cards.map(x=>Number(x.statementDebt||0)));dashboardCards.innerHTML=finance.cards.map(x=>`<div class="progress-row"><div class="progress-label"><span>${escapeHTML(x.bank)} ${escapeHTML(x.name)}</span><b>${financeMoney(x.statementDebt,x.currency)}</b></div><div class="progress-track"><div class="progress-fill" style="width:${Math.min(100,Number(x.statementDebt||0)/max*100)}%"></div></div></div>`).join('')||'<p>Kredi kartı kaydı yok.</p>';
- if(!budgetData)dashboardBudget.innerHTML='<div class="locked-panel"><div><b>Bütçe kasası kilitli</b><br><small>Gelir, gider ve bakiye rakamları gizleniyor.</small></div><button class="btn primary" onclick="show(\'budget\')">Kasayı Aç</button></div>';
- else{const ip=budgetSum('income','planned'),ep=budgetSum('expense','planned'),ia=budgetSum('income','actual'),ea=budgetSum('expense','actual');dashboardBudget.innerHTML=`<div class="kpi"><div><b>${financeMoney(ip,'TRY')}</b>Planlanan Gelir</div><div><b>${financeMoney(ep,'TRY')}</b>Planlanan Gider</div><div><b>${financeMoney(ip-ep,'TRY')}</b>Planlanan Bakiye</div><div><b>${financeMoney(ia-ea,'TRY')}</b>Gerçekleşen Bakiye</div></div><p><button class="btn" onclick="show('budget')">Gelir ve Gider Detayı</button></p>`}
- const warnings=[];finance.cards.forEach(x=>{const d=x.dueDate?daysFromToday(x.dueDate):null;if(d!==null&&d<0&&cardRemaining(x)>0)warnings.push(`${x.bank} ${x.name}: son ödeme tarihi geçti.`);else if(d!==null&&d<=7&&d>=0&&cardRemaining(x)>0)warnings.push(`${x.bank} ${x.name}: son ödemeye ${d} gün kaldı.`);if(Number(x.plannedPayment||0)<Number(x.minimumPayment||0)&&Number(x.minimumPayment||0)>0)warnings.push(`${x.bank} ${x.name}: planlanan ödeme asgari tutarın altında.`)});if(budgetData)budgetData.items.filter(x=>x.type==='expense'&&!x.completed&&x.date&&daysFromToday(x.date)<0).forEach(x=>warnings.push(`${x.name}: ödeme tarihi geçti.`));travel.trips.forEach(x=>{const t=travelTotals(x);if(t.missing)warnings.push(`${x.title}: ${t.missing} masraf belgesi eksik.`);if(['Beyan Edildi','Mutabakat Bekliyor'].includes(x.status)&&t.balance)warnings.push(`${x.title}: seyahat mutabakatında ${financeMoney(Math.abs(t.balance),x.settlementCurrency)} açık fark var.`)});dashboardWarnings.innerHTML=warnings.map(x=>`<div class="item overdue">${escapeHTML(x)}</div>`).join('')||'<div class="item">Kritik finansal uyarı bulunmuyor.</div>'
+ const periodSelect=fpEl('fpPeriod');if(!periodSelect)return;
+ const periods=fpPeriods();if(!periods.includes(fpPeriodSelected))fpPeriodSelected=finance.activePeriod;
+ periodSelect.innerHTML=periods.map(x=>'<option value="'+escapeHTML(x)+'">'+escapeHTML(fpPeriodLabel(x))+'</option>').join('');periodSelect.value=fpPeriodSelected;
+ const d=fpData(),m=fpMetrics(d),complete=d.hasBudget&&d.hasCards,notice=fpEl('fpNotice'),notices=[];
+ if(!budgetData)notices.push('Gelir ve giderler kilitli. Kasayı açtığınızda nakit akışı görünür.');
+ else if(!d.hasBudget||!d.hasCards)notices.push('Bu ayın bütçe ve kart verileri birlikte mevcut değil. Birleşik tutarlar hesaplanmıyor.');
+ if(d.hasBudget&&d.hasCards&&!d.cardEditable&&!d.budgetEditable)notices.push('Geçmiş dönem · salt okunur kayıtlar.');
+ if(budgetData&&budgetData.activePeriod!==finance.activePeriod)notices.push('Aktif bütçe ve kart dönemleri farklı; Yeni dönem ile eşitleyebilirsiniz.');
+ notice.textContent=notices.join(' ');notice.classList.toggle('hidden',!notices.length);
+ fpEl('fpVault').textContent=budgetData?'Kasayı Kilitle':'Kasayı Aç';fpEl('fpAddIncome').disabled=!!budgetData&&!d.budgetEditable;fpEl('fpAddExpense').disabled=!!budgetData&&!d.budgetEditable;fpEl('fpAddCard').disabled=!d.cardEditable;
+ const tile=(label,v,sub,sign=false)=>'<div class="fp-kpi"><small>'+label+'</small><b class="'+(sign&&v!==null?(v<0?'fp-negative':'fp-positive'):'')+'">'+fpMoney(v)+'</b><span>'+sub+'</span></div>';
+ fpEl('fpKpis').innerHTML=tile('Planlanan gelir',d.hasBudget?m.expected:null,d.hasBudget?'Alınan: '+fpMoney(m.received):'Bütçe kaydı gerekli')+
+ tile('Gerçekleşen ödemeler',complete?m.actualOut:null,complete?'Giderler + TRY kart ödemeleri':'Aynı aya ait iki kayıt gerekli')+
+ tile('Kalan tam ödeme yükümlülüğü',complete?m.fullRemaining:null,complete?'Asgariyle kalan: '+fpMoney(m.minRemaining):'Aynı aya ait iki kayıt gerekli')+
+ tile('Gerçekleşen net nakit akışı',complete?m.netActual:null,'Tahsilat eksi gerçekleşen ödeme',true);
+ const scenario=(title,amount,balance)=>'<div class="fp-scenario"><label>'+title+'</label><b class="'+(balance<0?'fp-negative':'fp-positive')+'">'+fpMoney(balance)+'</b><small>Ayın toplam ödemesi: '+fpMoney(amount)+'</small></div>';
+ fpEl('fpScenarios').innerHTML=complete?scenario('Asgari ödeme sonrası planlanan bakiye',m.minBudget,m.minBalance)+scenario('Tam ödeme sonrası planlanan bakiye',m.fullBudget,m.fullBalance)+'<p>Gelir planı eksi kart harici giderler ve ilgili kart tutarı. Gerçekleşen ödemeler bu aylık planın içinde yer alır.</p>':'<p>Gelir, gider ve kart verileri aynı dönem için mevcut olduğunda hesaplanır.</p>';
+ fpEl('fpCardTotals').innerHTML=m.cardTotals.map(t=>'<div class="fp-scenario"><label>'+escapeHTML(t.currency)+' · '+t.count+' kart · Hesap özeti '+fpMoney(t.statement,t.currency)+'</label><b>'+fpMoney(t.remaining,t.currency)+'</b><small>Kalan asgari: '+fpMoney(t.minRemaining,t.currency)+'</small><div class="fp-progress"><span style="width:'+Math.min(100,Math.max(0,t.statement?t.paid/t.statement*100:0))+'%"></span></div><small>Ödenen: '+fpMoney(t.paid,t.currency)+'</small></div>').join('')||'<p>Kart kaydı bulunmuyor.</p>';
+ const pending=fpRowsFor(d).filter(r=>r.editable&&r.kind!=='income'&&!r.excluded&&r.remaining>0&&r.date&&daysFromToday(r.date)<=30).sort((a,b)=>a.date.localeCompare(b.date));
+ fpEl('fpUpcoming').innerHTML=pending.slice(0,8).map(r=>'<div class="fp-event"><div><b>'+escapeHTML(r.title)+'</b><small class="'+(r.date<todayISO()?'fp-negative':'')+'">'+fpDate(r.date)+(r.date<todayISO()?' · Gecikti':'')+'</small></div><strong>'+fpMoney(r.remaining,r.currency)+'</strong></div>').join('')+(pending.length>8?'<p>'+String(pending.length-8)+' başka ödeme kayıtlı.</p>':'')||'<p>Bu dönemde takip edilecek açık ödeme görünmüyor.</p>';
+ fpRenderRows();
+}
+function renderFinanceSheet(){renderFinanceDashboard()}
+function fpFlash(message){fpEl('fpFlash').textContent=message}
+function fpInput(name,label,value='',type='text',attrs=''){return '<div><label for="fpField_'+name+'">'+label+'</label><input id="fpField_'+name+'" name="'+name+'" type="'+type+'" value="'+escapeHTML(value??'')+'" '+attrs+'></div>'}
+function fpNumber(name,label,value){return fpInput(name,label,value??'','number','min="0" step="0.01" inputmode="decimal"')}
+function fpSelect(name,label,options,value){return '<div><label for="fpField_'+name+'">'+label+'</label><select id="fpField_'+name+'" name="'+name+'">'+options.map(x=>'<option value="'+escapeHTML(x)+'"'+(x===value?' selected':'')+'>'+escapeHTML(x)+'</option>').join('')+'</select></div>'}
+function fpCheck(name,label,value){return '<label class="fp-check"><input type="checkbox" name="'+name+'"'+(value?' checked':'')+'>'+label+'</label>'}
+function fpFillActual(kind){const total=fpEl('fpField_'+(kind==='card'?'statementDebt':'planned')),actual=fpEl('fpField_'+(kind==='card'?'paidAmount':'actual'));if(total&&actual){actual.value=total.value||'0';const done=fpEl('fpForm').elements.completed;if(done)done.checked=true;actual.focus()}}
+function fpNotes(value){return '<label for="fpField_notes">Not</label><textarea name="notes" id="fpField_notes" rows="2">'+escapeHTML(value||'')+'</textarea>'}
+function fpShowEditor(title,subtitle,html,editor,saveLabel='Kaydet'){
+ fpEditor=editor;fpEl('fpDialogTitle').textContent=title;fpEl('fpDialogSubtitle').textContent=subtitle;fpEl('fpFields').innerHTML=html;fpEl('fpError').textContent='';fpEl('fpDelete').classList.toggle('hidden',editor.id==null);fpEl('fpSave').textContent=saveLabel;fpEl('fpSave').disabled=false;fpEl('fpDelete').disabled=false;
+ const dialog=fpEl('fpDialog');dialog.oncancel=e=>{e.preventDefault();fpClose()};if(!dialog.open)dialog.showModal();
+}
+function fpClose(){if(fpBusy)return;const dialog=fpEl('fpDialog');if(dialog.open)dialog.close();fpEl('fpFields').innerHTML='';fpEl('fpError').textContent='';fpEditor=null}
+function fpToggleVault(){if(budgetData){fpClose();lockBudget();return}fpOpenVault()}
+function fpOpenVault(after=null){
+ const has=!!getBudgetVaultRaw();
+ fpShowEditor(has?'Bütçe kasasını aç':'Bütçe kasası oluştur','Gelir ve gider verileri şifreli saklanır.',fpInput('password','Şifre','','password','required autocomplete="current-password"')+(has?'':fpInput('repeat','Şifre tekrar','','password','required minlength="6" autocomplete="new-password"')),{kind:'vault',after},has?'Kasayı Aç':'Kasa Oluştur');
+}
+function fpEdit(kind,id=null){
+ if(!['income','expense','card'].includes(kind))return;
+ if(kind!=='card'&&!budgetData){fpOpenVault(kind);return}
+ const d=fpData();if(kind==='card'?!d.cardEditable:!d.budgetEditable){fpFlash('Bu dönem arşivde. Aktif dönemi seçin.');return}
+ const x=id==null?{}:(kind==='card'?finance.cards:budgetData.items).find(r=>Number(r.id)===Number(id));if(!x)return;
+ const fields=kind==='card'?'<div class="fp-fields">'+fpSelect('owner','Kart sahibi',['Barış','Nalan'],id==null?'Barış':cardOwner(x))+fpSelect('currency','Para birimi',['TRY','USD','EUR','GBP',...(!['TRY','USD','EUR','GBP'].includes(x.currency)&&x.currency?[x.currency]:[])],x.currency||'TRY')+fpInput('bank','Banka',x.bank,'text','required')+fpInput('name','Kart adı',x.name,'text','required')+fpNumber('statementDebt','Hesap özeti / tam ödeme',x.statementDebt)+fpNumber('minimumPayment','Asgari ödeme',x.minimumPayment)+fpNumber('paidAmount','Bu ay ödenen toplam',x.paidAmount)+fpInput('dueDate','Son ödeme tarihi',x.dueDate,'date')+fpNumber('plannedPayment','Planlanan ödeme',x.plannedPayment)+fpInput('statementDate','Hesap kesim tarihi',x.statementDate,'date')+fpInput('last4','Son 4 hane (isteğe bağlı)',x.last4,'text','maxlength="4" pattern="[0-9]{4}" inputmode="numeric"')+fpNumber('interestRate','Aylık faiz (%)',x.interestRate)+'</div>'+fpNotes(x.notes):
+ fpInput('name',kind==='income'?'Gelir adı':'Gider adı',x.name,'text','required')+'<div class="fp-fields">'+fpNumber('planned','Planlanan tutar (TRY)',x.planned)+fpNumber('actual',kind==='income'?'Alınan toplam (TRY)':'Ödenen toplam (TRY)',x.actual)+fpInput('date',kind==='income'?'Tahsilat tarihi':'Son ödeme tarihi',x.date,'date')+'</div>'+fpCheck('completed',kind==='income'?'Tahsilat tamamlandı':'Ödeme tamamlandı',x.completed)+fpCheck('fixed','Yeni dönemlerde tutarı kopyala',x.fixed)+(kind==='expense'?fpCheck('excludeFromCashFlow','Bu gider kart ödemesi olarak zaten sayılıyor; nakit akışına tekrar ekleme',x.excludeFromCashFlow):'')+fpNotes(x.notes);
+ fpShowEditor((id==null?'Yeni ':'Düzenle · ')+({income:'Gelir',expense:'Gider',card:'Kredi kartı'})[kind],fpPeriodLabel(d.period),fields+'<p><button type="button" class="btn" onclick="fpFillActual(\''+kind+'\')">'+(kind==='income'?'Planlanan tutarı alındı olarak gir':kind==='card'?'Hesap özetini ödendi olarak gir':'Planlanan tutarı ödendi olarak gir')+'</button></p>',{kind,id,period:d.period});
+}
+function fpOpenMonth(){
+ if(!budgetData){fpOpenVault('month');return}
+ const max=[finance.activePeriod,budgetData.activePeriod].sort().pop(),next=finance.activePeriod!==budgetData.activePeriod?max:(()=>{const [y,m]=max.split('-').map(Number),d=new Date(y,m,1);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')})();
+ fpShowEditor('Yeni finans dönemi','Kart ve bütçe kayıtları birlikte yönetilir.',fpInput('period','Açılacak ay',next,'month','required')+'<p class="fp-fine">Önceki aktif dönemler arşivlenir. Tekrarlanan bütçe tutarları korunur; diğer tutarlar, ödemeler ve kart ekstreleri yeni ayda sıfırlanır. Eski dönemler silinmez.</p>',{kind:'month'},'Yeni Dönemi Aç');
+}
+function fpNextId(rows){return Math.max(Date.now(),...rows.map(x=>Number(x.id)||0))+1}
+function fpReadNumber(fd,key){const value=fd.get(key);if(value==null||value==='')return 0;const n=Number(value);if(!Number.isFinite(n)||n<0)throw Error('Tutarlar geçerli, negatif olmayan sayılar olmalıdır.');return Math.round(n*100)/100}
+async function fpSaveBudgetData(next){
+ if(!budgetKey||!budgetData)throw Error('Bütçe kasası kilitli.');
+ const raw=JSON.parse(getBudgetVaultRaw()),salt=b64ToBytes(raw.salt);
+ await encryptBudget(next,budgetKey,salt);budgetData=next;
+}
+function fpSaveFinanceData(next){const old=finance;finance=next;try{saveFinance(false)}catch(e){finance=old;throw e}}
+async function fpUnlock(fd){
+ const p=String(fd.get('password')||''),raw=getBudgetVaultRaw();
+ if(raw){
+  const vault=JSON.parse(raw),salt=b64ToBytes(vault.salt),key=await deriveBudgetKey(p,salt),plain=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64ToBytes(vault.iv)},key,b64ToBytes(vault.data)),data=JSON.parse(new TextDecoder().decode(plain));
+  if(!data||typeof data!=='object'||!Array.isArray(data.items))throw Error('Bütçe verisi okunamıyor.');
+  data.items=data.items.map(normalizeBudgetItem);data.history=Array.isArray(data.history)?data.history:[];data.overdrafts=(data.overdrafts||[]).map(normalizeOverdraft);data.debtExtraPayment=Number(data.debtExtraPayment||0);data.activePeriod=data.activePeriod||currentMonth();budgetKey=key;budgetData=data;
+ }else{
+  if(p.length<6||p!==fd.get('repeat'))throw Error('Şifre en az 6 karakter olmalı ve iki giriş eşleşmelidir.');
+  const salt=crypto.getRandomValues(new Uint8Array(16)),key=await deriveBudgetKey(p,salt),data={activePeriod:finance.activePeriod||currentMonth(),items:defaultBudgetItems(),history:[],overdrafts:[],debtExtraPayment:0};await encryptBudget(data,key,salt);budgetKey=key;budgetData=data;
+ }
+}
+function fpAdvanceData(current,target,kind){
+ if(current.activePeriod===target)return current;
+ if(target<current.activePeriod)throw Error('Geçmiş döneme geri açılamaz.');
+ if((current.history||[]).some(x=>x.period===current.activePeriod||x.period===target))throw Error('Bu dönem zaten arşivde. Arşiv kayıtları üzerine yazılmaz.');
+ const key=kind==='card'?'cards':'items',rows=current[key],closed={period:current.activePeriod,closedAt:new Date().toISOString(),[key]:rows.map(x=>({...x}))};
+ const next=kind==='card'?rows.map(x=>normalizeCard({...x,owner:cardOwner(x),statementDate:'',dueDate:'',statementDebt:0,minimumPayment:0,plannedPayment:0,paidAmount:0})):rows.map(x=>normalizeBudgetItem({...x,planned:x.fixed?x.planned:0,actual:0,date:'',completed:false}));
+ return {...current,activePeriod:target,[key]:next,history:[...(current.history||[]),closed]};
+}
+async function fpAdvanceMonth(target){
+ if(!budgetData||!/^\d{4}-(0[1-9]|1[0-2])$/.test(target))throw Error('Geçerli ay ve açık bütçe kasası gerekli.');
+ if(target===finance.activePeriod&&target===budgetData.activePeriod)throw Error('Bu dönem zaten aktif.');
+ const nextFinance=fpAdvanceData(finance,target,'card'),nextBudget=fpAdvanceData(budgetData,target,'budget'),previousBudget=budgetData,previousRaw=getBudgetVaultRaw();
+ if(nextBudget!==previousBudget)await fpSaveBudgetData(nextBudget);
+ try{if(nextFinance!==finance)fpSaveFinanceData(nextFinance)}catch(e){if(nextBudget!==previousBudget){setBudgetVaultRaw(previousRaw);budgetData=previousBudget}throw e}
+ fpPeriodSelected=target;
+}
+async function fpSubmit(){
+ if(fpBusy||!fpEditor)return;const editor=fpEditor,fd=new FormData(fpEl('fpForm'));fpBusy=true;fpEl('fpSave').disabled=true;fpEl('fpDelete').disabled=true;fpEl('fpError').textContent='';
+ try{
+  if(editor.kind==='vault'){
+   try{await fpUnlock(fd)}catch(e){throw Error(e.name==='OperationError'?'Şifre yanlış veya kasa verisi okunamıyor.':e.message)}
+   fpPeriodSelected=budgetData.activePeriod;
+  }else if(editor.kind==='month')await fpAdvanceMonth(String(fd.get('period')||''));
+  else if(editor.kind==='card'){
+   if(editor.period!==finance.activePeriod)throw Error('Aktif dönem değişti. Yeniden açın.');
+   const old=finance.cards.find(x=>Number(x.id)===Number(editor.id))||{},id=editor.id??fpNextId(finance.cards);
+   const x=normalizeCard({...old,id,owner:String(fd.get('owner')),currency:String(fd.get('currency')),bank:String(fd.get('bank')||'').trim(),name:String(fd.get('name')||'').trim(),last4:String(fd.get('last4')||''),statementDebt:fpReadNumber(fd,'statementDebt'),minimumPayment:fpReadNumber(fd,'minimumPayment'),paidAmount:fpReadNumber(fd,'paidAmount'),plannedPayment:fpReadNumber(fd,'plannedPayment'),interestRate:fpReadNumber(fd,'interestRate'),statementDate:String(fd.get('statementDate')||''),dueDate:String(fd.get('dueDate')||''),notes:String(fd.get('notes')||'')});
+   if(!x.bank||!x.name)throw Error('Banka ve kart adı gerekli.');if(x.minimumPayment>x.statementDebt)throw Error('Asgari tutar hesap özeti borcunu aşamaz.');if(x.last4&&!/^\d{4}$/.test(x.last4))throw Error('Son 4 hane yalnızca dört rakam olmalı.');
+   const cards=editor.id==null?[...finance.cards,x]:finance.cards.map(r=>Number(r.id)===Number(id)?x:r);fpSaveFinanceData({...finance,cards});
+  }else{
+   if(!budgetData||editor.period!==budgetData.activePeriod)throw Error('Aktif bütçe dönemi değişti. Yeniden açın.');
+   const old=budgetData.items.find(x=>Number(x.id)===Number(editor.id))||{},id=editor.id??fpNextId(budgetData.items);
+   const x=normalizeBudgetItem({...old,id,type:editor.kind,name:String(fd.get('name')||'').trim(),planned:fpReadNumber(fd,'planned'),actual:fpReadNumber(fd,'actual'),date:String(fd.get('date')||''),completed:fd.has('completed'),fixed:fd.has('fixed'),excludeFromCashFlow:editor.kind==='expense'&&fd.has('excludeFromCashFlow'),notes:String(fd.get('notes')||'')});
+   if(!x.name)throw Error('Kalem adı gerekli.');
+   const items=editor.id==null?[...budgetData.items,x]:budgetData.items.map(r=>Number(r.id)===Number(id)?x:r);await fpSaveBudgetData({...budgetData,items});
+  }
+  fpBusy=false;fpClose();renderFinanceDashboard();fpFlash(editor.kind==='vault'?'Bütçe kasası açıldı.':editor.kind==='month'?'Yeni dönem açıldı.':'Kayıt güncellendi.');
+  if(editor.kind==='vault'&&editor.after==='month')fpOpenMonth();else if(editor.kind==='vault'&&editor.after)fpEdit(editor.after);
+ }catch(e){fpEl('fpError').textContent=e.message||'Kayıt işlemi tamamlanamadı.'}finally{fpBusy=false;fpEl('fpSave').disabled=false;fpEl('fpDelete').disabled=false}
+}
+async function fpRemove(){
+ if(fpBusy||fpEditor?.id==null)return;const editor=fpEditor;if(!confirm('Bu kayıt yalnızca aktif dönemden silinsin mi?'))return;fpBusy=true;fpEl('fpDelete').disabled=true;fpEl('fpSave').disabled=true;
+ try{
+  if(editor.kind==='card'){if(editor.period!==finance.activePeriod)throw Error('Aktif dönem değişti.');fpSaveFinanceData({...finance,cards:finance.cards.filter(x=>Number(x.id)!==Number(editor.id))})}
+  else{if(!budgetData||editor.period!==budgetData.activePeriod)throw Error('Aktif dönem değişti.');await fpSaveBudgetData({...budgetData,items:budgetData.items.filter(x=>Number(x.id)!==Number(editor.id))})}
+  fpBusy=false;fpClose();renderFinanceDashboard();fpFlash('Kayıt silindi.');
+ }catch(e){fpEl('fpError').textContent=e.message||'Kayıt silinemedi.'}finally{fpBusy=false;fpEl('fpDelete').disabled=false;fpEl('fpSave').disabled=false}
 }
 function setCalendarMonth(month){if(!month)return;calendarMonthValue=month;renderPaymentCalendar()}
 function changeCalendarMonth(delta){const [y,m]=calendarMonthValue.split('-').map(Number),d=new Date(y,m-1+delta,1);calendarMonthValue=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}`;renderPaymentCalendar()}
