@@ -1008,36 +1008,32 @@
       "organization": "Royal Brunei Airlines",
       "country": "Brunei Darussalam",
       "category": "Airline Ancillary Retailing / Digital Commerce",
-      "publishedDate": null,
+      "publishedDate": "2026-12-15",
       "deadline": "2027-01-29T09:00:00Z",
       "detectedAt": "2026-12-18T18:12:10.170Z",
       "relevance": "High",
-      "summary": "Royal Brunei Airlines, ancillary ürünler ve havayolu retailing çözümleri için resmî RFI yayımladı. İlan; mevcut sistemlerle entegrasyon, mevcut ve gelecekteki ağ gereksinimlerini destekleme, teknoloji/strateji ve ticari modelleri kapsıyor. RFI bağlayıcı bir satın alma taahhüdü değil; ancak RB’nin ilgi duyduğu çözümler için seçilen katılımcıların sonraki RFP sürecine davet edilebileceğini açıkça belirtiyor.",
+      "summary": "Royal Brunei Airlines, mevcut Hitit Crane PSS üzerinde ek ürün satışını iyileştirmek ve yeni retailing hizmetlerini değerlendirmek için resmî RFI yayımladı. Bu, mevcut müşteride retailing kapsamını genişletme fırsatıdır; PSS değişimi veya kesin RFP değildir.",
       "products": [
-        "Crane PAX - Passenger Services System",
         "Crane IBE - Internet Booking Engine",
-        "Crane MA - Merchandising & Ancillaries",
-        "Crane CM - Communication Manager",
-        "Crane LL - Loyalty Layer",
-        "Crane CCL - Customer Care Layer",
-        "Crane BPI - Business Performance Index"
+        "Crane MA - Mobile Application",
+        "Hitit Oxygen - Retailing (uygunluk ve kapsam teyidi gerekli)"
       ],
       "sourceName": "Royal Brunei Airlines Resmî RFP/Tender Sayfası",
       "url": "https://www.flyroyalbrunei.com/brunei/en/about-rb/careers-and-rfp/request-for-information-rfi-airline-ancillary-products-and-retailing-solutions/",
       "official": true,
-      "status": "Open RFI / Early-stage procurement",
-      "procurementType": "Request for Information (RFI); olası sonraki RFP",
+      "status": "Open",
+      "procurementType": "Request for Information (RFI)",
       "commercialPriority": "P1",
       "recommendation": "Pursue",
-      "incumbent": "Açıklanmadı",
-      "incumbentPss": "Unknown",
+      "incumbent": "Hitit",
+      "incumbentPss": "Hitit Crane PSS",
       "incumbentDcs": "Unknown",
-      "incumbentConfidence": "Unknown",
-      "contractEndBasis": "Unknown",
+      "incumbentConfidence": "Resmî RFI ile doğrulandı",
+      "contractEndBasis": "Hitit’in 2022 geçiş duyurusu, sözleşme süresini 2031’e kadar olarak belirtiyor; kesin bitiş tarihi bu RFI’da yer almıyor.",
       "renewalSignal": "Resmî RFI, RB’nin ancillary ve retailing yetenekleri ile mevcut/future network ihtiyaçları için pazar çözümlerini, entegrasyon kapasitesini ve ticari modelleri değerlendirdiğini; uygun katılımcıların sonraki RFP’ye davet edilebileceğini belirtiyor.",
       "expectedDecisionDate": "Açıklanmadı; RFI yanıtı sonrasında seçilen katılımcılar sonraki RFP’ye davet edilebilir.",
       "futureRationale": "29 Ocak 2027, 17:00 Brunei saati (UTC+8) son tarihli resmî RFI, geleceğe dönük ancillary/retailing satın alma hazırlığını ve sonraki RFP olasılığını doğruluyor.",
-      "qualificationNotes": "Yanıt PDF, PowerPoint veya uygun elektronik formatta RB Tender Committee’e gönderilmeli. RFI kesin satın alma veya ihale ödülü değildir; ilk hedef, Crane’in ancillary, retailing, IBE, müşteri/veri ve iletişim yeteneklerini RB’nin mevcut sistem entegrasyonu ve ticari modeli bağlamında konumlandırmaktır.",
+      "qualificationNotes": "Mevcut koltuk, bagaj ve upgrade satışını optimize etme; eSIM, havalimanı hizmetleri, yurt dışı lounge, otel/tur ve transferleri değerlendirme. Yanıtta profil, çözümler ve faydaları, referanslar, uygulama takvimi ve ticari model ile ortaklık sorumlulukları isteniyor. Mevcut ve önerilen yetenekleri, iş ortağı bağımlılıklarını ve yol haritasını ayrı belirtin.",
       "evidence": [
         {
           "date": "2026-12-18",
@@ -1056,6 +1052,12 @@
           "type": "Future procurement signal",
           "detail": "RB, ilgi duyduğu ürün ve çözümler için seçilen katılımcıları sonraki RFP sürecine davet edebileceğini belirtiyor.",
           "sourceUrl": "https://www.flyroyalbrunei.com/brunei/en/about-rb/careers-and-rfp/request-for-information-rfi-airline-ancillary-products-and-retailing-solutions/"
+        },
+        {
+          "date": "2026-12-15",
+          "type": "Official RFI: incumbent PSS",
+          "detail": "RFI sayfa 3, mevcut yolcu servis sisteminin Hitit Crane PSS olduğunu doğruluyor.",
+          "sourceUrl": "https://www.flyroyalbrunei.com/wp-content/uploads/2026/12/RFI-Airline-Ancillary-Products-and-Retailing-Solutions-final-v2.pdf#page=3"
         }
       ]
     }
