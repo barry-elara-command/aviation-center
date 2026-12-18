@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
   "status": "ok",
-  "lastSuccessfulScan": "2026-12-18T21:43:40Z",
+  "lastSuccessfulScan": "2026-12-18T22:47:01Z",
   "lastSuccessfulRadarCommit": "65dd5c18d69b92e136580fda8d1a355a513f24ba",
-  "lastSuccessfulHeartbeat": "2026-12-18T21:43:40Z",
+  "lastSuccessfulHeartbeat": "2026-12-18T22:47:01Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-18T21:43:40Z",
+  "lastRunCompletedAt": "2026-12-18T22:47:01Z",
   "lastRunResult": "no_change",
   "lastErrorType": "source_connector_error",
   "lastErrorAt": "2026-12-18T01:45:06Z",
@@ -39,6 +39,16 @@
     {
       "organization": "Air Astana",
       "url": "https://tender.airastana.com/en/reference",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Ethiopian Airlines",
+      "url": "https://corporate.ethiopianairlines.com/media/Tender-Documents",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Air India",
+      "url": "https://www.airindia.com/in/en/airline-rfp.html",
       "priority": "rotate"
     }
   ]
