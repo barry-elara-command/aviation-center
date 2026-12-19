@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
-  "status": "ok",
+  "status": "error",
   "lastSuccessfulScan": "2026-12-19T10:47:43Z",
   "lastSuccessfulRadarCommit": "f99ca6ff33e4d494ad50c5735c7caad3b2f57af1",
   "lastSuccessfulHeartbeat": "2026-12-19T10:47:43Z",
@@ -9,8 +9,8 @@
   "lastRunCompletedAt": "2026-12-19T10:47:43Z",
   "lastRunResult": "no_change",
   "lastErrorType": "source_connector_error",
-  "lastErrorAt": "2026-12-19T00:43:28Z",
-  "lastErrorMessage": "Oman Air e-Procurement bağlantısı (https://e-procurement.omanair.com/Pages/LoginPage.aspx) web aracında Internal Error verdi; HTTP kodu belirtilmedi, ilan listesine erişilemedi.",
+  "lastErrorAt": "2026-12-19T11:39:45Z",
+  "lastErrorMessage": "Web connector: Air Niugini /about-us/px-tenders/ ve /en-pg/about-us/px-tenders/ sayfaları açılırken Internal Error (URL not accessible via this tool); HTTP kodu bildirilmedi.",
   "radarFile": "radar.json",
   "notes": "Bootstrap record. lastSuccessfulScan and lastSuccessfulRadarCommit reflect previously verified data. No automated scan has been verified since bootstrap.",
   "writePathVerified": true,
@@ -104,6 +104,16 @@
     {
       "organization": "Air Botswana (ihale listesi)",
       "url": "https://www.airbotswana.co.bw/tenders",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Air Niugini",
+      "url": "https://www.airniugini.com.pg/about-us/px-tenders/",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Fiji Airways",
+      "url": "https://portal.tenderlink.com/fijiair/alltenders/",
       "priority": "rotate"
     }
   ]
