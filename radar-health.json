@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
   "status": "ok",
-  "lastSuccessfulScan": "2026-12-19T13:39:45Z",
+  "lastSuccessfulScan": "2026-12-19T14:46:21Z",
   "lastSuccessfulRadarCommit": "f99ca6ff33e4d494ad50c5735c7caad3b2f57af1",
-  "lastSuccessfulHeartbeat": "2026-12-19T13:39:45Z",
+  "lastSuccessfulHeartbeat": "2026-12-19T14:46:21Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-19T13:39:45Z",
+  "lastRunCompletedAt": "2026-12-19T14:46:21Z",
   "lastRunResult": "no_change",
   "lastErrorType": "source_connector_error",
   "lastErrorAt": "2026-12-19T12:44:50Z",
@@ -129,6 +129,16 @@
     {
       "organization": "Air Zimbabwe",
       "url": "https://www.airzimbabwe.aero/procurement-notices/",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Camair-Co",
+      "url": "https://www.camair-co.cm/CF/en/annonces",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Air India Supplier Corner",
+      "url": "https://www.airindia.com/content/air-india/in/en/supplier-corner.html",
       "priority": "rotate"
     }
   ]
