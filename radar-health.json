@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
   "status": "ok",
-  "lastSuccessfulScan": "2026-12-19T02:45:27Z",
+  "lastSuccessfulScan": "2026-12-19T03:45:02Z",
   "lastSuccessfulRadarCommit": "65dd5c18d69b92e136580fda8d1a355a513f24ba",
-  "lastSuccessfulHeartbeat": "2026-12-19T02:45:27Z",
+  "lastSuccessfulHeartbeat": "2026-12-19T03:45:02Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-19T02:45:27Z",
+  "lastRunCompletedAt": "2026-12-19T03:45:02Z",
   "lastRunResult": "no_change",
   "lastErrorType": "source_connector_error",
   "lastErrorAt": "2026-12-19T00:43:28Z",
@@ -79,6 +79,11 @@
     {
       "organization": "RwandAir",
       "url": "https://www.rwandair.com/connect-with-us/tenders/",
+      "priority": "rotate"
+    },
+    {
+      "organization": "LOT Polish Airlines",
+      "url": "https://www.lot.com/is/en/corporate/for-suppliers",
       "priority": "rotate"
     }
   ]
