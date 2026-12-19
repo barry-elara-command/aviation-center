@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
-  "status": "error",
-  "lastSuccessfulScan": "2026-12-19T21:39:45Z",
+  "status": "ok",
+  "lastSuccessfulScan": "2026-12-19T23:49:12Z",
   "lastSuccessfulRadarCommit": "8221fcbb005e21373bc71e4782f406c935e07088",
-  "lastSuccessfulHeartbeat": "2026-12-19T21:39:45Z",
+  "lastSuccessfulHeartbeat": "2026-12-19T23:49:12Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-19T21:39:45Z",
+  "lastRunCompletedAt": "2026-12-19T23:49:12Z",
   "lastRunResult": "no_change",
   "lastErrorType": "web_source_access_error",
   "lastErrorAt": "2026-12-19T22:43:20Z",
@@ -184,6 +184,11 @@
     {
       "organization": "Asman Airlines (Kırgızistan kamu alımları)",
       "url": "https://zakupki.okmot.kg/",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Air Tanzania",
+      "url": "https://airtanzania.co.tz/tenders",
       "priority": "rotate"
     }
   ]
