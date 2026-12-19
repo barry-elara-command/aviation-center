@@ -9,8 +9,8 @@
   "lastRunCompletedAt": "2026-12-19T10:47:43Z",
   "lastRunResult": "no_change",
   "lastErrorType": "source_connector_error",
-  "lastErrorAt": "2026-12-19T11:39:45Z",
-  "lastErrorMessage": "Web connector: Air Niugini /about-us/px-tenders/ ve /en-pg/about-us/px-tenders/ sayfaları açılırken Internal Error (URL not accessible via this tool); HTTP kodu bildirilmedi.",
+  "lastErrorAt": "2026-12-19T12:44:50Z",
+  "lastErrorMessage": "Web connector: Pakistan International Airlines /corporate/business-with-pia/tenders sayfası açılırken Internal Error (URL not accessible via this tool); HTTP kodu bildirilmedi.",
   "radarFile": "radar.json",
   "notes": "Bootstrap record. lastSuccessfulScan and lastSuccessfulRadarCommit reflect previously verified data. No automated scan has been verified since bootstrap.",
   "writePathVerified": true,
@@ -114,6 +114,16 @@
     {
       "organization": "Fiji Airways",
       "url": "https://portal.tenderlink.com/fijiair/alltenders/",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Pakistan International Airlines",
+      "url": "https://www.piac.com.pk/corporate/business-with-pia/tenders",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Air Arabia",
+      "url": "https://suppliers.airarabia.com/",
       "priority": "rotate"
     }
   ]
