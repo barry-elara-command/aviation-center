@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
   "status": "ok",
-  "lastSuccessfulScan": "2026-12-19T01:43:44Z",
+  "lastSuccessfulScan": "2026-12-19T02:45:27Z",
   "lastSuccessfulRadarCommit": "65dd5c18d69b92e136580fda8d1a355a513f24ba",
-  "lastSuccessfulHeartbeat": "2026-12-19T01:43:44Z",
+  "lastSuccessfulHeartbeat": "2026-12-19T02:45:27Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-19T01:43:44Z",
+  "lastRunCompletedAt": "2026-12-19T02:45:27Z",
   "lastRunResult": "no_change",
   "lastErrorType": "source_connector_error",
   "lastErrorAt": "2026-12-19T00:43:28Z",
@@ -69,6 +69,16 @@
     {
       "organization": "Tunisair",
       "url": "https://www.tunisair.com/fr/appels-d-offres",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Uganda Airlines",
+      "url": "https://www.ugandairlines.com/tenders",
+      "priority": "rotate"
+    },
+    {
+      "organization": "RwandAir",
+      "url": "https://www.rwandair.com/connect-with-us/tenders/",
       "priority": "rotate"
     }
   ]
