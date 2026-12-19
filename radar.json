@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastScan": "2026-12-19T05:42:09Z",
-  "sourcesScanned": 340,
+  "lastScan": "2026-12-19T15:46:05Z",
+  "sourcesScanned": 345,
   "opportunities": [
     {
       "id": "srilankan-ndc-offer-order-pss-transition-cpit-icb-05-25",
@@ -1104,6 +1104,51 @@
           "date": "2026-12-15",
           "statement": "Lusa’ya konuşan kurucu, uçak alım ve kiralama sözleşmelerinin imzalandığını, detayların Ocak ayında duyurulacağını ve ilk operasyonun lisanslı ortak tarafından yürütüleceğini bildirdi.",
           "url": "https://www.noticiasaominuto.com/pais/3100084/grupo-privado-lanca-flycarreira-em-faro-com-investimento-de-46-5-milhoes"
+        }
+      ]
+    },
+    {
+      "id": "caribbean-airlines-crew-scheduling-procurement-2027",
+      "title": "Crew Scheduling Software – OPS 27-04 / 27-05 / 27-06 / 27-07",
+      "organization": "Caribbean Airlines",
+      "country": "Trinidad ve Tobago",
+      "category": "Airline Operations / Crew Scheduling",
+      "publishedDate": "2026-12-07",
+      "deadline": null,
+      "detectedAt": "2026-12-19T15:46:05Z",
+      "relevance": "High",
+      "summary": "Caribbean Airlines, 2026–2027 mali yılına ait resmî satın alma planında dört Crew Scheduling Software kalemi (OPS 27-04–07) için 36 aylık hizmet sözleşmeleri öngörüyor. İhale dokümanlarının Ocak 2027'de yayımlanması ve işin Mart 2027'de tamamlanması planlanıyor. Yöntem açık ihale; henüz aktif teklif çağrısı veya son başvuru tarihi yayımlanmış değil.",
+      "products": [
+        "Crane Crew"
+      ],
+      "sourceName": "Caribbean Airlines Resmî Yıllık Satın Alma Planı 2026–2027, v1",
+      "url": "https://procurement.caribbean-airlines.com/wp-content/uploads/2026/12/Annual-Procurement-Schedule-Fiscal-Year-2026-2027_Approved_Website-version.pdf",
+      "official": true,
+      "status": "Planned procurement",
+      "procurementType": "Annual procurement plan / planned open tender",
+      "commercialPriority": "P1",
+      "recommendation": "Pursue",
+      "incumbent": null,
+      "incumbentPss": null,
+      "incumbentDcs": null,
+      "incumbentConfidence": "Bilinmiyor",
+      "contractEndBasis": "Mevcut sözleşme bitiş tarihi açıklanmadı; planlanan yeni hizmet süresi 36 ay.",
+      "renewalSignal": "OPS 27-04–07 kalemleri için aynı yazılım başlığı altında planlanan açık ihale yöntemi ve Ocak 2027 doküman yayını resmî belgede yer alıyor.",
+      "expectedDecisionDate": "Karar tarihi açıklanmadı; beklenen teslim/tamamlanma Mart 2027.",
+      "futureRationale": "Ocak 2027 ihale dokümanı planı, Crane Crew için doğrudan ve ileriye dönük alım sinyalidir. Dört kalemin kapsam ayrımı ve kesin teknik şartlar ihale yayımlandığında doğrulanmalıdır.",
+      "qualificationNotes": "Resmî ihale portalını izleyin ve tedarikçi ön yeterlilik koşullarını kontrol edin. OPS 27-02 aynı planda merkezi loadsheet uygulaması barındırma yazılımı için sınırlı ihale öngörüyor; bu, tek başına WB sistemi değişimi kanıtı olmadığından ayrı WB fırsatı olarak sınıflandırılmadı.",
+      "evidence": [
+        {
+          "date": "2026-12-07",
+          "type": "Official published procurement plan",
+          "detail": "2026–2027 yıllık plan, 352–355 numaralı satırlarda OPS 27-04, 27-05, 27-06 ve 27-07 Crew Scheduling Software alımlarını 36 aylık hizmet sözleşmeleri, açık ihale yöntemi, Ocak 2027 doküman yayımlama planı ve Mart 2027 beklenen tamamlanma ile listeliyor.",
+          "sourceUrl": "https://procurement.caribbean-airlines.com/wp-content/uploads/2026/12/Annual-Procurement-Schedule-Fiscal-Year-2026-2027_Approved_Website-version.pdf"
+        },
+        {
+          "date": "2026-12-19",
+          "type": "Official tender status",
+          "detail": "Mevcut ihaleler sayfasında ekip planlama yazılımına ilişkin aktif çağrı veya teklif son tarihi doğrulanmadı; fırsat resmî satın alma planı aşamasında.",
+          "sourceUrl": "https://procurement.caribbean-airlines.com/tenders/"
         }
       ]
     }
