@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScan": "2026-11-30T10:12:22.595Z",
+  "lastScan": "2026-12-19T05:42:09Z",
   "sourcesScanned": 340,
   "opportunities": [
     {
@@ -1058,6 +1058,52 @@
           "type": "Official RFI: incumbent PSS",
           "detail": "RFI sayfa 3, mevcut yolcu servis sisteminin Hitit Crane PSS olduğunu doğruluyor.",
           "sourceUrl": "https://www.flyroyalbrunei.com/wp-content/uploads/2026/12/RFI-Airline-Ancillary-Products-and-Retailing-Solutions-final-v2.pdf#page=3"
+        }
+      ]
+    },
+    {
+      "id": "flycarreira-portugal-prelaunch-2027",
+      "title": "Flycarreira / Carreira Airways — Portekiz satış ve operasyon hazırlığı",
+      "organization": "Flycarreira / Carreira Airways",
+      "country": "Portekiz",
+      "category": "Startup airline / Passenger retailing / ACMI",
+      "publishedDate": null,
+      "deadline": null,
+      "detectedAt": "2026-12-19T05:42:09Z",
+      "relevance": "Medium",
+      "summary": "Flycarreira, Faro merkezli yeni havayolu markası olarak resmi sitesinde Şubat 2027 bilet satışını ve Mart 2027 ilk uçuşlarını planlıyor; henüz satışa başlamadığını belirtiyor. Başlangıçta bir A320 ailesi uçak, lisanslı AB havayolu tarafından ACMI modeliyle işletilecek; Flycarreira satış ve yolcu hizmetlerini üstlenecek. Grup, kurulmakta olan Carreira Airways üzerinden ANAC’a kendi işletme lisansı için başvurmayı planlıyor. Kurucu, 15 Aralık 2026 tarihli Lusa haberinde uçak alım ve kiralama sözleşmelerinin imzalandığını bildirdi; partner adı ve kendi AOC takvimi açıklanmadı.",
+      "products": [
+        "Crane IBE",
+        "Crane PAX"
+      ],
+      "sourceName": "Flycarreira resmî sitesi ve Lusa",
+      "url": "https://flycarreira.com/",
+      "official": true,
+      "status": "Pre-launch",
+      "procurementType": "Startup sales opportunity",
+      "commercialPriority": "P2",
+      "recommendation": "Qualify",
+      "incumbent": null,
+      "incumbentPss": null,
+      "incumbentDcs": null,
+      "contractEndBasis": "Bilinmiyor",
+      "renewalSignal": "Resmî teknoloji ihalesi veya sistem seçimi açıklanmadı.",
+      "futureRationale": "Şubat 2027 öncesi kendi kanallarından satış, rezervasyon yönetimi ve ek bagaj satışı için IBE/PAX entegrasyonu potansiyeli vardır. ACMI ortağının mevcut sistemleri ve satış altyapısının seçilip seçilmediği teyit edilmeli; DCS/WB ayrı satın alma fırsatı olarak varsayılmamalı.",
+      "evidence": [
+        {
+          "date": null,
+          "statement": "Resmî site, Şubat 2027 satış ve Mart 2027 uçuş hedeflerini, satışın henüz başlamadığını ve lisanslı AB ortağının uçuşları gerçekleştireceğini belirtiyor.",
+          "url": "https://flycarreira.com/"
+        },
+        {
+          "date": "2026-11-18",
+          "statement": "Portekizce şirket bilgileri sayfası, Carreira Airways’in kuruluş sürecinde olduğunu ve ANAC’a kendi işletme lisansı başvurusu yapmayı planladığını açıklıyor; başvuru veya onay tarihi yok.",
+          "url": "https://flycarreira.com/pt/"
+        },
+        {
+          "date": "2026-12-15",
+          "statement": "Lusa’ya konuşan kurucu, uçak alım ve kiralama sözleşmelerinin imzalandığını, detayların Ocak ayında duyurulacağını ve ilk operasyonun lisanslı ortak tarafından yürütüleceğini bildirdi.",
+          "url": "https://www.noticiasaominuto.com/pais/3100084/grupo-privado-lanca-flycarreira-em-faro-com-investimento-de-46-5-milhoes"
         }
       ]
     }
