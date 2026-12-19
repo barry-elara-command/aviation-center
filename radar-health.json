@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
   "status": "ok",
-  "lastSuccessfulScan": "2026-12-19T06:46:55Z",
+  "lastSuccessfulScan": "2026-12-19T07:47:12Z",
   "lastSuccessfulRadarCommit": "f99ca6ff33e4d494ad50c5735c7caad3b2f57af1",
-  "lastSuccessfulHeartbeat": "2026-12-19T06:46:55Z",
+  "lastSuccessfulHeartbeat": "2026-12-19T07:47:12Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-19T06:46:55Z",
+  "lastRunCompletedAt": "2026-12-19T07:47:12Z",
   "lastRunResult": "no_change",
   "lastErrorType": "source_connector_error",
   "lastErrorAt": "2026-12-19T00:43:28Z",
@@ -89,6 +89,16 @@
     {
       "organization": "Air Astana (ihale listesi)",
       "url": "https://tender.airastana.com/en/tenders",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Royal Air Maroc",
+      "url": "https://ram-esourcing.royalairmaroc.com/",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Uganda Airlines (itineraries)",
+      "url": "https://itineraries.ugandairlines.com/tenders",
       "priority": "rotate"
     }
   ]
