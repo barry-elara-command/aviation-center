@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
-  "status": "error",
-  "lastSuccessfulScan": "2026-12-19T10:47:43Z",
+  "status": "ok",
+  "lastSuccessfulScan": "2026-12-19T13:39:45Z",
   "lastSuccessfulRadarCommit": "f99ca6ff33e4d494ad50c5735c7caad3b2f57af1",
-  "lastSuccessfulHeartbeat": "2026-12-19T10:47:43Z",
+  "lastSuccessfulHeartbeat": "2026-12-19T13:39:45Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-19T10:47:43Z",
+  "lastRunCompletedAt": "2026-12-19T13:39:45Z",
   "lastRunResult": "no_change",
   "lastErrorType": "source_connector_error",
   "lastErrorAt": "2026-12-19T12:44:50Z",
@@ -124,6 +124,11 @@
     {
       "organization": "Air Arabia",
       "url": "https://suppliers.airarabia.com/",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Air Zimbabwe",
+      "url": "https://www.airzimbabwe.aero/procurement-notices/",
       "priority": "rotate"
     }
   ]
