@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
   "status": "ok",
-  "lastSuccessfulScan": "2026-12-19T19:45:54Z",
+  "lastSuccessfulScan": "2026-12-19T20:44:47Z",
   "lastSuccessfulRadarCommit": "8221fcbb005e21373bc71e4782f406c935e07088",
-  "lastSuccessfulHeartbeat": "2026-12-19T19:45:54Z",
+  "lastSuccessfulHeartbeat": "2026-12-19T20:44:47Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-19T19:45:54Z",
+  "lastRunCompletedAt": "2026-12-19T20:44:47Z",
   "lastRunResult": "no_change",
   "lastErrorType": "github_update_file_error",
   "lastErrorAt": "2026-12-19T14:46:40Z",
@@ -164,6 +164,16 @@
     {
       "organization": "Thai Airways",
       "url": "https://www.thaiairways.com/en-th/content/procurement-supplier/",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Croatia Airlines",
+      "url": "https://www.croatiaairlines.com/hr/o-kompaniji/Nabava/predmeti-nabave",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Gulf Air Group (Bahrain Tender Board)",
+      "url": "https://etendering.tenderboard.gov.bh",
       "priority": "rotate"
     }
   ]
