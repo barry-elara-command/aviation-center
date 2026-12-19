@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
-  "status": "error",
-  "lastSuccessfulScan": "2026-12-18T23:40:26Z",
+  "status": "ok",
+  "lastSuccessfulScan": "2026-12-19T01:43:44Z",
   "lastSuccessfulRadarCommit": "65dd5c18d69b92e136580fda8d1a355a513f24ba",
-  "lastSuccessfulHeartbeat": "2026-12-18T23:40:26Z",
+  "lastSuccessfulHeartbeat": "2026-12-19T01:43:44Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-18T23:40:26Z",
+  "lastRunCompletedAt": "2026-12-19T01:43:44Z",
   "lastRunResult": "no_change",
   "lastErrorType": "source_connector_error",
   "lastErrorAt": "2026-12-19T00:43:28Z",
@@ -59,6 +59,16 @@
     {
       "organization": "Oman Air",
       "url": "https://e-procurement.omanair.com/Pages/LoginPage.aspx",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Madagascar Airlines",
+      "url": "https://airmadagascar.com/informations/a-propos-de-madagascar-airlines/appels-doffres",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Tunisair",
+      "url": "https://www.tunisair.com/fr/appels-d-offres",
       "priority": "rotate"
     }
   ]
