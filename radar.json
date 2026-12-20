@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScan": "2026-12-19T15:46:05Z",
+  "lastScan": "2026-12-20T18:49:35Z",
   "sourcesScanned": 345,
   "opportunities": [
     {
@@ -119,10 +119,10 @@
       "country": "Jordan",
       "category": "Customer Experience / Contact Center",
       "publishedDate": null,
-      "deadline": "2026-12-06T20:00:00Z",
+      "deadline": "2026-12-22T12:00:00Z",
       "detectedAt": "2026-11-24T16:43:00Z",
       "relevance": "Medium",
-      "summary": "Royal Jordanian Airlines’in resmî tedarik portalı, bulut iletişim merkezi, agentic AI ve müşteri deneyimi platformu için IT kategorisinde açık Sealed Offer yayımlıyor. Portal soru son tarihini 26 Kasım 2026, teklif kapanışını 6 Aralık 2026 20:00 GMT olarak gösteriyor. Ayrıntılı teknik şartname oturum gerektiriyor; mevcut sağlayıcı ve sözleşme bitiş tarihi açıklanmıyor.",
+      "summary": "Royal Jordanian Airlines, bulut iletişim merkezi, agentic AI ve müşteri deneyimi platformu için resmî IT kategorisinde açık Sealed Offer yayımlıyor. Güncel portal soru son tarihini 20 Aralık 2026, teklif kapanışını 22 Aralık 2026 12:00 GMT olarak gösteriyor. RFP; çok kanallı müşteri iletişimi, AI otomasyonu, self-servis, temsilci desteği, analitik ve havayolu sistemleriyle entegrasyonu hedefliyor. Mevcut sağlayıcı ve sözleşme bitişi açıklanmadı.",
       "products": [
         "Crane CCL"
       ],
@@ -140,11 +140,16 @@
       "contractEndBasis": "Açıklanmadı",
       "renewalSignal": "Resmî tedarik portalında açık satın alma talebi olarak yayımlandı; platformun ayrıntılı kapsamı ve mevcut sağlayıcı bilgisi herkese açık duyuruda yer almıyor.",
       "qualificationNotes": "Crane CCL kapsamı, kanal entegrasyonları, AI iş akışları, müşteri profili/PNR erişimi ve güvenlik gereksinimleri teklif dokümanı üzerinden doğrulanmalıdır.",
-      "futureRationale": "Resmî portalda teklif kapanışı 6 Aralık 2026 20:00 GMT olarak yayımlandığından, doğrulanmış ve geleceğe dönük açık teknoloji satın alma fırsatıdır.",
+      "futureRationale": "Resmî portalın güncel açık ihale listesinde 22 Aralık 2026 12:00 GMT teklif kapanışı doğrulandı. Önceki kapanış tarihi 6 Aralık 2026 idi; kayıt güncel açık teknoloji alımını yansıtıyor.",
       "evidence": [
         {
           "date": "2026-11-24",
           "statement": "Royal Jordanian resmî tedarik portalı talebi IT kategorisinde açık Sealed Offer olarak listeliyor; soru son tarihi 26 Kasım 2026, teklif kapanışı 6 Aralık 2026 20:00 GMT.",
+          "url": "https://procurement.rj.com/"
+        },
+        {
+          "date": "2026-12-20",
+          "statement": "Resmî açık talepler listesinde soru son tarihi 20 Aralık 2026, kapanış tarihi 22 Aralık 2026 12:00 GMT; önceki kapanış tarihinden farklı.",
           "url": "https://procurement.rj.com/"
         }
       ]
