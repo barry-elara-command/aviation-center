@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
-  "status": "error",
-  "lastSuccessfulScan": "2026-12-20T04:45:18Z",
+  "status": "ok",
+  "lastSuccessfulScan": "2026-12-20T06:41:39Z",
   "lastSuccessfulRadarCommit": "8221fcbb005e21373bc71e4782f406c935e07088",
-  "lastSuccessfulHeartbeat": "2026-12-20T04:45:18Z",
+  "lastSuccessfulHeartbeat": "2026-12-20T06:41:39Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-20T04:45:18Z",
+  "lastRunCompletedAt": "2026-12-20T06:41:39Z",
   "lastRunResult": "no_change",
   "lastErrorType": "web_access_error",
   "lastErrorAt": "2026-12-20T05:49:13Z",
@@ -229,6 +229,11 @@
     {
       "organization": "South African Airways",
       "url": "https://www.flysaa.com/en/web/south-african-airways_backup/about-us/leading-carrier/saa-tenders",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Thai Airways",
+      "url": "https://thaiair.thaiairways.com/Procurement/",
       "priority": "rotate"
     }
   ]
