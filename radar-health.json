@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
-  "status": "error",
-  "lastSuccessfulScan": "2026-12-20T01:47:18Z",
+  "status": "ok",
+  "lastSuccessfulScan": "2026-12-20T04:45:18Z",
   "lastSuccessfulRadarCommit": "8221fcbb005e21373bc71e4782f406c935e07088",
-  "lastSuccessfulHeartbeat": "2026-12-20T01:47:18Z",
+  "lastSuccessfulHeartbeat": "2026-12-20T04:45:18Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-20T01:47:18Z",
+  "lastRunCompletedAt": "2026-12-20T04:45:18Z",
   "lastRunResult": "no_change",
   "lastErrorType": "web_access_error",
   "lastErrorAt": "2026-12-20T03:48:45Z",
@@ -214,6 +214,16 @@
     {
       "organization": "Boliviana de Aviación",
       "url": "https://www.boa.gob.bo/listado-de-convocatorias-vigentes-de-bienes-y-servicios/",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Nepal Airlines",
+      "url": "https://www.nepalairlines.com.np/notices",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Maldivian",
+      "url": "https://maldivian.aero/tenders/",
       "priority": "rotate"
     }
   ]
