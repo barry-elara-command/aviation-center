@@ -243,7 +243,7 @@ table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:9px;borde
 <section id="monthlyFinance" class="view hidden">
   <div id="mfGate"></div>
   <div id="mfWorkspace" class="hidden">
-    <div class="mf-head"><div><h2>Aylık Finans Planı</h2><div class="mf-sub">Gelir, borç ve ödeme takibini tek ekranda yönetin.</div></div>
+    <div class="mf-head"><div><h2>Aylık Finans Planı</h2><div class="mf-sub" id="mfVaultLabel">Gelir, borç ve ödeme takibini tek ekranda yönetin.</div></div>
       <div class="mf-actions"><button class="btn" id="mfMask" type="button" onclick="mfToggleMask()">Tutarları gizle</button><button class="btn" type="button" onclick="mfImportPick()">Plan içe aktar</button><button class="btn" type="button" onclick="mfExport()">Excel / CSV</button><button class="btn" type="button" onclick="mfLock()">Kasayı kilitle</button></div></div>
     <div class="mf-month"><button class="btn" aria-label="Önceki ay" onclick="mfStep(-1)">‹</button><input type="month" id="mfMonth" aria-label="Finans dönemi" onchange="mfSelectMonth(this.value)"><button class="btn" aria-label="Sonraki ay" onclick="mfStep(1)">›</button><div class="mf-month-label" id="mfMonthLabel"></div><button class="btn" onclick="mfSelectMonth(mfCurrentMonth())">Bu ay</button><button class="btn" id="mfCopy" onclick="mfCopyPrevious()">Önceki dönemden aktar</button><button class="btn hidden" id="mfRestore" onclick="mfRestoreImport()">Önceki planı geri al</button></div>
     <div id="mfNotice"></div><div class="mf-kpis" id="mfKpis"></div>
@@ -267,7 +267,7 @@ table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:9px;borde
 </div>
 
 <script>
-const KEY='elara_crm_v1',NOTE='elara_note_v1',FINANCE_KEY='elara_finance_v1',BUDGET_KEY='elara_budget_v1',CITIES_KEY='elara_world_cities_v1',TRAVEL_KEY='elara_travel_advances_v1',PORTABLE_FLAG='elara_portable_mode_v1',VOICE_KEY='elara_voice_v1',THEME_KEY='elara_theme_v1';
+const KEY='elara_crm_v1',NOTE='elara_note_v1',FINANCE_KEY='elara_finance_v1',BUDGET_KEY='elara_budget_v1',FINANCE_RECOVERY_KEY='elara_finance_recovery_v1',CITIES_KEY='elara_world_cities_v1',TRAVEL_KEY='elara_travel_advances_v1',PORTABLE_FLAG='elara_portable_mode_v1',VOICE_KEY='elara_voice_v1',THEME_KEY='elara_theme_v1';
 let portableMode=localStorage.getItem(PORTABLE_FLAG)==='1',portableKey=null,portableSalt=null,portableDirty=false,pendingPortablePassword='',portableFileExportedAt='';
 let crm=portableMode?[]:(JSON.parse(localStorage.getItem(KEY)||'null')||[
 {id:1,airline:'Cayman Airways',country:'Cayman Islands',contact:'Everton',email:'',stage:'RFP',priority:'High',products:'PSS, DCS, W&B, IBE',lastContact:'2026-07-08',nextAction:'Demo follow-up ve RFP positioning',nextDate:'2026-07-10',notes:'Onsite demo tamamlandı.',probability:65,closingDate:'2026-10-31',responsible:'Barry'},
@@ -294,9 +294,9 @@ if(!portableMode)localStorage.setItem(KEY,JSON.stringify(crm));
 // Retain retired records only for backward-compatible encrypted backups.
 function readRetiredRecords(){
  const data={};
- for(const [key,storageKey] of [['finance',FINANCE_KEY],['travel',TRAVEL_KEY],['budgetVault',BUDGET_KEY]]){
+ for(const [key,storageKey] of [['finance',FINANCE_KEY],['travel',TRAVEL_KEY],['budgetVault',BUDGET_KEY],['financeRecoveryVault',FINANCE_RECOVERY_KEY]]){
   const raw=localStorage.getItem(storageKey);if(raw===null)continue;
-  if(key==='budgetVault')data[key]=raw;else{try{data[key]=JSON.parse(raw)}catch{data[key]=raw}}
+  if(key==='budgetVault'||key==='financeRecoveryVault')data[key]=raw;else{try{data[key]=JSON.parse(raw)}catch{data[key]=raw}}
  }
  return data;
 }
@@ -520,7 +520,7 @@ async function createFirstPortableFile(){if(mfBusy)return alert('Finans kasası 
  const p=portableNewPassword.value,p2=portableNewPassword2.value;if(p.length<8)return alert('Dosya şifresi en az 8 karakter olmalı.');if(p!==p2)return alert('Şifreler aynı değil.');
  const salt=crypto.getRandomValues(new Uint8Array(16)),key=await deriveBudgetKey(p,salt),encrypted=await encryptPortablePayload(portablePayload(),key,salt);downloadPortableText(encrypted,portableFilename());portableKey=key;portableSalt=salt;pendingPortablePassword=p;portableActivationConfirm.classList.remove('hidden');alert('Şifreli ELARA dosyası oluşturuldu. Dosyanın indiğini kontrol edin; ardından geçiş düğmesine basın.')
 }
-function clearElaraLocalData(){[KEY,NOTE,FINANCE_KEY,BUDGET_KEY,CITIES_KEY,TRAVEL_KEY].forEach(k=>localStorage.removeItem(k))}
+function clearElaraLocalData(){[KEY,NOTE,FINANCE_KEY,BUDGET_KEY,FINANCE_RECOVERY_KEY,CITIES_KEY,TRAVEL_KEY].forEach(k=>localStorage.removeItem(k))}
 function activatePortableMode(){if(mfBusy)return alert('Finans kasası kaydediliyor, lütfen tekrar deneyin.');
  if(!portableKey||!portableSalt)return alert('Önce şifreli dosyayı oluşturun.');if(!confirm('Şifreli dosyanın güvenli bir yere kaydedildiğini onaylıyor musunuz? Bu işlemden sonra ELARA verileri tarayıcı hafızasından silinecek.'))return;
  retiredRecords=readRetiredRecords();portableMode=true;localStorage.setItem(PORTABLE_FLAG,'1');clearElaraLocalData();portableDirty=false;portableNewPassword.value='';portableNewPassword2.value='';pendingPortablePassword='';updatePortableUI();renderPortableSettings();alert('Portable Secure Mode etkinleştirildi. Bundan sonra çıkarken Kaydet ve Kapat düğmesini kullanın.')
@@ -528,7 +528,7 @@ function activatePortableMode(){if(mfBusy)return alert('Finans kasası kaydedili
 async function openPortableVault(){
  const file=portableFileInput.files?.[0],password=portableOpenPassword.value;if(!file)return alert('Önce .elara dosyasını seçin.');if(!password)return alert('Dosya şifresini girin.');
  try{const envelope=JSON.parse(await file.text());if(envelope.format!=='ELARA_PORTABLE_VAULT'||envelope.version!==1)throw new Error('format');const salt=b64ToBytes(envelope.salt),key=await deriveBudgetKey(password,salt),plain=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64ToBytes(envelope.iv)},key,b64ToBytes(envelope.data)),payload=JSON.parse(new TextDecoder().decode(plain));if(payload.format!=='ELARA_PORTABLE_DATA'||!payload.data)throw new Error('payload');
- crm=(payload.data.crm||[]).map(normalizeCRMRecord);retiredRecords=Object.fromEntries(['finance','travel','budgetVault'].filter(k=>Object.prototype.hasOwnProperty.call(payload.data,k)).map(k=>[k,payload.data[k]]));portalNote=payload.data.note||'';worldCities=(payload.data.worldCities||defaultWorldCities()).map(normalizeWorldCity);portableFileExportedAt=payload.exportedAt||'';portableKey=key;portableSalt=salt;portableDirty=false;portableOpenPassword.value='';portableGate.classList.add('hidden');updatePortableUI();renderProductSelector();render();tick();refreshWorldWeather();show('home');status.textContent='Portable kasa açık';
+ crm=(payload.data.crm||[]).map(normalizeCRMRecord);retiredRecords=Object.fromEntries(['finance','travel','budgetVault','financeRecoveryVault'].filter(k=>Object.prototype.hasOwnProperty.call(payload.data,k)).map(k=>[k,payload.data[k]]));portalNote=payload.data.note||'';worldCities=(payload.data.worldCities||defaultWorldCities()).map(normalizeWorldCity);portableFileExportedAt=payload.exportedAt||'';portableKey=key;portableSalt=salt;portableDirty=false;portableOpenPassword.value='';portableGate.classList.add('hidden');updatePortableUI();renderProductSelector();render();tick();refreshWorldWeather();show('home');status.textContent='Portable kasa açık';
  }catch(e){alert('Dosya açılamadı. Şifre yanlış olabilir veya dosya geçerli bir ELARA kasası değildir.')}
 }
 async function savePortableFile(){if(mfBusy){alert('Finans kasası kaydediliyor, lütfen tekrar deneyin.');return false;}if(!portableMode||!portableKey||!portableSalt)return false;const payload=portablePayload(),encrypted=await encryptPortablePayload(payload,portableKey,portableSalt);downloadPortableText(encrypted,portableFilename());portableFileExportedAt=payload.exportedAt;portableDirty=false;status.textContent='Şifreli dosya kaydedildi';return true}
@@ -572,7 +572,7 @@ function speak(t){
 }
 function listen(){const SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR)return alert('Chrome veya Edge kullanın.');const r=new SR();r.lang='tr-TR';status.textContent='Dinliyorum';listenText.textContent='Dinliyorum...';r.onresult=e=>{const t=e.results[0][0].transcript;listenText.textContent=t;ask(t)};r.onerror=()=>{listenText.textContent='Mikrofon erişimi engellendi'};r.onend=()=>status.textContent='Çevrimiçi ve hazır';r.start()}
 /* All finance records remain in the AES-GCM budget vault. No personal data in the public source. */
-let mfKey=null,mfSalt=null,mfEnvelope=null,mfData=null,mfMonthValue='',mfMode='min',mfHidden=false,mfBusy=false,mfEditor=null,mfOwnerOpen=new Set(),mfSession=0;
+let mfSource=null,mfKey=null,mfSalt=null,mfEnvelope=null,mfData=null,mfMonthValue='',mfMode='min',mfHidden=false,mfBusy=false,mfEditor=null,mfOwnerOpen=new Set(),mfSession=0;
 const mfEl=id=>document.getElementById(id);
 const mfValidMonth=m=>/^\d{4}-(0[1-9]|1[0-2])$/.test(m||'');
 function mfCurrentMonth(){return new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Istanbul',year:'numeric',month:'2-digit'}).format(new Date())}
@@ -583,9 +583,13 @@ function mfSum(values){return values.reduce((s,v)=>s+Math.round((v??0)*100),0)/1
 function mfFormat(v){return v===null?'Veri bekleniyor':new Intl.NumberFormat('tr-TR',{style:'currency',currency:'TRY'}).format(v)}
 function mfMoney(v){return '<span class="mf-sensitive">'+escapeHTML(mfFormat(v))+'</span>'}
 function mfDate(v){return v?escapeHTML(v.split('-').reverse().join('.')):'Tarih yok'}
-function mfRaw(){return portableMode?retiredRecords.budgetVault:localStorage.getItem(BUDGET_KEY)}
+function mfRawFor(source){const recovery=source==='recovery';return portableMode?retiredRecords[recovery?'financeRecoveryVault':'budgetVault']:localStorage.getItem(recovery?FINANCE_RECOVERY_KEY:BUDGET_KEY)}
+function mfRaw(){return mfRawFor(mfSource||'primary')}
+function mfChoose(source){if(mfBusy||mfData)return;mfSource=source;mfShow()}
+function mfShowPassword(){const type=mfEl('mfPass').type==='password'?'text':'password';mfEl('mfPass').type=type;if(mfEl('mfPass2'))mfEl('mfPass2').type=type;mfEl('mfReveal').textContent=type==='password'?'Şifreyi göster':'Şifreyi gizle'}
+function mfBackupVault(){const raw=mfRawFor('primary');if(!raw)return;downloadPortableText(typeof raw==='string'?raw:JSON.stringify(raw),'ELARA_Eski_Finans_Kasasi_Sifreli.json')}
 function mfOldFinance(){if(portableMode)return retiredRecords.finance;try{return JSON.parse(localStorage.getItem(FINANCE_KEY)||'null')}catch{return null}}
-function mfSetRaw(raw){if(portableMode){retiredRecords.budgetVault=raw;markPortableDirty()}else{localStorage.setItem(BUDGET_KEY,raw);retiredRecords.budgetVault=raw}}
+function mfSetRaw(raw,source=mfSource||'primary'){const recovery=source==='recovery',field=recovery?'financeRecoveryVault':'budgetVault';if(portableMode){retiredRecords[field]=raw;markPortableDirty()}else{localStorage.setItem(recovery?FINANCE_RECOVERY_KEY:BUDGET_KEY,raw);retiredRecords[field]=raw}}
 function mfNormal(x){
  const kind=['income','expense','card','kmh'].includes(x.kind)?x.kind:null;
  if(!kind||typeof x.name!=='string'||!x.name.trim())throw Error('Geçersiz kayıt türü veya adı.');
@@ -594,41 +598,61 @@ function mfNormal(x){
 function mfMigrate(legacy,oldFinance){
  const out={schema:1,months:{},excludedCurrency:0};
  const add=(m,x)=>{if(!mfValidMonth(m))return;try{(out.months[m]??=[]).push(mfNormal(x))}catch{}};
- const items=(m,rows)=>{if(!Array.isArray(rows))return;rows.forEach(x=>add(m,{kind:x.type==='expense'?'expense':'income',name:x.name,amount:x.planned,actual:x.completed&&(!x.actual&&x.planned)?x.planned:x.actual,due:x.date,recurring:x.fixed,notes:x.notes}))};
+ const items=(m,rows)=>{if(!Array.isArray(rows))return;rows.filter(x=>x&&typeof x==='object').forEach(x=>add(m,{kind:x.type==='expense'?'expense':'income',name:x.name,amount:x.planned,actual:x.completed&&(!x.actual&&x.planned)?x.planned:x.actual,due:x.date,recurring:x.fixed,notes:x.notes}))};
  items(legacy.activePeriod,legacy.items);
- (Array.isArray(legacy.history)?legacy.history:[]).forEach(p=>items(p.period,p.items));
- const cardRows=(m,rows)=>{if(!Array.isArray(rows))return;rows.forEach(x=>{if((x.currency||'TRY')!=='TRY'){out.excludedCurrency++;return}add(m,{kind:'card',name:[x.bank,x.name,x.last4?'•• '+x.last4:''].filter(Boolean).join(' '),owner:x.owner||'Diğer',full:x.statementDebt||null,minimum:x.minimumPayment||null,actual:x.paidAmount||null,due:x.dueDate,recurring:true,notes:x.notes})})};
- if(oldFinance){cardRows(oldFinance.activePeriod,oldFinance.cards);(Array.isArray(oldFinance.history)?oldFinance.history:[]).forEach(p=>cardRows(p.period,p.cards))}
- (Array.isArray(legacy.overdrafts)?legacy.overdrafts:[]).forEach(x=>add(legacy.activePeriod,{kind:'kmh',name:x.bank,owner:x.owner,debt:x.debt??x.used,recurring:true}));
+ (Array.isArray(legacy.history)?legacy.history:[]).filter(p=>p&&typeof p==='object').forEach(p=>items(p.period,p.items));
+ const cardRows=(m,rows)=>{if(!Array.isArray(rows))return;rows.filter(x=>x&&typeof x==='object').forEach(x=>{if((x.currency||'TRY')!=='TRY'){out.excludedCurrency++;return}add(m,{kind:'card',name:[x.bank,x.name,x.last4?'•• '+x.last4:''].filter(Boolean).join(' '),owner:x.owner||'Diğer',full:x.statementDebt||null,minimum:x.minimumPayment||null,actual:x.paidAmount||null,due:x.dueDate,recurring:true,notes:x.notes})})};
+ if(oldFinance){cardRows(oldFinance.activePeriod,oldFinance.cards);(Array.isArray(oldFinance.history)?oldFinance.history:[]).filter(p=>p&&typeof p==='object').forEach(p=>cardRows(p.period,p.cards))}
+ (Array.isArray(legacy.overdrafts)?legacy.overdrafts:[]).filter(x=>x&&typeof x==='object').forEach(x=>add(legacy.activePeriod,{kind:'kmh',name:x.bank,owner:x.owner,debt:x.debt??x.used,recurring:true}));
  return out;
 }
-async function mfWrite(next,key=mfKey,salt=mfSalt,legacy=mfEnvelope){
+async function mfWrite(next,key=mfKey,salt=mfSalt,legacy=mfEnvelope,source=mfSource||'primary'){
  const iv=crypto.getRandomValues(new Uint8Array(12)),plain=new TextEncoder().encode(JSON.stringify({...legacy,monthlyPlan:next})),encrypted=await crypto.subtle.encrypt({name:'AES-GCM',iv},key,plain);
- mfSetRaw(JSON.stringify({version:1,salt:bytesToB64(salt),iv:bytesToB64(iv),data:bytesToB64(new Uint8Array(encrypted))}));
+ mfSetRaw(JSON.stringify({version:1,salt:bytesToB64(salt),iv:bytesToB64(iv),data:bytesToB64(new Uint8Array(encrypted))}),source);
 }
-function mfShow(){if(mfData){mfEl('mfGate').innerHTML='';mfEl('mfWorkspace').classList.remove('hidden');mfRender();return}
+function mfShow(){
+ if(mfData){mfRender();mfEl('mfGate').innerHTML='';mfEl('mfWorkspace').classList.remove('hidden');return}
  mfEl('mfWorkspace').classList.add('hidden');
- const exists=!!mfRaw();
- mfEl('mfGate').innerHTML='<div class="card mf-locked"><div class="mf-sub">ELARA / Özel finans kasası</div><h3>'+ (exists?'Finans kasası kilitli':'Finans kasası oluştur')+'</h3><p class="mf-sub">'+(exists?'Mevcut Gelir & Gider şifrenizle giriş yapın.':'Kişisel finans kayıtlarınız şifreli olarak saklanır.')+'</p><form onsubmit="mfUnlock(event)"><label for="mfPass">Şifre</label><input id="mfPass" type="password" required autocomplete="'+(exists?'current-password':'new-password')+'">'+(exists?'':'<label for="mfPass2">Şifre tekrar</label><input id="mfPass2" type="password" required minlength="8" autocomplete="new-password">')+'<button id="mfUnlockBtn" class="btn primary" type="submit">'+(exists?'Kasayı aç':'Kasayı oluştur')+'</button><p class="mf-sub">Şifrenizi unutursanız kasa kurtarılamaz.</p><p id="mfGateError" class="mf-danger" role="alert"></p></form></div>';
+ if(!mfSource)mfSource=mfRawFor('recovery')?'recovery':'primary';
+ const exists=!!mfRaw(),recovery=mfSource==='recovery',old=!!mfRawFor('primary'),other=!!mfRawFor('recovery');
+ const title=exists?(recovery?'Yeni finans kasası kilitli':'Finans kasası kilitli'):(recovery?'Yeni, bağımsız finans kasası oluştur':'Finans kasası oluştur');
+ const desc=exists?(recovery?'Yeni kasanız için oluşturduğunuz şifreyi girin.':'Eski Gelir & Gider kasasının şifresini girin.'):(recovery?'Eski kasa ve tüm şifreli kayıtları olduğu gibi kalacak. Yeni kasanız ayrı saklanacaktır.':'Kişisel finans kayıtlarınız şifreli olarak saklanır.');
+ const switcher=recovery?'<button type="button" class="btn" onclick="mfChoose(\'primary\')">Eski kasaya dön</button>':old?'<button type="button" class="btn" onclick="mfChoose(\'recovery\')">'+(other?'Yeni kasaya geç':'Şifrem çalışmıyor – ayrı kasa oluştur')+'</button>':'';
+ const backup=old?'<button type="button" class="btn" onclick="mfBackupVault()">Eski kasayı şifreli yedekle</button>':'';
+ mfEl('mfGate').innerHTML='<div class="card mf-locked"><div class="mf-sub">ELARA / Özel finans kasası</div><h3>'+title+'</h3><p class="mf-sub">'+desc+'</p><form onsubmit="mfUnlock(event)"><label for="mfPass">Şifre</label><input id="mfPass" type="password" required autocomplete="'+(exists?'current-password':'new-password')+'">'+(exists?'':'<label for="mfPass2">Şifre tekrar</label><input id="mfPass2" type="password" required minlength="8" autocomplete="new-password">')+'<button id="mfReveal" type="button" class="btn" onclick="mfShowPassword()">Şifreyi göster</button><button id="mfUnlockBtn" class="btn primary" type="submit">'+(exists?'Kasayı aç':'Kasayı oluştur')+'</button><p id="mfGateError" class="mf-danger" role="alert"></p></form>'+switcher+backup+'<p class="mf-sub">Şifreler saklanmaz. Şifre unutulursa mevcut kasanın şifresi kaldırılamaz.</p></div>';
 }
 async function mfUnlock(event){
  event.preventDefault();if(mfBusy)return;
- const p=mfEl('mfPass').value,raw=mfRaw(),session=mfSession;
+ const p=mfEl('mfPass').value,raw=mfRaw(),session=mfSession,source=mfSource||'primary';
  if(!raw&&(p.length<8||p!==mfEl('mfPass2').value)){mfEl('mfGateError').textContent='En az 8 karakterli ve aynı şifreleri girin.';return}
- mfBusy=true;mfEl('mfUnlockBtn').disabled=true;mfEl('mfGateError').textContent='Kasa açılıyor…';
+ let stage='crypto';mfBusy=true;mfEl('mfUnlockBtn').disabled=true;mfEl('mfGateError').textContent='Kasa açılıyor…';
  try{
-  if(!crypto.subtle)throw Error('Güvenli HTTPS bağlantısı gerekli.');
+  if(!window.crypto?.subtle)throw Error('secure');
   let legacy={},salt,key;
-  if(raw){const e=JSON.parse(raw);salt=b64ToBytes(e.salt);key=await deriveBudgetKey(p,salt);const plain=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64ToBytes(e.iv)},key,b64ToBytes(e.data));legacy=JSON.parse(new TextDecoder().decode(plain))}
-  else {salt=crypto.getRandomValues(new Uint8Array(16));key=await deriveBudgetKey(p,salt)}
-  const next=legacy.monthlyPlan?.schema===1?legacy.monthlyPlan:mfMigrate(legacy,mfOldFinance());
+  if(raw){
+   stage='format';const e=typeof raw==='string'?JSON.parse(raw):raw;
+   if(!e||typeof e.salt!=='string'||typeof e.iv!=='string'||typeof e.data!=='string')throw Error('format');
+   salt=b64ToBytes(e.salt);const iv=b64ToBytes(e.iv),cipher=b64ToBytes(e.data);
+   if(salt.length!==16||iv.length!==12||cipher.length<16)throw Error('format');
+   stage='password';key=await deriveBudgetKey(p,salt);
+   const plain=await crypto.subtle.decrypt({name:'AES-GCM',iv},key,cipher);
+   stage='data';legacy=JSON.parse(new TextDecoder().decode(plain));
+   if(!legacy||typeof legacy!=='object'||Array.isArray(legacy))throw Error('data');
+  }else{stage='crypto';salt=crypto.getRandomValues(new Uint8Array(16));key=await deriveBudgetKey(p,salt)}
+  stage='migration';
+  const next=legacy.monthlyPlan?.schema===1?legacy.monthlyPlan:source==='recovery'&&!raw?{schema:1,months:{},excludedCurrency:0}:mfMigrate(legacy,mfOldFinance());
+  if(!next.months||typeof next.months!=='object'||Array.isArray(next.months))throw Error('data');
   if(session!==mfSession)return;
-  if(!raw||!legacy.monthlyPlan)await mfWrite(next,key,salt,legacy);
+  // Existing vaults are never rewritten during sign-in. Save only on an explicit edit.
+  if(!raw){stage='storage';await mfWrite(next,key,salt,legacy,source)}
   if(session!==mfSession)return;
-  if(!next.months||typeof next.months!=='object')throw Error('Geçersiz kasa verisi.');
-  mfKey=key;mfSalt=salt;mfEnvelope=legacy;mfData=next;mfMonthValue=mfCurrentMonth();mfMode='min';mfHidden=false;mfOwnerOpen=new Set();mfShow();
- }catch(e){const el=mfEl('mfGateError');if(el)el.textContent='Kasa açılamadı veya kaydedilemedi. Şifreyi ve tarayıcı depolamasını kontrol edin.'}
- finally{mfBusy=false;const b=mfEl('mfUnlockBtn');if(b)b.disabled=false}
+  stage='render';mfKey=key;mfSalt=salt;mfEnvelope=legacy;mfData=next;mfMonthValue=mfCurrentMonth();mfMode='min';mfHidden=false;mfOwnerOpen=new Set();mfShow();
+ }catch(e){
+  if(session!==mfSession)return;
+  mfKey=null;mfSalt=null;mfEnvelope=null;mfData=null;
+  const messages={crypto:'Tarayıcı güvenli şifrelemeyi başlatamadı. ELARA’yı HTTPS bağlantısıyla açın.',format:'Eski kasa biçimi okunamadı. Şifreli kasa korunuyor; yedekleyebilir veya ayrı kasa oluşturabilirsiniz.',password:'Girilen şifre mevcut şifreli kasayı doğrulamadı. Eski Gelir & Gider şifrenizi kontrol edin. Verileriniz değiştirilmedi.',data:'Şifre doğrulandı ancak kasa içeriği okunamadı. Eski kayıtlar değiştirilmedi.',migration:'Şifre doğrulandı ancak eski finans kayıtları dönüştürülemedi. Mevcut kasa korunuyor.',storage:'Tarayıcı yeni kasayı kaydedemedi; depolama iznini veya alanını kontrol edin.',render:'Şifre doğrulandı ancak finans ekranı açılırken sorun oluştu. Eski veriler değiştirilmedi.'};
+  let el=mfEl('mfGateError');if(!el){mfShow();el=mfEl('mfGateError')}if(el)el.textContent=messages[stage]||'Kasa açılamadı; veriler değiştirilmedi.';
+ }finally{mfBusy=false;const b=mfEl('mfUnlockBtn');if(b)b.disabled=false}
 }
 function mfLock(){
  mfSession++;mfKey=null;mfSalt=null;mfEnvelope=null;mfData=null;mfEditor=null;mfOwnerOpen.clear();mfHidden=false;
@@ -660,6 +684,7 @@ function mfEmpty(msg){return '<div class="mf-empty">'+msg+'</div>'}
 function mfTotalHTML(label,value,unknown=0){return '<div class="mf-total"><span>'+label+(unknown?' (bilinen)':'')+'</span><span>'+mfMoney(value)+'</span></div>'}
 function mfRender(){
  if(!mfData)return;
+ mfEl('mfVaultLabel').textContent=mfSource==='recovery'?'Bağımsız yeni kasa · Eski kasa ayrı korunuyor.':'Mevcut finans kasası';
  const rows=mfRows(),m=mfMetrics(rows);
  mfEl('mfMonth').value=mfMonthValue;mfEl('mfMonthLabel').textContent=mfLabel(mfMonthValue);
  mfEl('mfRestore').classList.toggle('hidden',!mfData.importBackups?.[mfMonthValue]);
