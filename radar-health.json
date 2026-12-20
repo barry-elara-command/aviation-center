@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
   "status": "ok",
-  "lastSuccessfulScan": "2026-12-20T11:41:42Z",
+  "lastSuccessfulScan": "2026-12-20T12:43:29Z",
   "lastSuccessfulRadarCommit": "8221fcbb005e21373bc71e4782f406c935e07088",
-  "lastSuccessfulHeartbeat": "2026-12-20T11:41:42Z",
+  "lastSuccessfulHeartbeat": "2026-12-20T12:43:29Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-20T11:41:42Z",
+  "lastRunCompletedAt": "2026-12-20T12:43:29Z",
   "lastRunResult": "no_change",
   "lastErrorType": "web_access_error",
   "lastErrorAt": "2026-12-20T05:49:13Z",
@@ -239,6 +239,16 @@
     {
       "organization": "Aerolíneas Argentinas",
       "url": "https://portalcompras.aerolineas.com.ar/",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Oman Air",
+      "url": "https://e-procurement.omanair.com/",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Gulf Air Group",
+      "url": "https://www.tenderboard.gov.bh/",
       "priority": "rotate"
     }
   ]
