@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
-  "status": "ok",
+  "status": "error",
   "lastSuccessfulScan": "2026-12-20T04:45:18Z",
   "lastSuccessfulRadarCommit": "8221fcbb005e21373bc71e4782f406c935e07088",
   "lastSuccessfulHeartbeat": "2026-12-20T04:45:18Z",
@@ -9,8 +9,8 @@
   "lastRunCompletedAt": "2026-12-20T04:45:18Z",
   "lastRunResult": "no_change",
   "lastErrorType": "web_access_error",
-  "lastErrorAt": "2026-12-20T03:48:45Z",
-  "lastErrorMessage": "Boliviana de Aviación resmî kurumsal portalında Términos de Referencia araması: web aracı Internal Error; https://www.boa.gob.bo/ erişilemedi (HTTP kodu verilmedi).",
+  "lastErrorAt": "2026-12-20T05:49:13Z",
+  "lastErrorMessage": "Air Niugini PX Tenders bağlantısı aranırken web aracı Internal Error: https://www.airniugini.com.pg/en-pg/about-us/ erişilemedi (HTTP kodu verilmedi).",
   "radarFile": "radar.json",
   "notes": "Bootstrap record. lastSuccessfulScan and lastSuccessfulRadarCommit reflect previously verified data. No automated scan has been verified since bootstrap.",
   "writePathVerified": true,
@@ -224,6 +224,11 @@
     {
       "organization": "Maldivian",
       "url": "https://maldivian.aero/tenders/",
+      "priority": "rotate"
+    },
+    {
+      "organization": "South African Airways",
+      "url": "https://www.flysaa.com/en/web/south-african-airways_backup/about-us/leading-carrier/saa-tenders",
       "priority": "rotate"
     }
   ]
