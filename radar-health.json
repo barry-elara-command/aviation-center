@@ -9,8 +9,8 @@
   "lastRunCompletedAt": "2026-12-20T01:47:18Z",
   "lastRunResult": "no_change",
   "lastErrorType": "web_access_error",
-  "lastErrorAt": "2026-12-20T02:46:18Z",
-  "lastErrorMessage": "Oman Air E-Procurement: web aracı Internal Error; https://e-procurement.omanair.com/Pages/LoginPage.aspx erişilemedi (HTTP kodu verilmedi).",
+  "lastErrorAt": "2026-12-20T03:48:45Z",
+  "lastErrorMessage": "Boliviana de Aviación resmî kurumsal portalında Términos de Referencia araması: web aracı Internal Error; https://www.boa.gob.bo/ erişilemedi (HTTP kodu verilmedi).",
   "radarFile": "radar.json",
   "notes": "Bootstrap record. lastSuccessfulScan and lastSuccessfulRadarCommit reflect previously verified data. No automated scan has been verified since bootstrap.",
   "writePathVerified": true,
@@ -209,6 +209,11 @@
     {
       "organization": "SriLankan Airlines",
       "url": "https://www.srilankan.com/en_uk/corporate/tender-notices",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Boliviana de Aviación",
+      "url": "https://www.boa.gob.bo/listado-de-convocatorias-vigentes-de-bienes-y-servicios/",
       "priority": "rotate"
     }
   ]
