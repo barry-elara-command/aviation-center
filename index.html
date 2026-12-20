@@ -2,7 +2,15 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#05080d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ELARA">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="description" content="ELARA Aviation and Personal Finance Command Center">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="./icons/elara-icon-180.png">
+<link rel="icon" sizes="192x192" type="image/png" href="./icons/elara-icon-192.png">
 <title>ELARA Aviation Command Center</title>
 <style>
 :root{--bg:#05080d;--panel:#07111c;--cyan:#00d4ff;--aqua:#00ffc8;--text:#d9fbff;--muted:#84b6c5;--line:#0d8faa;--warn:#ffb347;--danger:#ff5d73}
@@ -105,11 +113,24 @@ table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:9px;borde
 @media(max-width:1050px){#monthlyFinance .mf-panels{grid-template-columns:1fr}#monthlyFinance .mf-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:570px){#monthlyFinance .mf-kpis{gap:8px}#monthlyFinance .mf-kpi{padding:10px}#monthlyFinance .mf-dialog .mf-fields{grid-template-columns:1fr}#monthlyFinance .mf-month-label{width:100%}#monthlyFinance .mf-row{gap:5px;grid-template-columns:22px minmax(0,1fr) auto 30px}#monthlyFinance .mf-row .mf-money{font-size:12px}}
 
+
+/* iPad and installed web-app behavior */
+main,#monthlyFinance,.view{min-width:0}
+.pwa-offline{position:sticky;top:0;z-index:1100;padding:9px 16px;background:#312415;color:#ffd59b;font-size:13px;text-align:center;border-bottom:1px solid #a16d25}
+.pwa-install-card{display:grid;gap:10px}
+.pwa-install-card h3,.pwa-install-card p{margin:0}
+.pwa-install-card ol{margin:0;padding-left:24px;line-height:1.8;color:var(--text)}
+@media (display-mode:standalone){body{padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px);padding-bottom:env(safe-area-inset-bottom,0px)}.app,.landing-home{min-height:100dvh}.landing-home .landing-energy{height:100dvh}}
+@media (pointer:coarse){button,.btn,.nav,.nav-group{min-height:44px;touch-action:manipulation}input,select,textarea{font-size:16px!important}#monthlyFinance .mf-iconbtn{min-width:44px;min-height:44px}#monthlyFinance .mf-row{grid-template-columns:30px minmax(0,1fr) auto 44px;gap:8px}#monthlyFinance .mf-row input[type=checkbox]{width:22px;height:22px}#monthlyFinance .mf-owner summary{min-height:44px}}
+@media (max-width:1100px){.app{grid-template-columns:minmax(0,1fr)}.side{max-width:100%;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}.header{gap:12px;flex-wrap:wrap}.header-tools{flex-wrap:wrap}.header h1{font-size:clamp(19px,2.6vw,24px)}.portable-dialog{max-height:calc(100dvh - 24px);overflow:auto}}
+@media(max-width:650px){main{padding:10px}.side{padding:8px}.header-tools{width:100%}.pwa-offline{font-size:12px}#monthlyFinance .mf-row{grid-template-columns:22px minmax(0,1fr) auto 36px;gap:4px}#monthlyFinance .mf-iconbtn{min-width:36px}.pwa-install-card ol{padding-left:18px}}
+
 </style>
 </head>
 <body>
+<div id="pwaOffline" class="pwa-offline hidden" role="status">İnternet bağlantısı yok. Yerel kayıtlar kullanılabilir; İhale Radarı ve hava durumu güncel olmayabilir.</div>
 <div id="portableGate" class="portable-overlay hidden">
-<div class="portable-dialog"><h2>ELARA Portable Secure Mode</h2><p>Şifreli <b>.elara</b> dosyanızı seçin ve şifrenizi girin. Veriler yalnızca bu oturumda açılır.</p><label>Şifreli ELARA Dosyası</label><input id="portableFileInput" class="file-picker" type="file" accept=".elara,application/json"><label>Dosya Şifresi</label><input id="portableOpenPassword" type="password" autocomplete="current-password" onkeydown="if(event.key==='Enter')openPortableVault()"><div class="portable-actions"><button class="btn primary" onclick="openPortableVault()">Dosyayı Aç</button><button class="btn" onclick="showPortableHelp()">Nasıl Kullanılır?</button></div><p class="secure-hint">Şifre kaydedilmez. Dosya veya şifre olmadan verilere erişilemez.</p></div>
+<div class="portable-dialog"><h2>ELARA Portable Secure Mode</h2><p>Şifreli <b>.elara</b> dosyanızı seçin ve şifrenizi girin. Veriler yalnızca bu oturumda açılır.</p><label>Şifreli ELARA Dosyası</label><input id="portableFileInput" class="file-picker" type="file" accept=".elara,application/json"><label>Dosya Şifresi</label><input id="portableOpenPassword" type="password" autocomplete="current-password" onkeydown="if(event.key==='Enter')openPortableVault()"><div class="portable-actions"><button class="btn primary" onclick="openPortableVault()">Dosyayı Aç</button><button class="btn" onclick="showPortableHelp()">Nasıl Kullanılır?</button><button id="portableCancelOpen" class="btn hidden" onclick="cancelExistingPortable()">İptal</button></div><p class="secure-hint">Şifre kaydedilmez. Dosya veya şifre olmadan verilere erişilemez.</p></div>
 </div>
 <div class="app">
 <aside class="side">
@@ -232,13 +253,13 @@ table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:9px;borde
 <section id="settings" class="view hidden">
 <div class="portable-settings">
 <div class="card"><h3>Portable Secure Mode</h3><div id="portableSettingsStatus"></div><div id="portableActivation">
-<p>CRM, not ve diğer mevcut kayıtlarınızı tek şifreli dosyaya taşıyın. Bilgisayara program kurulmaz.</p><label>Yeni Dosya Şifresi</label><input id="portableNewPassword" type="password" autocomplete="new-password"><label>Şifre Tekrar</label><input id="portableNewPassword2" type="password" autocomplete="new-password"><p><button class="btn primary" onclick="createFirstPortableFile()">Şifreli Dosyayı Oluştur</button></p><div id="portableActivationConfirm" class="hidden"><div class="portable-warning">Dosyanın bilgisayarınıza indiğini ve güvenli bir yere kaydettiğinizi kontrol edin.</div><p><button class="btn danger" onclick="activatePortableMode()">Dosyayı Kaydettim, Portable Mode'a Geç</button></p></div>
+<p>CRM, finans ve not kayıtlarınızı şifreli dosyada yedekleyin veya başka bir cihazda açın.</p><p><button class="btn" onclick="openExistingPortable()">Mevcut .elara Dosyasını Aç</button></p><p class="note">Başka cihazdan gelen dosya ayrı bir oturumda açılır. Bu cihazdaki mevcut kayıtlar silinmez.</p><label>Yeni Dosya Şifresi</label><input id="portableNewPassword" type="password" autocomplete="new-password"><label>Şifre Tekrar</label><input id="portableNewPassword2" type="password" autocomplete="new-password"><p><button class="btn primary" onclick="createFirstPortableFile()">Şifreli Dosyayı Oluştur</button></p><div id="portableActivationConfirm" class="hidden"><div class="portable-warning">Dosyanın bilgisayarınıza indiğini ve güvenli bir yere kaydettiğinizi kontrol edin.</div><p><button class="btn danger" onclick="activatePortableMode()">Dosyayı Kaydettim, Portable Mode'a Geç</button></p></div>
 </div></div>
 <div class="card"><h3>Güvenlik Bilgisi</h3><p>Portable Mode etkinleştirildiğinde hassas ELARA verileri tarayıcı hafızasında tutulmaz.</p><p>Her kullanımda dosyayı açın; çıkarken <b>Kaydet ve Kapat</b> düğmesini kullanın.</p><p class="note">Dosya şifresi unutulursa içerik kurtarılamaz.</p></div>
 </div>
 <div class="card" style="margin-top:14px"><h3>Ses Ayarları</h3><p>ELARA'nın kullanacağı Türkçe sesi seçin.</p><label>Türkçe Ses</label><select id="voiceSelect" onchange="saveVoiceChoice()"><option value="">Sesler yükleniyor...</option></select><p><button class="btn primary" onclick="testSelectedVoice()">Sesi Test Et</button></p><p id="voiceStatus" class="note"></p></div>
 <div class="card" style="margin-top:14px"><h3>Görünüm Teması</h3><label>Tema</label><select id="themeSelect" onchange="setTheme(this.value)"><option value="command">Command Center</option><option value="simple">Sade</option><option value="contrast">Yüksek Kontrast</option></select></div>
-<div class="card" style="margin-top:14px"><h3>Genel Ayarlar</h3><p>Elara tarayıcıda çalışır ve kurulum gerektirmez.</p><p class="note">Mikrofon bazı kurumsal tarayıcılarda yalnızca HTTPS üzerinde çalışabilir.</p></div>
+<div class="card pwa-install-card" style="margin-top:14px"><h3>ELARA Uygulaması</h3><p id="pwaInstallStatus" class="note">iPad ve iPhone'da Safari üzerinden ana ekrana ekleyebilirsiniz.</p><ol id="pwaInstallSteps"><li>Safari'de ELARA'yı açın.</li><li>Paylaş &gt; Ana Ekrana Ekle seçeneğine dokunun.</li><li>Varsa Uygulama Olarak Aç seçeneğini açın, ardından Ekle'ye dokunun.</li></ol><button class="btn primary hidden" id="pwaInstallButton" onclick="pwaInstall()">Uygulamayı Yükle</button><p class="note">Cihazlar arasındaki kişisel kayıtlar otomatik eşitlenmez. Şifreli .elara dosyanızı kullanabilirsiniz.</p></div><div class="card" style="margin-top:14px"><h3>Genel Ayarlar</h3><p>ELARA tarayıcıda veya ana ekrana eklenen web uygulamasında çalışır.</p><p class="note">Mikrofon bazı tarayıcılarda yalnızca HTTPS üzerinde çalışabilir.</p></div>
 </section>
 <section id="monthlyFinance" class="view hidden">
   <div id="mfGate"></div>
@@ -268,7 +289,7 @@ table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:9px;borde
 
 <script>
 const KEY='elara_crm_v1',NOTE='elara_note_v1',FINANCE_KEY='elara_finance_v1',BUDGET_KEY='elara_budget_v1',FINANCE_RECOVERY_KEY='elara_finance_recovery_v1',CITIES_KEY='elara_world_cities_v1',TRAVEL_KEY='elara_travel_advances_v1',PORTABLE_FLAG='elara_portable_mode_v1',VOICE_KEY='elara_voice_v1',THEME_KEY='elara_theme_v1';
-let portableMode=localStorage.getItem(PORTABLE_FLAG)==='1',portableKey=null,portableSalt=null,portableDirty=false,pendingPortablePassword='',portableFileExportedAt='';
+let portableMode=localStorage.getItem(PORTABLE_FLAG)==='1',portableTemporary=false,portableKey=null,portableSalt=null,portableDirty=false,pendingPortablePassword='',portableFileExportedAt='';
 let crm=portableMode?[]:(JSON.parse(localStorage.getItem(KEY)||'null')||[
 {id:1,airline:'Cayman Airways',country:'Cayman Islands',contact:'Everton',email:'',stage:'RFP',priority:'High',products:'PSS, DCS, W&B, IBE',lastContact:'2026-07-08',nextAction:'Demo follow-up ve RFP positioning',nextDate:'2026-07-10',notes:'Onsite demo tamamlandı.',probability:65,closingDate:'2026-10-31',responsible:'Barry'},
 {id:2,airline:'Turkmenistan Airlines',country:'Turkmenistan',contact:'',email:'',stage:'Existing Customer',priority:'Medium',products:'DCS, CRC Admin, Training',lastContact:'2026-06-05',nextAction:'Training report ve sertifika takibi',nextDate:'2026-07-12',notes:'',probability:100,closingDate:'',responsible:'Barry'},
@@ -525,17 +546,21 @@ function activatePortableMode(){if(mfBusy)return alert('Finans kasası kaydedili
  if(!portableKey||!portableSalt)return alert('Önce şifreli dosyayı oluşturun.');if(!confirm('Şifreli dosyanın güvenli bir yere kaydedildiğini onaylıyor musunuz? Bu işlemden sonra ELARA verileri tarayıcı hafızasından silinecek.'))return;
  retiredRecords=readRetiredRecords();portableMode=true;localStorage.setItem(PORTABLE_FLAG,'1');clearElaraLocalData();portableDirty=false;portableNewPassword.value='';portableNewPassword2.value='';pendingPortablePassword='';updatePortableUI();renderPortableSettings();alert('Portable Secure Mode etkinleştirildi. Bundan sonra çıkarken Kaydet ve Kapat düğmesini kullanın.')
 }
+function openExistingPortable(){if(portableMode)return;portableCancelOpen.classList.remove('hidden');portableGate.classList.remove('hidden');portableOpenPassword.value='';portableFileInput.value=''}
+function cancelExistingPortable(){if(portableMode)return;portableGate.classList.add('hidden');portableCancelOpen.classList.add('hidden');portableOpenPassword.value='';portableFileInput.value=''}
 async function openPortableVault(){
  const file=portableFileInput.files?.[0],password=portableOpenPassword.value;if(!file)return alert('Önce .elara dosyasını seçin.');if(!password)return alert('Dosya şifresini girin.');
  try{const envelope=JSON.parse(await file.text());if(envelope.format!=='ELARA_PORTABLE_VAULT'||envelope.version!==1)throw new Error('format');const salt=b64ToBytes(envelope.salt),key=await deriveBudgetKey(password,salt),plain=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64ToBytes(envelope.iv)},key,b64ToBytes(envelope.data)),payload=JSON.parse(new TextDecoder().decode(plain));if(payload.format!=='ELARA_PORTABLE_DATA'||!payload.data)throw new Error('payload');
- crm=(payload.data.crm||[]).map(normalizeCRMRecord);retiredRecords=Object.fromEntries(['finance','travel','budgetVault','financeRecoveryVault'].filter(k=>Object.prototype.hasOwnProperty.call(payload.data,k)).map(k=>[k,payload.data[k]]));portalNote=payload.data.note||'';worldCities=(payload.data.worldCities||defaultWorldCities()).map(normalizeWorldCity);portableFileExportedAt=payload.exportedAt||'';portableKey=key;portableSalt=salt;portableDirty=false;portableOpenPassword.value='';portableGate.classList.add('hidden');updatePortableUI();renderProductSelector();render();tick();refreshWorldWeather();show('home');status.textContent='Portable kasa açık';
+ const nextCRM=(payload.data.crm||[]).map(normalizeCRMRecord),nextRetired=Object.fromEntries(['finance','travel','budgetVault','financeRecoveryVault'].filter(k=>Object.prototype.hasOwnProperty.call(payload.data,k)).map(k=>[k,payload.data[k]])),nextCities=(payload.data.worldCities||defaultWorldCities()).map(normalizeWorldCity);
+ if(!portableMode){portableTemporary=true;portableMode=true}
+ mfLock();mfSource=null;crm=nextCRM;retiredRecords=nextRetired;portalNote=payload.data.note||'';worldCities=nextCities;portableFileExportedAt=payload.exportedAt||'';portableKey=key;portableSalt=salt;portableDirty=false;pendingPortablePassword='';portableOpenPassword.value='';portableFileInput.value='';portableCancelOpen.classList.add('hidden');portableGate.classList.add('hidden');updatePortableUI();renderPortableSettings();renderProductSelector();render();tick();refreshWorldWeather();show('home');status.textContent='Portable kasa açık';
  }catch(e){alert('Dosya açılamadı. Şifre yanlış olabilir veya dosya geçerli bir ELARA kasası değildir.')}
 }
 async function savePortableFile(){if(mfBusy){alert('Finans kasası kaydediliyor, lütfen tekrar deneyin.');return false;}if(!portableMode||!portableKey||!portableSalt)return false;const payload=portablePayload(),encrypted=await encryptPortablePayload(payload,portableKey,portableSalt);downloadPortableText(encrypted,portableFilename());portableFileExportedAt=payload.exportedAt;portableDirty=false;status.textContent='Şifreli dosya kaydedildi';return true}
 async function saveAndClosePortable(){if(!confirm('Güncel şifreli dosya indirilsin ve açık veriler bu ekrandan temizlensin mi?'))return;if(!await savePortableFile())return;crm=[];retiredRecords={};portalNote='';worldCities=defaultWorldCities();worldWeather={};portableKey=null;portableSalt=null;portableDirty=false;setTimeout(()=>location.reload(),500)}
 function showPortableHelp(){alert('1. Kişisel bulutunuzdan .elara dosyasını seçin.\n2. Dosya şifresini girin.\n3. Elara ile çalışın.\n4. Çıkarken Kaydet ve Kapat düğmesine basın.\n5. İnen yeni dosyayı kişisel bulutunuzdaki eski dosyanın yerine kaydedin.')}
 function updatePortableUI(){portableHeaderStatus.classList.toggle('hidden',!portableMode);portableSaveClose.classList.toggle('hidden',!portableMode||!portableKey);if(portableMode&&!portableKey)portableGate.classList.remove('hidden')}
-function renderPortableSettings(){if(portableMode){portableSettingsStatus.innerHTML='<p><span class="portable-status">Portable Mode aktif</span></p><p>Hassas veriler tarayıcı hafızasında kalıcı olarak tutulmuyor.</p>';portableActivation.classList.add('hidden')}else{portableSettingsStatus.innerHTML='<p><span class="badge partial">Henüz aktif değil</span></p>';portableActivation.classList.remove('hidden')}}
+function renderPortableSettings(){if(portableMode){portableSettingsStatus.innerHTML=portableTemporary?'<p><span class="portable-status">Şifreli dosya oturumu açık</span></p><p>Bu dosyadaki değişiklikler yalnızca oturum içindedir. Kaydet ve Kapat ile güncel şifreli dosyayı indirin. Bu cihazın önceki verileri korunur.</p>':'<p><span class="portable-status">Portable Mode aktif</span></p><p>Hassas veriler tarayıcı hafızasında kalıcı olarak tutulmuyor.</p>';portableActivation.classList.add('hidden')}else{portableSettingsStatus.innerHTML='<p><span class="badge partial">Henüz aktif değil</span></p>';portableActivation.classList.remove('hidden')}}
 function initPortableMode(){if(portableMode){clearElaraLocalData();portableGate.classList.remove('hidden')}updatePortableUI();renderPortableSettings()}
 window.addEventListener('beforeunload',e=>{if(portableMode&&portableDirty){e.preventDefault();e.returnValue=''}});
 function addMsg(t,c){const d=document.createElement('div');d.className='msg '+c;d.textContent=t;chat.appendChild(d);chat.scrollTop=chat.scrollHeight}
@@ -796,5 +821,19 @@ function mfExport(){
 }
 
 renderThemeSettings();renderProductSelector();renderReadinessChecklist();render();initPortableMode();show('home');addMsg('Merhaba Barry. ELARA çevrimiçi. Aviation CRM ve teknik opportunity dashboard hazır.','ai');
+</script>
+<script>
+/* PWA install and shell-only offline support. No private data or live radar is cached here. */
+let pwaInstallEvent=null;
+function pwaStandalone(){return window.matchMedia?.('(display-mode: standalone)').matches||navigator.standalone===true}
+function pwaRenderInstall(){const status=document.getElementById('pwaInstallStatus'),steps=document.getElementById('pwaInstallSteps'),button=document.getElementById('pwaInstallButton');if(!status)return;const installed=pwaStandalone();status.textContent=installed?'ELARA bağımsız uygulama olarak çalışıyor.':'iPad ve iPhone: Safari üzerinden ana ekrana ekleyin.';steps.classList.toggle('hidden',installed);button.classList.toggle('hidden',installed||!pwaInstallEvent)}
+async function pwaInstall(){if(!pwaInstallEvent)return;const prompt=pwaInstallEvent;pwaInstallEvent=null;try{await prompt.prompt();await prompt.userChoice}catch{}pwaRenderInstall()}
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();pwaInstallEvent=e;pwaRenderInstall()});
+window.addEventListener('appinstalled',()=>{pwaInstallEvent=null;pwaRenderInstall()});
+function pwaOfflineStatus(){const banner=document.getElementById('pwaOffline');if(banner)banner.classList.toggle('hidden',navigator.onLine!==false&&!window.__ELARA_OFFLINE_SHELL__)}
+window.addEventListener('online',()=>{if(window.__ELARA_OFFLINE_SHELL__){const banner=document.getElementById('pwaOffline');if(banner)banner.textContent='Bağlantı geri geldi. Güncel radar ve portal için sayfayı yenileyin.'}else pwaOfflineStatus()});
+window.addEventListener('offline',pwaOfflineStatus);
+pwaOfflineStatus();pwaRenderInstall();
+if('serviceWorker' in navigator&&window.isSecureContext){navigator.serviceWorker.register('./service-worker.js',{scope:'./',updateViaCache:'none'}).catch(e=>console.warn('ELARA uygulama kabuğu kaydedilemedi:',e.message))}
 </script>
 </body></html>
