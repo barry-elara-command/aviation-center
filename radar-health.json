@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
   "status": "ok",
-  "lastSuccessfulScan": "2026-12-20T00:48:33Z",
+  "lastSuccessfulScan": "2026-12-20T01:47:18Z",
   "lastSuccessfulRadarCommit": "8221fcbb005e21373bc71e4782f406c935e07088",
-  "lastSuccessfulHeartbeat": "2026-12-20T00:48:33Z",
+  "lastSuccessfulHeartbeat": "2026-12-20T01:47:18Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-20T00:48:33Z",
+  "lastRunCompletedAt": "2026-12-20T01:47:18Z",
   "lastRunResult": "no_change",
   "lastErrorType": "web_source_access_error",
   "lastErrorAt": "2026-12-19T22:43:20Z",
@@ -199,6 +199,16 @@
     {
       "organization": "Azerbaijan Airlines",
       "url": "https://www.azal.az/en/corporate-information/tenders-and-auctions/",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Ethiopian Airlines",
+      "url": "https://eprocurement.ethiopianairlines.com/",
+      "priority": "rotate"
+    },
+    {
+      "organization": "SriLankan Airlines",
+      "url": "https://www.srilankan.com/en_uk/corporate/tender-notices",
       "priority": "rotate"
     }
   ]
