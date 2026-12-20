@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
-  "status": "error",
-  "lastSuccessfulScan": "2026-12-20T14:42:06Z",
+  "status": "ok",
+  "lastSuccessfulScan": "2026-12-20T16:46:50Z",
   "lastSuccessfulRadarCommit": "8221fcbb005e21373bc71e4782f406c935e07088",
-  "lastSuccessfulHeartbeat": "2026-12-20T14:42:06Z",
+  "lastSuccessfulHeartbeat": "2026-12-20T16:46:50Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-20T14:42:06Z",
+  "lastRunCompletedAt": "2026-12-20T16:46:50Z",
   "lastRunResult": "no_change",
   "lastErrorType": "web_access_error",
   "lastErrorAt": "2026-12-20T15:46:01Z",
@@ -259,6 +259,16 @@
     {
       "organization": "Air Algérie",
       "url": "https://portail.airalgerie.dz/web/guest/appel-d-offres",
+      "priority": "rotate"
+    },
+    {
+      "organization": "TAROM (açık ihale listesi)",
+      "url": "https://www.tarom.ro/anunturi-licitatii-deschise/",
+      "priority": "rotate"
+    },
+    {
+      "organization": "TAROM (diğer satın alma duyuruları)",
+      "url": "https://www.tarom.ro/anunturi-alte-proceduri-de-achizitie/",
       "priority": "rotate"
     }
   ]
