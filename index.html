@@ -47,6 +47,64 @@ table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:9px;borde
 .chat{height:520px;overflow:auto;background:#041019;border:1px solid #12384a;border-radius:8px;padding:12px}.msg{padding:10px 12px;margin:8px 0;border-radius:8px;max-width:85%}.user{margin-left:auto;background:#0b3850}.ai{background:#08251f;border:1px solid #0e6f5b}.chatbar{display:flex;gap:8px;margin-top:10px}.chatbar input{flex:1}.note{font-size:12px;color:var(--warn)}.dangerText{color:var(--danger);font-weight:700}
 @media(max-width:1100px){.app{grid-template-columns:1fr}.side{display:flex;align-items:flex-start;overflow:auto}.brand{display:none}.side>.nav{min-width:130px}.nav-section{min-width:175px}.grid,.command-grid,.crm,.finance,.budget,.dashboard-grid,.aviation-dashboard{grid-template-columns:1fr}.command-overview>div{height:auto}.bottom{grid-template-columns:1fr 1fr}.finance-summary,.budget-summary,.dashboard-kpis{grid-template-columns:1fr 1fr}.calendar-wrap{overflow-x:auto}.calendar-week,.calendar-grid{min-width:900px}}
 @media(max-width:620px){.bottom,.finance-summary,.budget-summary,.dashboard-kpis,.twocol{grid-template-columns:1fr}.finance-toolbar input,.calendar-toolbar input{width:100%}}
+/* Monthly finance workspace */
+#monthlyFinance{max-width:1600px;margin:auto;min-width:0}
+#monthlyFinance .mf-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+#monthlyFinance h2{margin:0 0 4px;color:var(--cyan);font-size:24px}
+#monthlyFinance h3{font-size:15px;letter-spacing:.15px;margin:0}
+#monthlyFinance .mf-sub{color:var(--muted);font-size:12px;line-height:1.5}
+#monthlyFinance .mf-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+#monthlyFinance .mf-month{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:0 0 14px}
+#monthlyFinance .mf-month input{width:170px;margin:0}
+#monthlyFinance .mf-month-label{font-size:17px;font-weight:700;margin-right:auto;text-transform:capitalize}
+#monthlyFinance .mf-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:14px}
+#monthlyFinance .mf-kpi{background:#071724;border:1px solid #1a4255;border-radius:12px;padding:15px;min-width:0}
+#monthlyFinance .mf-kpi b{display:block;font-size:clamp(16px,2vw,29px);margin:8px 0 3px;letter-spacing:-.5px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+#monthlyFinance .mf-positive{color:var(--aqua)}#monthlyFinance .mf-warn{color:var(--warn)}#monthlyFinance .mf-danger{color:var(--danger)}
+#monthlyFinance .mf-panels{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:14px;align-items:start}
+#monthlyFinance .mf-stack{display:grid;gap:14px;min-width:0}
+#monthlyFinance .mf-panel{background:#07111c;border:1px solid #164052;border-radius:12px;padding:14px;min-width:0}
+#monthlyFinance .mf-panel-head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;flex-wrap:wrap}
+#monthlyFinance .mf-panel-head .btn{padding:7px 10px}
+#monthlyFinance .mf-row{display:grid;grid-template-columns:26px minmax(0,1fr) auto 34px;align-items:center;gap:8px;padding:12px 0;border-top:1px solid #123144}
+#monthlyFinance .mf-row:first-child{border-top:0}
+#monthlyFinance .mf-row strong{display:block;font-size:13px;overflow-wrap:anywhere}
+#monthlyFinance .mf-row small{display:block;color:var(--muted);font-size:11px;margin-top:4px;line-height:1.5}
+#monthlyFinance .mf-row .mf-money{text-align:right;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+#monthlyFinance .mf-row input[type=checkbox]{width:17px;height:17px;accent-color:var(--aqua);margin:0;cursor:pointer}
+#monthlyFinance .mf-iconbtn{background:transparent;border:1px solid #245064;color:var(--cyan);border-radius:7px;padding:6px;cursor:pointer;line-height:1}
+#monthlyFinance .mf-total{display:flex;justify-content:space-between;gap:8px;border-top:1px solid #285064;margin-top:9px;padding-top:12px;color:var(--cyan);font-weight:600}
+#monthlyFinance .mf-owner{border:1px solid #123b4c;border-radius:9px;margin:10px 0;overflow:hidden;background:#091925}
+#monthlyFinance .mf-owner summary{cursor:pointer;padding:12px;display:flex;align-items:center;gap:8px;list-style:none}
+#monthlyFinance .mf-owner summary:before{content:'›';color:var(--cyan);font-size:20px;line-height:1}
+#monthlyFinance .mf-owner[open] summary:before{transform:rotate(90deg)}
+#monthlyFinance .mf-owner summary b{flex:1;color:var(--cyan)}
+#monthlyFinance .mf-owner>div{padding:0 12px 5px}
+#monthlyFinance .mf-switch{display:flex;background:#04101a;border:1px solid #235164;border-radius:8px;padding:3px;gap:3px;margin-bottom:10px}
+#monthlyFinance .mf-switch button{flex:1;border:0;background:transparent;color:var(--muted);padding:8px;border-radius:5px;cursor:pointer}
+#monthlyFinance .mf-switch button[aria-pressed=true]{background:#0c4053;color:#e9fcff;font-weight:bold}
+#monthlyFinance .mf-bar{display:flex;height:10px;border-radius:6px;overflow:hidden;background:#163040;margin:10px 0}
+#monthlyFinance .mf-bar span{display:block;background:var(--aqua);height:100%}
+#monthlyFinance .mf-empty{color:var(--muted);padding:17px 8px;text-align:center;border:1px dashed #224858;border-radius:8px;margin:8px 0;font-size:13px}
+#monthlyFinance .mf-notice{border:1px solid #73562d;color:var(--warn);background:#211b15;border-radius:9px;padding:10px 13px;margin:0 0 14px;font-size:12px;line-height:1.5}
+#monthlyFinance .mf-locked{max-width:470px;margin:55px auto;text-align:center;padding:25px}
+#monthlyFinance .mf-locked label{text-align:left}
+#monthlyFinance .mf-locked .btn{width:100%;margin-top:14px}
+#monthlyFinance .mf-locked h3{font-size:21px;margin:8px 0 15px}
+#monthlyFinance .mf-dialog{background:#091825;color:var(--text);border:1px solid #26849a;border-radius:14px;padding:22px;width:min(540px,calc(100vw - 24px));max-height:90vh;overflow:auto}
+#monthlyFinance .mf-dialog::backdrop{background:rgba(0,7,13,.8)}
+#monthlyFinance .mf-dialog .mf-fields{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#monthlyFinance .mf-dialog .mf-wide{grid-column:1/-1}#monthlyFinance .mf-dialog h3{font-size:18px;color:var(--cyan);margin:0 0 14px}
+#monthlyFinance .mf-dialog label{margin-top:0}
+#monthlyFinance .mf-check{display:flex;align-items:center;gap:8px;margin-top:10px}#monthlyFinance .mf-check input{width:auto;margin:0}
+#monthlyFinance .mf-dialog .mf-actions{justify-content:flex-end;margin-top:16px}
+#monthlyFinance .mf-dialog input,#monthlyFinance .mf-dialog select{margin:4px 0 0}
+#monthlyFinance .mf-dialog #mfError{color:var(--danger);font-size:13px;margin-top:12px}
+#monthlyFinance.mf-hide-money .mf-sensitive{filter:blur(7px);user-select:none}
+#monthlyFinance .mf-status{display:block;color:var(--muted);font-size:12px;margin:12px 0}
+@media(max-width:1050px){#monthlyFinance .mf-panels{grid-template-columns:1fr}#monthlyFinance .mf-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:570px){#monthlyFinance .mf-kpis{gap:8px}#monthlyFinance .mf-kpi{padding:10px}#monthlyFinance .mf-dialog .mf-fields{grid-template-columns:1fr}#monthlyFinance .mf-month-label{width:100%}#monthlyFinance .mf-row{gap:5px;grid-template-columns:22px minmax(0,1fr) auto 30px}#monthlyFinance .mf-row .mf-money{font-size:12px}}
+
 </style>
 </head>
 <body>
@@ -65,6 +123,7 @@ table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:9px;borde
 <button class="nav-group elara-group" data-group="elara" onclick="toggleNavGroup('elara')">Elara <span class="nav-chevron">›</span></button>
 <div id="nav-elara" class="nav-sub hidden"><button class="nav" data-v="commandCenter">ELARA Command Center</button><button class="nav" data-v="systemCenter">Bildirim &amp; Özet</button><button class="nav" data-v="assistant">ELARA Assistant</button><button class="nav" data-v="settings">Ayarlar</button></div>
 </div>
+<div class="nav-section"><button class="nav-group" data-group="finance" onclick="toggleNavGroup('finance')">Finans <span class="nav-chevron">›</span></button><div id="nav-finance" class="nav-sub hidden"><button class="nav" data-v="monthlyFinance">Aylık Finans Planı</button></div></div>
 </aside>
 <main>
 <div class="header"><div><h1 id="commandTitle">ELARA Command Center</h1><div class="status" id="status">Çevrimiçi ve hazır</div><span id="listenText" class="hidden">Hazırım</span></div><div class="header-tools"><span id="portableHeaderStatus" class="portable-status hidden">Portable Mode</span><button id="portableSaveClose" class="btn primary hidden" onclick="saveAndClosePortable()">Kaydet ve Kapat</button><div class="clock" id="clock"></div></div></div>
@@ -181,6 +240,29 @@ table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:9px;borde
 <div class="card" style="margin-top:14px"><h3>Görünüm Teması</h3><label>Tema</label><select id="themeSelect" onchange="setTheme(this.value)"><option value="command">Command Center</option><option value="simple">Sade</option><option value="contrast">Yüksek Kontrast</option></select></div>
 <div class="card" style="margin-top:14px"><h3>Genel Ayarlar</h3><p>Elara tarayıcıda çalışır ve kurulum gerektirmez.</p><p class="note">Mikrofon bazı kurumsal tarayıcılarda yalnızca HTTPS üzerinde çalışabilir.</p></div>
 </section>
+<section id="monthlyFinance" class="view hidden">
+  <div id="mfGate"></div>
+  <div id="mfWorkspace" class="hidden">
+    <div class="mf-head"><div><h2>Aylık Finans Planı</h2><div class="mf-sub">Gelir, borç ve ödeme takibini tek ekranda yönetin.</div></div>
+      <div class="mf-actions"><button class="btn" id="mfMask" type="button" onclick="mfToggleMask()">Tutarları gizle</button><button class="btn" type="button" onclick="mfImportPick()">Plan içe aktar</button><button class="btn" type="button" onclick="mfExport()">Excel / CSV</button><button class="btn" type="button" onclick="mfLock()">Kasayı kilitle</button></div></div>
+    <div class="mf-month"><button class="btn" aria-label="Önceki ay" onclick="mfStep(-1)">‹</button><input type="month" id="mfMonth" aria-label="Finans dönemi" onchange="mfSelectMonth(this.value)"><button class="btn" aria-label="Sonraki ay" onclick="mfStep(1)">›</button><div class="mf-month-label" id="mfMonthLabel"></div><button class="btn" onclick="mfSelectMonth(mfCurrentMonth())">Bu ay</button><button class="btn" id="mfCopy" onclick="mfCopyPrevious()">Önceki dönemden aktar</button><button class="btn hidden" id="mfRestore" onclick="mfRestoreImport()">Önceki planı geri al</button></div>
+    <div id="mfNotice"></div><div class="mf-kpis" id="mfKpis"></div>
+    <div class="mf-panels"><div class="mf-stack">
+      <div class="mf-panel"><div class="mf-panel-head"><h3>Aylık gelirler</h3><button class="btn" onclick="mfEdit('income')">Gelir ekle</button></div><div id="mfIncome"></div></div>
+      <div class="mf-panel"><div class="mf-panel-head"><h3>Sabit giderler ve kredi taksitleri</h3><button class="btn" onclick="mfEdit('expense')">Gider ekle</button></div><div id="mfExpense"></div></div>
+      <div class="mf-panel"><div class="mf-panel-head"><h3>KMH / Ek hesaplar</h3><button class="btn" onclick="mfEdit('kmh')">Ek hesap ekle</button></div><div id="mfKmh"></div></div>
+    </div><div class="mf-stack">
+      <div class="mf-panel"><div class="mf-panel-head"><h3>Kredi kartları ve ödeme planı</h3><button class="btn" onclick="mfEdit('card')">Kart ekle</button></div>
+        <div class="mf-switch"><button id="mfMin" onclick="mfSetMode('min')" aria-pressed="true">Asgari ödeme</button><button id="mfFull" onclick="mfSetMode('full')" aria-pressed="false">Dönem borcu</button></div><div id="mfCards"></div></div>
+      <div class="mf-panel"><div class="mf-panel-head"><h3>Ödeme gerçekleşme durumu</h3></div><div id="mfProgress"></div></div>
+    </div></div>
+    <span class="mf-status" id="mfStatus" role="status"></span>
+    <input id="mfImportFile" type="file" accept=".json,application/json" class="hidden" onchange="mfImport(this)">
+  </div>
+  <dialog id="mfDialog" class="mf-dialog"><form id="mfForm" onsubmit="mfSubmit(event)"><h3 id="mfDialogTitle"></h3><div id="mfFields" class="mf-fields"></div><div id="mfError" role="alert"></div><div class="mf-actions"><button class="btn danger" type="button" id="mfDelete" onclick="mfDeleteRow()">Sil</button><button class="btn" type="button" onclick="mfCloseEditor()">İptal</button><button class="btn primary" type="submit">Kaydet</button></div></form></dialog>
+</section>
+
+
 </main>
 </div>
 
@@ -221,11 +303,11 @@ function readRetiredRecords(){
 let retiredRecords=portableMode?{}:readRetiredRecords(),portalNote=portableMode?'':(localStorage.getItem(NOTE)||'');
 
 document.querySelectorAll('.nav').forEach(b=>b.onclick=()=>show(b.dataset.v));
-const NAV_VIEW_GROUPS={aviationDashboard:'aviation',crm:'aviation',demoRfpCenter:'aviation',opportunityRadar:'aviation',commandCenter:'elara',systemCenter:'elara',assistant:'elara',settings:'elara'};
-const VIEW_TITLES={aviationDashboard:'ELARA Aviation Command Center',crm:'ELARA Aviation Command Center',demoRfpCenter:'ELARA Aviation Command Center',opportunityRadar:'ELARA Aviation Command Center',commandCenter:'ELARA Command Center'};
+const NAV_VIEW_GROUPS={aviationDashboard:'aviation',crm:'aviation',demoRfpCenter:'aviation',opportunityRadar:'aviation',commandCenter:'elara',systemCenter:'elara',assistant:'elara',settings:'elara',monthlyFinance:'finance'};
+const VIEW_TITLES={aviationDashboard:'ELARA Aviation Command Center',crm:'ELARA Aviation Command Center',demoRfpCenter:'ELARA Aviation Command Center',opportunityRadar:'ELARA Aviation Command Center',commandCenter:'ELARA Command Center',monthlyFinance:'ELARA Finance Command Center'};
 function toggleNavGroup(group,forceOpen=false){const panel=document.getElementById('nav-'+group),button=document.querySelector(`.nav-group[data-group="${group}"]`),open=forceOpen||panel.classList.contains('hidden');document.querySelectorAll('.nav-sub').forEach(x=>x.classList.add('hidden'));document.querySelectorAll('.nav-group').forEach(x=>x.classList.remove('open'));if(open){panel.classList.remove('hidden');button.classList.add('open')}}
 function openGroupForView(view){const group=NAV_VIEW_GROUPS[view];if(group)toggleNavGroup(group,true)}
-function show(id){if(!document.getElementById(id)?.classList.contains('view'))return;document.body.classList.toggle('landing-mode',id==='home');document.querySelectorAll('.view').forEach(v=>v.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');commandTitle.textContent=VIEW_TITLES[id]||'ELARA Command Center';document.querySelectorAll('.nav').forEach(b=>b.classList.toggle('active',b.dataset.v===id));openGroupForView(id);if(id==='commandCenter')renderDailyPriorities();if(id==='aviationDashboard')renderAviationDashboard();if(id==='demoRfpCenter')renderDemoRfpCenter();if(id==='opportunityRadar')loadOpportunityRadar(true);if(id==='systemCenter')renderSystemCenter();if(id==='settings'){renderPortableSettings();renderVoiceSettings();renderThemeSettings()}}
+function show(id){if(!document.getElementById(id)?.classList.contains('view'))return;if(id!=='monthlyFinance'&&!document.getElementById('monthlyFinance').classList.contains('hidden'))mfLock();document.body.classList.toggle('landing-mode',id==='home');document.querySelectorAll('.view').forEach(v=>v.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');commandTitle.textContent=VIEW_TITLES[id]||'ELARA Command Center';document.querySelectorAll('.nav').forEach(b=>b.classList.toggle('active',b.dataset.v===id));openGroupForView(id);if(id==='commandCenter')renderDailyPriorities();if(id==='aviationDashboard')renderAviationDashboard();if(id==='demoRfpCenter')renderDemoRfpCenter();if(id==='opportunityRadar')loadOpportunityRadar(true);if(id==='systemCenter')renderSystemCenter();if(id==='monthlyFinance')mfShow();if(id==='settings'){renderPortableSettings();renderVoiceSettings();renderThemeSettings()}}
 function moveLandingEnergy(event){if(!window.matchMedia?.('(pointer:fine)').matches)return;const box=landingEnergy.getBoundingClientRect(),x=(event.clientX-box.left)/box.width-.5,y=(event.clientY-box.top)/box.height-.5;landingEnergy.style.setProperty('--tilt-y',(x*13).toFixed(2)+'deg');landingEnergy.style.setProperty('--tilt-x',(-y*13).toFixed(2)+'deg');landingEnergy.style.setProperty('--glow-x',(50+x*28).toFixed(1)+'%');landingEnergy.style.setProperty('--glow-y',(50+y*28).toFixed(1)+'%')}
 function resetLandingEnergy(){landingEnergy.style.setProperty('--tilt-x','0deg');landingEnergy.style.setProperty('--tilt-y','0deg');landingEnergy.style.setProperty('--glow-x','39%');landingEnergy.style.setProperty('--glow-y','32%')}
 function activateElara(){if(landingEnergy.classList.contains('activating'))return;landingEnergy.classList.add('activating');setTimeout(()=>{show('commandCenter');landingEnergy.classList.remove('activating');resetLandingEnergy()},430)}
@@ -434,12 +516,12 @@ function portablePayload(){return {format:'ELARA_PORTABLE_DATA',version:1,export
 async function encryptPortablePayload(payload,key,salt){const iv=crypto.getRandomValues(new Uint8Array(12)),plain=new TextEncoder().encode(JSON.stringify(payload)),encrypted=await crypto.subtle.encrypt({name:'AES-GCM',iv},key,plain);return JSON.stringify({format:'ELARA_PORTABLE_VAULT',version:1,kdf:'PBKDF2-SHA256',iterations:250000,salt:bytesToB64(salt),iv:bytesToB64(iv),data:bytesToB64(new Uint8Array(encrypted))})}
 function downloadPortableText(text,name){const blob=new Blob([text],{type:'application/octet-stream'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
 function portableFilename(prefix='ELARA'){return `${prefix}_${todayISO()}.elara`}
-async function createFirstPortableFile(){
+async function createFirstPortableFile(){if(mfBusy)return alert('Finans kasası kaydediliyor, lütfen tekrar deneyin.');
  const p=portableNewPassword.value,p2=portableNewPassword2.value;if(p.length<8)return alert('Dosya şifresi en az 8 karakter olmalı.');if(p!==p2)return alert('Şifreler aynı değil.');
  const salt=crypto.getRandomValues(new Uint8Array(16)),key=await deriveBudgetKey(p,salt),encrypted=await encryptPortablePayload(portablePayload(),key,salt);downloadPortableText(encrypted,portableFilename());portableKey=key;portableSalt=salt;pendingPortablePassword=p;portableActivationConfirm.classList.remove('hidden');alert('Şifreli ELARA dosyası oluşturuldu. Dosyanın indiğini kontrol edin; ardından geçiş düğmesine basın.')
 }
 function clearElaraLocalData(){[KEY,NOTE,FINANCE_KEY,BUDGET_KEY,CITIES_KEY,TRAVEL_KEY].forEach(k=>localStorage.removeItem(k))}
-function activatePortableMode(){
+function activatePortableMode(){if(mfBusy)return alert('Finans kasası kaydediliyor, lütfen tekrar deneyin.');
  if(!portableKey||!portableSalt)return alert('Önce şifreli dosyayı oluşturun.');if(!confirm('Şifreli dosyanın güvenli bir yere kaydedildiğini onaylıyor musunuz? Bu işlemden sonra ELARA verileri tarayıcı hafızasından silinecek.'))return;
  retiredRecords=readRetiredRecords();portableMode=true;localStorage.setItem(PORTABLE_FLAG,'1');clearElaraLocalData();portableDirty=false;portableNewPassword.value='';portableNewPassword2.value='';pendingPortablePassword='';updatePortableUI();renderPortableSettings();alert('Portable Secure Mode etkinleştirildi. Bundan sonra çıkarken Kaydet ve Kapat düğmesini kullanın.')
 }
@@ -449,7 +531,7 @@ async function openPortableVault(){
  crm=(payload.data.crm||[]).map(normalizeCRMRecord);retiredRecords=Object.fromEntries(['finance','travel','budgetVault'].filter(k=>Object.prototype.hasOwnProperty.call(payload.data,k)).map(k=>[k,payload.data[k]]));portalNote=payload.data.note||'';worldCities=(payload.data.worldCities||defaultWorldCities()).map(normalizeWorldCity);portableFileExportedAt=payload.exportedAt||'';portableKey=key;portableSalt=salt;portableDirty=false;portableOpenPassword.value='';portableGate.classList.add('hidden');updatePortableUI();renderProductSelector();render();tick();refreshWorldWeather();show('home');status.textContent='Portable kasa açık';
  }catch(e){alert('Dosya açılamadı. Şifre yanlış olabilir veya dosya geçerli bir ELARA kasası değildir.')}
 }
-async function savePortableFile(){if(!portableMode||!portableKey||!portableSalt)return false;const payload=portablePayload(),encrypted=await encryptPortablePayload(payload,portableKey,portableSalt);downloadPortableText(encrypted,portableFilename());portableFileExportedAt=payload.exportedAt;portableDirty=false;status.textContent='Şifreli dosya kaydedildi';return true}
+async function savePortableFile(){if(mfBusy){alert('Finans kasası kaydediliyor, lütfen tekrar deneyin.');return false;}if(!portableMode||!portableKey||!portableSalt)return false;const payload=portablePayload(),encrypted=await encryptPortablePayload(payload,portableKey,portableSalt);downloadPortableText(encrypted,portableFilename());portableFileExportedAt=payload.exportedAt;portableDirty=false;status.textContent='Şifreli dosya kaydedildi';return true}
 async function saveAndClosePortable(){if(!confirm('Güncel şifreli dosya indirilsin ve açık veriler bu ekrandan temizlensin mi?'))return;if(!await savePortableFile())return;crm=[];retiredRecords={};portalNote='';worldCities=defaultWorldCities();worldWeather={};portableKey=null;portableSalt=null;portableDirty=false;setTimeout(()=>location.reload(),500)}
 function showPortableHelp(){alert('1. Kişisel bulutunuzdan .elara dosyasını seçin.\n2. Dosya şifresini girin.\n3. Elara ile çalışın.\n4. Çıkarken Kaydet ve Kapat düğmesine basın.\n5. İnen yeni dosyayı kişisel bulutunuzdaki eski dosyanın yerine kaydedin.')}
 function updatePortableUI(){portableHeaderStatus.classList.toggle('hidden',!portableMode);portableSaveClose.classList.toggle('hidden',!portableMode||!portableKey);if(portableMode&&!portableKey)portableGate.classList.remove('hidden')}
@@ -489,6 +571,205 @@ function speak(t){
  const u=new SpeechSynthesisUtterance(t),voice=findTurkishVoice();u.lang='tr-TR';if(voice){u.voice=voice;u.lang=voice.lang}u.rate=.95;window.speechSynthesis.cancel();window.speechSynthesis.speak(u)
 }
 function listen(){const SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR)return alert('Chrome veya Edge kullanın.');const r=new SR();r.lang='tr-TR';status.textContent='Dinliyorum';listenText.textContent='Dinliyorum...';r.onresult=e=>{const t=e.results[0][0].transcript;listenText.textContent=t;ask(t)};r.onerror=()=>{listenText.textContent='Mikrofon erişimi engellendi'};r.onend=()=>status.textContent='Çevrimiçi ve hazır';r.start()}
+/* All finance records remain in the AES-GCM budget vault. No personal data in the public source. */
+let mfKey=null,mfSalt=null,mfEnvelope=null,mfData=null,mfMonthValue='',mfMode='min',mfHidden=false,mfBusy=false,mfEditor=null,mfOwnerOpen=new Set(),mfSession=0;
+const mfEl=id=>document.getElementById(id);
+const mfValidMonth=m=>/^\d{4}-(0[1-9]|1[0-2])$/.test(m||'');
+function mfCurrentMonth(){return new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Istanbul',year:'numeric',month:'2-digit'}).format(new Date())}
+function mfShift(m,n){const [y,mo]=m.split('-').map(Number),d=new Date(Date.UTC(y,mo-1+n,15));return d.toISOString().slice(0,7)}
+function mfLabel(m){return new Date(m+'-15T12:00:00').toLocaleDateString('tr-TR',{month:'long',year:'numeric'})}
+function mfVal(v){if(v===null||v===undefined||v==='')return null;const n=Number(v);return Number.isFinite(n)&&n>=0&&n<=1e12?Math.round(n*100)/100:null}
+function mfSum(values){return values.reduce((s,v)=>s+Math.round((v??0)*100),0)/100}
+function mfFormat(v){return v===null?'Veri bekleniyor':new Intl.NumberFormat('tr-TR',{style:'currency',currency:'TRY'}).format(v)}
+function mfMoney(v){return '<span class="mf-sensitive">'+escapeHTML(mfFormat(v))+'</span>'}
+function mfDate(v){return v?escapeHTML(v.split('-').reverse().join('.')):'Tarih yok'}
+function mfRaw(){return portableMode?retiredRecords.budgetVault:localStorage.getItem(BUDGET_KEY)}
+function mfOldFinance(){if(portableMode)return retiredRecords.finance;try{return JSON.parse(localStorage.getItem(FINANCE_KEY)||'null')}catch{return null}}
+function mfSetRaw(raw){if(portableMode){retiredRecords.budgetVault=raw;markPortableDirty()}else{localStorage.setItem(BUDGET_KEY,raw);retiredRecords.budgetVault=raw}}
+function mfNormal(x){
+ const kind=['income','expense','card','kmh'].includes(x.kind)?x.kind:null;
+ if(!kind||typeof x.name!=='string'||!x.name.trim())throw Error('Geçersiz kayıt türü veya adı.');
+ return {id:crypto.randomUUID(),kind,name:x.name.trim().slice(0,180),owner:String(x.owner||'').trim().slice(0,100),amount:mfVal(x.amount),minimum:mfVal(x.minimum),full:mfVal(x.full),actual:mfVal(x.actual),debt:mfVal(x.debt),due:/^\d{4}-\d{2}-\d{2}$/.test(x.due||'')?x.due:'',recurring:!!x.recurring,installments:Number.isInteger(Number(x.installments))&&Number(x.installments)>0?Math.min(600,Number(x.installments)):null,notes:String(x.notes||'').slice(0,1000)};
+}
+function mfMigrate(legacy,oldFinance){
+ const out={schema:1,months:{},excludedCurrency:0};
+ const add=(m,x)=>{if(!mfValidMonth(m))return;try{(out.months[m]??=[]).push(mfNormal(x))}catch{}};
+ const items=(m,rows)=>{if(!Array.isArray(rows))return;rows.forEach(x=>add(m,{kind:x.type==='expense'?'expense':'income',name:x.name,amount:x.planned,actual:x.completed&&(!x.actual&&x.planned)?x.planned:x.actual,due:x.date,recurring:x.fixed,notes:x.notes}))};
+ items(legacy.activePeriod,legacy.items);
+ (Array.isArray(legacy.history)?legacy.history:[]).forEach(p=>items(p.period,p.items));
+ const cardRows=(m,rows)=>{if(!Array.isArray(rows))return;rows.forEach(x=>{if((x.currency||'TRY')!=='TRY'){out.excludedCurrency++;return}add(m,{kind:'card',name:[x.bank,x.name,x.last4?'•• '+x.last4:''].filter(Boolean).join(' '),owner:x.owner||'Diğer',full:x.statementDebt||null,minimum:x.minimumPayment||null,actual:x.paidAmount||null,due:x.dueDate,recurring:true,notes:x.notes})})};
+ if(oldFinance){cardRows(oldFinance.activePeriod,oldFinance.cards);(Array.isArray(oldFinance.history)?oldFinance.history:[]).forEach(p=>cardRows(p.period,p.cards))}
+ (Array.isArray(legacy.overdrafts)?legacy.overdrafts:[]).forEach(x=>add(legacy.activePeriod,{kind:'kmh',name:x.bank,owner:x.owner,debt:x.debt??x.used,recurring:true}));
+ return out;
+}
+async function mfWrite(next,key=mfKey,salt=mfSalt,legacy=mfEnvelope){
+ const iv=crypto.getRandomValues(new Uint8Array(12)),plain=new TextEncoder().encode(JSON.stringify({...legacy,monthlyPlan:next})),encrypted=await crypto.subtle.encrypt({name:'AES-GCM',iv},key,plain);
+ mfSetRaw(JSON.stringify({version:1,salt:bytesToB64(salt),iv:bytesToB64(iv),data:bytesToB64(new Uint8Array(encrypted))}));
+}
+function mfShow(){if(mfData){mfEl('mfGate').innerHTML='';mfEl('mfWorkspace').classList.remove('hidden');mfRender();return}
+ mfEl('mfWorkspace').classList.add('hidden');
+ const exists=!!mfRaw();
+ mfEl('mfGate').innerHTML='<div class="card mf-locked"><div class="mf-sub">ELARA / Özel finans kasası</div><h3>'+ (exists?'Finans kasası kilitli':'Finans kasası oluştur')+'</h3><p class="mf-sub">'+(exists?'Mevcut Gelir & Gider şifrenizle giriş yapın.':'Kişisel finans kayıtlarınız şifreli olarak saklanır.')+'</p><form onsubmit="mfUnlock(event)"><label for="mfPass">Şifre</label><input id="mfPass" type="password" required autocomplete="'+(exists?'current-password':'new-password')+'">'+(exists?'':'<label for="mfPass2">Şifre tekrar</label><input id="mfPass2" type="password" required minlength="8" autocomplete="new-password">')+'<button id="mfUnlockBtn" class="btn primary" type="submit">'+(exists?'Kasayı aç':'Kasayı oluştur')+'</button><p class="mf-sub">Şifrenizi unutursanız kasa kurtarılamaz.</p><p id="mfGateError" class="mf-danger" role="alert"></p></form></div>';
+}
+async function mfUnlock(event){
+ event.preventDefault();if(mfBusy)return;
+ const p=mfEl('mfPass').value,raw=mfRaw(),session=mfSession;
+ if(!raw&&(p.length<8||p!==mfEl('mfPass2').value)){mfEl('mfGateError').textContent='En az 8 karakterli ve aynı şifreleri girin.';return}
+ mfBusy=true;mfEl('mfUnlockBtn').disabled=true;mfEl('mfGateError').textContent='Kasa açılıyor…';
+ try{
+  if(!crypto.subtle)throw Error('Güvenli HTTPS bağlantısı gerekli.');
+  let legacy={},salt,key;
+  if(raw){const e=JSON.parse(raw);salt=b64ToBytes(e.salt);key=await deriveBudgetKey(p,salt);const plain=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64ToBytes(e.iv)},key,b64ToBytes(e.data));legacy=JSON.parse(new TextDecoder().decode(plain))}
+  else {salt=crypto.getRandomValues(new Uint8Array(16));key=await deriveBudgetKey(p,salt)}
+  const next=legacy.monthlyPlan?.schema===1?legacy.monthlyPlan:mfMigrate(legacy,mfOldFinance());
+  if(session!==mfSession)return;
+  if(!raw||!legacy.monthlyPlan)await mfWrite(next,key,salt,legacy);
+  if(session!==mfSession)return;
+  if(!next.months||typeof next.months!=='object')throw Error('Geçersiz kasa verisi.');
+  mfKey=key;mfSalt=salt;mfEnvelope=legacy;mfData=next;mfMonthValue=mfCurrentMonth();mfMode='min';mfHidden=false;mfOwnerOpen=new Set();mfShow();
+ }catch(e){const el=mfEl('mfGateError');if(el)el.textContent='Kasa açılamadı veya kaydedilemedi. Şifreyi ve tarayıcı depolamasını kontrol edin.'}
+ finally{mfBusy=false;const b=mfEl('mfUnlockBtn');if(b)b.disabled=false}
+}
+function mfLock(){
+ mfSession++;mfKey=null;mfSalt=null;mfEnvelope=null;mfData=null;mfEditor=null;mfOwnerOpen.clear();mfHidden=false;
+ const root=mfEl('monthlyFinance');root.classList.remove('mf-hide-money');mfEl('mfMask').textContent='Tutarları gizle';
+ if(mfEl('mfDialog').open)mfEl('mfDialog').close();mfEl('mfFields').innerHTML='';mfEl('mfError').textContent='';
+ for(const id of ['mfKpis','mfIncome','mfExpense','mfKmh','mfCards','mfProgress','mfNotice','mfStatus'])mfEl(id).innerHTML='';
+ mfEl('mfImportFile').value='';mfEl('mfWorkspace').classList.add('hidden');mfShow();
+}
+function mfRows(){return mfData?.months[mfMonthValue]||[]}
+function mfPlan(x){return x.kind==='card'?(mfMode==='min'?x.minimum:x.full):x.amount}
+function mfMetrics(rows){
+ const income=rows.filter(x=>x.kind==='income'),out=rows.filter(x=>x.kind!=='income'),fixed=out.filter(x=>x.kind!=='card'&&x.kind!=='kmh'),cards=out.filter(x=>x.kind==='card'),kmh=out.filter(x=>x.kind==='kmh');
+ const sum=xs=>mfSum(xs.map(mfPlan)),planned=sum(out),received=mfSum(income.map(x=>x.actual)),paid=mfSum(out.map(x=>x.actual));
+ const pending=mfSum(out.filter(x=>mfPlan(x)!==null).map(x=>Math.max(0,mfPlan(x)-(x.actual??0)))),covered=mfSum(out.filter(x=>mfPlan(x)!==null).map(x=>Math.min(mfPlan(x),x.actual??0)));
+ return {income:sum(income),fixed:sum(fixed),cards:sum(cards),kmh:sum(kmh),planned,received,paid,pending,covered,unknown:rows.filter(x=>mfPlan(x)===null).length,unknownOut:out.filter(x=>mfPlan(x)===null).length,balance:mfSum([sum(income),-planned]),actualBalance:mfSum([received,-paid])};
+}
+function mfRowHTML(x){
+ const plan=mfPlan(x),actual=x.actual??0,complete=plan!==null&&x.actual!==null&&actual>=plan;
+ const due=x.due?'Vade '+mfDate(x.due):'';
+ const status=x.actual===null?'Gerçekleşme girilmedi':complete?'Tamamlandı':actual>0?'Kısmi gerçekleşti':'Bekliyor';
+ const debt=x.debt!==null?' · Borç '+mfMoney(x.debt):'';
+ const inst=x.installments?' · '+x.installments+' taksit kaldı':'';
+ const other=x.kind==='card'?' · Asgari '+mfMoney(x.minimum)+' · Borç '+mfMoney(x.full):'';
+ const cls=complete?'mf-positive':plan===null?'mf-warn':'';
+ const idx=mfRows().indexOf(x);
+ return '<div class="mf-row"><input type="checkbox" aria-label="'+escapeHTML(x.name)+' tamamlandı" '+(complete?'checked ':'')+(plan===null?'disabled ':'')+'onchange="mfMark('+idx+',this.checked)"><div><strong>'+escapeHTML(x.name)+'</strong><small>'+status+(due?' · '+due:'')+inst+other+debt+'</small>'+(x.actual!==null?'<small>Gerçekleşen: '+mfMoney(x.actual)+'</small>':'')+'</div><div class="mf-money '+cls+'">'+mfMoney(plan)+'</div><button class="mf-iconbtn" type="button" aria-label="'+escapeHTML(x.name)+' düzenle" onclick="mfEdit(\''+x.kind+'\','+idx+')">✎</button></div>';
+}
+function mfEmpty(msg){return '<div class="mf-empty">'+msg+'</div>'}
+function mfTotalHTML(label,value,unknown=0){return '<div class="mf-total"><span>'+label+(unknown?' (bilinen)':'')+'</span><span>'+mfMoney(value)+'</span></div>'}
+function mfRender(){
+ if(!mfData)return;
+ const rows=mfRows(),m=mfMetrics(rows);
+ mfEl('mfMonth').value=mfMonthValue;mfEl('mfMonthLabel').textContent=mfLabel(mfMonthValue);
+ mfEl('mfRestore').classList.toggle('hidden',!mfData.importBackups?.[mfMonthValue]);
+ mfEl('mfCopy').disabled=!Object.keys(mfData.months).some(x=>x<mfMonthValue)||rows.length>0;
+ mfEl('mfMin').setAttribute('aria-pressed',String(mfMode==='min'));mfEl('mfFull').setAttribute('aria-pressed',String(mfMode==='full'));
+ const notice=[];
+ if(!rows.length)notice.push('Bu dönem henüz oluşturulmadı. Kayıt ekleyin, bir plan içe aktarın veya önceki dönemden aktarın.');
+ if(m.unknown)notice.push(m.unknown+' kalemin tutarı bilinmiyor. Toplamlar ve bakiye yalnızca girilen tutarları gösteriyor.');
+ if(mfData.excludedCurrency)notice.push(mfData.excludedCurrency+' eski yabancı para kart kaydı TL toplamlarına aktarılmadı; önceki veriler korunuyor.');
+ mfEl('mfNotice').innerHTML=notice.length?'<div class="mf-notice">'+notice.join(' ')+'</div>':'';
+ const kpis=[['Toplam aylık gelir',m.income,'mf-positive','Planlanan gelir'],['Sabit gider / taksit',m.fixed,'','Kart ve KMH hariç'],['Kart + KMH planı',mfSum([m.cards,m.kmh]),'mf-warn',mfMode==='min'?'Asgari kart ödemesi':'Tam kart ödemesi'],['Planlanan kalan bakiye',m.balance,m.balance<0?'mf-danger':'mf-positive',m.unknown?'Eksik tutarlar hariç':'Gelir − planlanan ödemeler']];
+ mfEl('mfKpis').innerHTML=kpis.map(([label,v,c,sub])=>'<div class="mf-kpi"><div class="mf-sub">'+label+'</div><b class="'+c+'">'+mfMoney(v)+'</b><div class="mf-sub">'+sub+'</div></div>').join('');
+ for(const [kind,id,msg] of [['income','mfIncome','Henüz gelir kaydı yok.'],['expense','mfExpense','Henüz sabit gider veya taksit yok.'],['kmh','mfKmh','Henüz ek hesap kaydı yok.']]){
+  const a=rows.filter(x=>x.kind===kind);
+  mfEl(id).innerHTML=a.length?a.map(mfRowHTML).join('')+mfTotalHTML(kind==='income'?'Toplam gelir':'Toplam plan',mfSum(a.map(mfPlan)),a.some(x=>mfPlan(x)===null)):mfEmpty(msg)
+ }
+ const cards=rows.filter(x=>x.kind==='card'),groups=new Map();
+ cards.forEach(x=>{const owner=x.owner||'Diğer';if(!groups.has(owner))groups.set(owner,[]);groups.get(owner).push(x)});
+ mfEl('mfCards').innerHTML=cards.length?[...groups].map(([owner,a],i)=>'<details class="mf-owner" data-owner="'+escapeHTML(owner)+'" '+(mfOwnerOpen.has(owner)||(!mfOwnerOpen.size&&i===groups.size-1)?'open':'')+'><summary><b>'+escapeHTML(owner)+'</b><span class="mf-sub">'+a.length+' kart</span><span class="mf-warn">'+mfMoney(mfSum(a.map(mfPlan)))+(a.some(x=>mfPlan(x)===null)?' *':'')+'</span></summary><div>'+a.map(mfRowHTML).join('')+'</div></details>').join('')+mfTotalHTML('Kart ödeme toplamı',m.cards,cards.some(x=>mfPlan(x)===null)):mfEmpty('Henüz kredi kartı eklenmedi.');
+ mfEl('mfCards').querySelectorAll('details').forEach(d=>{d.addEventListener('toggle',()=>{if(d.open)mfOwnerOpen.add(d.dataset.owner);else mfOwnerOpen.delete(d.dataset.owner)})});
+ const percent=m.planned>0?Math.min(100,Math.round(m.covered/m.planned*100)):0;
+ mfEl('mfProgress').innerHTML='<div class="mf-total"><span>Gerçekleşen gelir</span><span class="mf-positive">'+mfMoney(m.received)+'</span></div><div class="mf-total"><span>Ödenen toplam</span><span class="mf-positive">'+mfMoney(m.paid)+'</span></div><div class="mf-bar" aria-label="Bilinen ödeme planı yüzde '+percent+'"><span style="width:'+percent+'%"></span></div><div class="mf-sub">Bilinen ödeme planı: %'+percent+' tamamlandı</div><div class="mf-total"><span>Bekleyen bilinen ödemeler</span><span class="mf-warn">'+mfMoney(m.pending)+'</span></div><div class="mf-total"><span>Gerçekleşen nakit farkı</span><span class="'+(m.actualBalance<0?'mf-danger':'mf-positive')+'">'+mfMoney(m.actualBalance)+'</span></div>';
+}
+function mfSelectMonth(m){if(!mfData||mfBusy||!mfValidMonth(m))return;mfMonthValue=m;mfOwnerOpen=new Set();mfRender()}
+function mfStep(n){mfSelectMonth(mfShift(mfMonthValue,n))}
+function mfSetMode(mode){if(!mfBusy){mfMode=mode;mfRender()}}
+function mfToggleMask(){if(!mfData)return;mfHidden=!mfHidden;mfEl('monthlyFinance').classList.toggle('mf-hide-money',mfHidden);mfEl('mfMask').textContent=mfHidden?'Tutarları göster':'Tutarları gizle'}
+async function mfCommit(next,message){
+ if(!mfData||mfBusy)return false;const session=mfSession;mfBusy=true;
+ try{await mfWrite(next);if(session===mfSession){mfData=next;mfRender();mfEl('mfStatus').textContent=message+(portableMode?' · Çıkarken şifreli dosyanızı kaydedin.':' · Şifreli kasaya kaydedildi.')}return true}
+ catch(e){if(session===mfSession)mfEl('mfStatus').textContent='Kaydedilemedi. Önceki kayıtlar korundu.';return false}
+ finally{mfBusy=false}
+}
+function mfWithRows(rows){return {...mfData,months:{...mfData.months,[mfMonthValue]:rows}}}
+async function mfMark(index,checked){
+ if(!mfData||mfBusy){mfRender();return}
+ const rows=mfRows(),x=rows[index],p=x&&mfPlan(x);if(!x||p===null)return;
+ if(!checked&&x.actual>p&&!confirm('Girilen gerçekleşen tutar planı aşıyor. Gerçekleşen tutar sıfırlansın mı?')){mfRender();return}
+ const next=rows.map((r,i)=>i===index?{...r,actual:checked?Math.max(r.actual??0,p):0}:r);
+ if(!await mfCommit(mfWithRows(next),'Ödeme durumu güncellendi.'))mfRender()
+}
+function mfField(name,label,value='',type='text',attrs='',wide=false){return '<div class="'+(wide?'mf-wide':'')+'"><label for="mfF_'+name+'">'+label+'</label><input id="mfF_'+name+'" name="'+name+'" type="'+type+'" value="'+escapeHTML(value??'')+'" '+attrs+'></div>'}
+function mfNum(name,label,v){return mfField(name,label,v,'number','min="0" max="1000000000000" step="0.01" inputmode="decimal"')}
+function mfEdit(kind,index=null){
+ if(!mfData||mfBusy)return;const row=index===null?{}:mfRows()[index];if(!row)return;
+ mfEditor={kind,index,month:mfMonthValue};
+ const labels={income:'Gelir',expense:'Gider / kredi taksiti',card:'Kredi kartı',kmh:'KMH / Ek hesap'};
+ mfEl('mfDialogTitle').textContent=(index===null?'Yeni ':'Düzenle: ')+labels[kind];
+ let html=mfField('name','Kayıt adı',row.name,'text','required maxlength="180"',true);
+ if(kind==='card'||kind==='kmh')html+=mfField('owner','Kart / hesap sahibi',row.owner,'text','maxlength="100"',true);
+ if(kind==='card')html+=mfNum('minimum','Asgari ödeme (TL)',row.minimum)+mfNum('full','Dönem borcu (TL)',row.full);
+ else html+=mfNum('amount',kind==='income'?'Planlanan gelir (TL)':'Planlanan ödeme (TL)',row.amount);
+ html+=mfNum('actual',kind==='income'?'Alınan gelir (TL)':'Ödenen tutar (TL)',row.actual);
+ if(kind==='kmh')html+=mfNum('debt','Güncel borç (TL)',row.debt);
+ if(kind==='expense')html+=mfField('installments','Kalan taksit (bu ay dahil)',row.installments,'number','min="1" max="600" step="1"');
+ html+=mfField('due',kind==='income'?'Gelir tarihi':'Son ödeme tarihi',row.due,'date');
+ html+='<div class="mf-wide"><label class="mf-check"><input type="checkbox" name="recurring" '+((index===null||row.recurring)?'checked':'')+'>Sonraki aya aktar</label></div>';
+ html+='<div class="mf-wide"><label for="mfF_notes">Not</label><textarea id="mfF_notes" name="notes" maxlength="1000" rows="2">'+escapeHTML(row.notes||'')+'</textarea></div><div class="mf-wide mf-sub">Bilinmeyen tutarları boş bırakabilirsiniz. Sıfır, kesin olarak 0 TL anlamına gelir.</div>';
+ mfEl('mfFields').innerHTML=html;mfEl('mfError').textContent='';mfEl('mfDelete').classList.toggle('hidden',index===null);mfEl('mfDialog').showModal();mfEl('mfF_name').focus()
+}
+function mfCloseEditor(){if(mfBusy)return;mfEl('mfDialog').close();mfEl('mfFields').innerHTML='';mfEditor=null}
+async function mfSubmit(event){
+ event.preventDefault();if(!mfEditor||!mfData||mfBusy)return;
+ const fd=new FormData(mfEl('mfForm')),e=mfEditor;if(e.month!==mfMonthValue)return;
+ try{
+  const row=mfNormal({...Object.fromEntries(fd),kind:e.kind,recurring:fd.has('recurring')});
+  if(row.kind==='card'&&row.minimum!==null&&row.full!==null&&row.minimum>row.full)throw Error('Asgari ödeme, dönem borcundan büyük olamaz.');
+  const rows=[...mfRows()];if(e.index===null)rows.push(row);else rows[e.index]={...row,id:rows[e.index].id};
+  if(await mfCommit(mfWithRows(rows),'Kayıt kaydedildi.'))mfCloseEditor();else mfEl('mfError').textContent='Kayıt kaydedilemedi.'
+ }catch(e){mfEl('mfError').textContent=e.message}
+}
+async function mfDeleteRow(){if(!mfEditor||mfEditor.index===null||!mfData||mfBusy)return;if(!confirm('Bu kayıt yalnızca seçili aydan silinsin mi?'))return;if(await mfCommit(mfWithRows(mfRows().filter((x,i)=>i!==mfEditor.index)),'Kayıt silindi.'))mfCloseEditor()}
+function mfRollDate(date,target){if(!date)return '';const [y,m]=target.split('-').map(Number),end=new Date(Date.UTC(y,m,0)).getUTCDate();return target+'-'+String(Math.min(end,Number(date.slice(-2)))).padStart(2,'0')}
+async function mfCopyPrevious(){
+ if(!mfData||mfBusy||mfRows().length)return;
+ const prev=Object.keys(mfData.months).filter(x=>x<mfMonthValue).sort().pop();if(!prev)return;
+ if(!confirm(mfLabel(prev)+' dönemindeki tekrarlanan kayıtlar '+mfLabel(mfMonthValue)+' dönemine aktarılsın mı? Kart/KMH tutarları ve gerçekleşmeler boş bırakılır.'))return;
+ const [y,m]=mfMonthValue.split('-').map(Number),[py,pm]=prev.split('-').map(Number),delta=(y-py)*12+m-pm;
+ const rows=mfData.months[prev].filter(x=>x.recurring&&(x.installments===null||x.installments>delta)).map(x=>({...x,id:crypto.randomUUID(),actual:null,due:mfRollDate(x.due,mfMonthValue),installments:x.installments===null?null:x.installments-delta,...(x.kind==='card'?{minimum:null,full:null}:x.kind==='kmh'?{debt:null,amount:null}:{})}));
+ await mfCommit(mfWithRows(rows),'Tekrarlanan kayıtlar aktarıldı.')
+}
+function mfImportPick(){if(mfData&&!mfBusy)mfEl('mfImportFile').click()}
+async function mfImport(input){
+ const file=input.files?.[0];input.value='';if(!file||!mfData||mfBusy)return;
+ try{
+  if(file.size>2e6)throw Error('Plan dosyası çok büyük.');
+  const data=JSON.parse(await file.text());
+  if(data.format!=='ELARA_MONTHLY_PLAN'||data.version!==1||!mfValidMonth(data.month)||!Array.isArray(data.rows)||data.rows.length>1000)throw Error('Geçersiz ELARA aylık plan dosyası.');
+  const rows=data.rows.map(mfNormal),target=data.month,old=mfData.months[target]||[];
+  if(old.length){
+   if(!confirm(mfLabel(target)+' dönemindeki '+old.length+' mevcut kayıt, dosyadaki '+rows.length+' kayıtla değiştirilsin mi? Önceki dönem planı şifreli kasada yedeklenecek ve geri alınabilecektir.'))return;
+  }else if(!confirm(mfLabel(target)+' dönemine '+rows.length+' kayıt içe aktarılsın mı?'))return;
+  const next={...mfData,months:{...mfData.months,[target]:rows},importBackups:{...(mfData.importBackups||{})}};
+  if(old.length)next.importBackups[target]=old;
+  if(await mfCommit(next,rows.length+' kayıt içe aktarıldı.'))mfSelectMonth(target)
+
+ }catch(e){mfEl('mfStatus').textContent='İçe aktarma başarısız: '+e.message}
+}
+async function mfRestoreImport(){
+ if(!mfData||mfBusy)return;const m=mfMonthValue,backup=mfData.importBackups?.[m];if(!backup)return;
+ if(!confirm('İçe aktarma öncesindeki plan geri alınsın mı? Mevcut plan da yedek olarak saklanacaktır.'))return;
+ await mfCommit({...mfData,months:{...mfData.months,[m]:backup},importBackups:{...mfData.importBackups,[m]:mfRows()}},'Önceki plan geri alındı.')
+}
+function mfExport(){
+ if(!mfData||!mfRows().length)return;if(!confirm('CSV dosyası şifresizdir ve kişisel finans bilgileri içerir. İndirmek istiyor musunuz?'))return;
+ const rows=[['Dönem','Tür','Sahip','Kayıt','Planlanan (TL)','Asgari (TL)','Dönem borcu (TL)','Gerçekleşen (TL)','KMH borç (TL)','Tarih','Kalan taksit','Not'],...mfRows().map(x=>[mfMonthValue,{income:'Gelir',expense:'Gider',card:'Kart',kmh:'KMH'}[x.kind],x.owner,x.name,mfPlan(x),x.minimum,x.full,x.actual,x.debt,x.due,x.installments,x.notes])];
+ const csv=rows.map(r=>r.map(v=>{let s=typeof v==='number'?String(v).replace('.',','):String(v??'');if(typeof v==='string'&&/^[\s]*[=+\-@]/.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"'}).join(';')).join('\r\n');
+ downloadPortableText('\ufeff'+csv,'ELARA_Finans_'+mfMonthValue+'.csv')
+}
+
 renderThemeSettings();renderProductSelector();renderReadinessChecklist();render();initPortableMode();show('home');addMsg('Merhaba Barry. ELARA çevrimiçi. Aviation CRM ve teknik opportunity dashboard hazır.','ai');
 </script>
 </body></html>
