@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastScan": "2026-12-20T18:49:35Z",
-  "sourcesScanned": 345,
+  "lastScan": "2026-12-20T22:45:31Z",
+  "sourcesScanned": 350,
   "opportunities": [
     {
       "id": "srilankan-ndc-offer-order-pss-transition-cpit-icb-05-25",
@@ -1154,6 +1154,59 @@
           "type": "Official tender status",
           "detail": "Mevcut ihaleler sayfasında ekip planlama yazılımına ilişkin aktif çağrı veya teklif son tarihi doğrulanmadı; fırsat resmî satın alma planı aşamasında.",
           "sourceUrl": "https://procurement.caribbean-airlines.com/tenders/"
+        }
+      ]
+    },
+    {
+      "id": "northeast-yellow-cargo-us-startup-2027",
+      "title": "Northeast Airlines / Northeast Yellow Cargo — ABD kargo havayolu kuruluşu",
+      "organization": "Northeast Airlines and Travel Inc. / Northeast Yellow Cargo",
+      "country": "ABD",
+      "category": "Startup / Air cargo operations",
+      "publishedDate": "2026-08-04",
+      "deadline": null,
+      "detectedAt": "2026-12-20T22:45:31Z",
+      "relevance": "Medium",
+      "summary": "Northeast, kendi tarifeli kargo operasyonu için FAA Part 121 sertifikasyon sürecine girdiğini ve 2027 üçüncü çeyreğinde sertifikasyonu tamamlamayı hedeflediğini 4 Ağustos 2026 tarihli şirket duyurusunda açıkladı. 17 Ekim'de Birmingham-Shuttlesworth merkezli iç planını duyurdu (havalimanı onayına bağlı). 10 Aralık'taki şirket açıklaması sertifikasyon çalışmalarının sürdüğünü belirtiyor. Şirketin kendi sitesindeki yasal açıklamaya göre halen aracı konumunda; kendi uçaklarının operasyonel kontrolüne sahip doğrudan havayolu değil. Kendi kargo uçuşlarının başlaması veya teknoloji ihalesi doğrulanmadı.",
+      "products": [
+        "Crane CGO",
+        "Crane OCC",
+        "Crane WB"
+      ],
+      "sourceName": "Northeast Airlines şirket basın açıklamaları (PRLog) ve resmî yasal bildirim",
+      "url": "https://www.prlog.org/13162634-northeast-airlines-and-travel-inc-initiates-faa-part-121-certification-for-boeing-737-800-freighter-cargo-operations.html",
+      "official": true,
+      "status": "Pre-launch",
+      "procurementType": "Startup sales opportunity",
+      "commercialPriority": "P2",
+      "recommendation": "Qualify",
+      "incumbent": null,
+      "incumbentPss": null,
+      "incumbentDcs": null,
+      "contractEndBasis": "Bilinmiyor",
+      "renewalSignal": "Resmî şirket açıklamalarında sistem tedarikçisi veya teknoloji ihalesi belirtilmedi.",
+      "futureRationale": "Doğrudan kargo taşıyıcısı olmaya hazırlanan şirket için kargo yönetimi, operasyon kontrolü ve yük dengesi potansiyel satın alma alanlarıdır. Sertifikasyon hedefi 2027 üçüncü çeyrek; bu tarih kesin operasyon başlangıcı veya ihale takvimi değildir.",
+      "qualificationNotes": "FAA sertifikasyon ilerleyişi, havalimanı onayı, kesin filo, mevcut sistemler ve IT satın alma yetkilisi doğrudan teyit edilmeli; 4 Ağustos ve 17 Ekim filo planları farklı, kesin tip veya adet varsayılmadı.",
+      "evidence": [
+        {
+          "date": "2026-08-04",
+          "statement": "Şirket kendi açıklamasında FAA Part 121 sertifikasyon başvuru sürecini, planlanan kargo operasyonunu ve 2027 üçüncü çeyrek sertifikasyon hedefini duyurdu.",
+          "url": "https://www.prlog.org/13162634-northeast-airlines-and-travel-inc-initiates-faa-part-121-certification-for-boeing-737-800-freighter-cargo-operations.html"
+        },
+        {
+          "date": "2026-10-17",
+          "statement": "Birmingham-Shuttlesworth merkezli iç operasyon planı oluşturuldu; havalimanı otoritesi onayı gerekiyor.",
+          "url": "https://www.prlog.org/13177430-northeast-yellow-cargo-selects-birmingham-shuttlesworth-for-launch-plan.html"
+        },
+        {
+          "date": "2026-12-10",
+          "statement": "Şirket sertifikasyon sürecinin devam ettiğini ve yeni hukuk yöneticisinin öncelikleri arasında FAA Part 121 uyumu bulunduğunu açıkladı.",
+          "url": "https://www.prlog.org/13189054-darcie-campanella-appointed-chief-legal-officer.html"
+        },
+        {
+          "date": null,
+          "statement": "Şirket resmî yasal bildiriminde doğrudan hava taşıyıcısı olmadığını ve uçakların operasyonel kontrolünü üstlenmediğini belirtiyor.",
+          "url": "https://www.yellobirds.com/legal-notice/"
         }
       ]
     }
