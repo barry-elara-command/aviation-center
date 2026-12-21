@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
-  "status": "error",
-  "lastSuccessfulScan": "2026-12-21T16:46:14Z",
+  "status": "ok",
+  "lastSuccessfulScan": "2026-12-21T18:41:41Z",
   "lastSuccessfulRadarCommit": "72c89fcb44b50076014363c76b5c98fc4d9ab551",
-  "lastSuccessfulHeartbeat": "2026-12-21T16:46:14Z",
+  "lastSuccessfulHeartbeat": "2026-12-21T18:41:41Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-21T17:44:14Z",
-  "lastRunResult": "error",
+  "lastRunCompletedAt": "2026-12-21T18:41:41Z",
+  "lastRunResult": "no_change",
   "lastErrorType": "web_access_error",
   "lastErrorAt": "2026-12-21T17:44:14Z",
   "lastErrorMessage": "Aerolíneas Argentinas Portal de Compras açma işlemi web aracında Internal Error (erişilemedi; HTTP kodu verilmedi) döndürdü. Royal Brunei RFI son tarihi 29 Ocak 2027 17:00 Brunei saati olarak doğrulandı. LATAM resmî havalimanı tedarikçi portalı keşfedildi; yeni uygun fırsat doğrulanmadı. radar.json korundu.",
@@ -359,6 +359,11 @@
     {
       "organization": "LATAM Airlines Group (airport suppliers)",
       "url": "https://portal.latam.com/es/web/portal-de-proveedores",
+      "priority": "rotate"
+    },
+    {
+      "organization": "LOT Polish Airlines (Polish tender announcements)",
+      "url": "https://www.lot.com/gr/pl/corporate/dla-dostawcow",
       "priority": "rotate"
     }
   ]
