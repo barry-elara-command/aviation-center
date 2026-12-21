@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
-  "status": "error",
-  "lastSuccessfulScan": "2026-12-21T14:47:59Z",
+  "status": "ok",
+  "lastSuccessfulScan": "2026-12-21T16:46:14Z",
   "lastSuccessfulRadarCommit": "72c89fcb44b50076014363c76b5c98fc4d9ab551",
-  "lastSuccessfulHeartbeat": "2026-12-21T14:47:59Z",
+  "lastSuccessfulHeartbeat": "2026-12-21T16:46:14Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-21T15:49:57Z",
-  "lastRunResult": "error",
+  "lastRunCompletedAt": "2026-12-21T16:46:14Z",
+  "lastRunResult": "no_change",
   "lastErrorType": "web_access_error",
   "lastErrorAt": "2026-12-21T15:49:57Z",
   "lastErrorMessage": "Oman Air resmî E-Procurement bağlantısını açma işlemi Internal Error döndürdü; URL web aracıyla erişilemedi, HTTP kodu verilmedi. Royal Brunei RFI ve Royal Jordanian açık ihale tarihleri doğrulandı; yeni uygun fırsat doğrulanmadı. radar.json korundu.",
@@ -344,6 +344,16 @@
     {
       "organization": "Avianca (Nuestros proveedores)",
       "url": "https://www.avianca.com/es/sobre-nosotros/nuestros-proveedores",
+      "priority": "rotate"
+    },
+    {
+      "organization": "China Airlines (Taiwan; procurement notices)",
+      "url": "https://calec.china-airlines.com/CMS/procurement/index.htm",
+      "priority": "rotate"
+    },
+    {
+      "organization": "EVA Air (supplier contacts)",
+      "url": "https://www.evaair.com/en-global/about-eva-air/stakeholder-interest/",
       "priority": "rotate"
     }
   ]
