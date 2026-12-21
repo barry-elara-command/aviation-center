@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
-  "status": "error",
-  "lastSuccessfulScan": "2026-12-20T22:45:36Z",
+  "status": "ok",
+  "lastSuccessfulScan": "2026-12-21T00:50:07Z",
   "lastSuccessfulRadarCommit": "72c89fcb44b50076014363c76b5c98fc4d9ab551",
-  "lastSuccessfulHeartbeat": "2026-12-20T22:45:36Z",
+  "lastSuccessfulHeartbeat": "2026-12-21T00:50:07Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-20T23:48:30Z",
-  "lastRunResult": "error",
+  "lastRunCompletedAt": "2026-12-21T00:50:07Z",
+  "lastRunResult": "no_change",
   "lastErrorType": "web_access_error",
   "lastErrorAt": "2026-12-20T23:48:30Z",
   "lastErrorMessage": "Web open: Biman Bangladesh Airlines resmî kamu ihale listesi biman.gov.bd/site/view/tenders erişilemedi (Internal Error, HTTP kodu verilmedi). Alternatif e-Tender giriş gerektiriyor; kamu e-alım indeksinde ilgili açık teknoloji ihalesi bulunmadı.",
@@ -284,6 +284,11 @@
     {
       "organization": "Biman Bangladesh Airlines (e-Tender)",
       "url": "https://etender.biman-airlines.com/",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Uzbekistan Airways (International tenders)",
+      "url": "https://corp.uzairways.com/en/international-tenders",
       "priority": "rotate"
     }
   ]
