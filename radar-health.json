@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
-  "status": "ok",
+  "status": "error",
   "lastSuccessfulScan": "2026-12-21T01:40:18Z",
   "lastSuccessfulRadarCommit": "72c89fcb44b50076014363c76b5c98fc4d9ab551",
   "lastSuccessfulHeartbeat": "2026-12-21T01:40:18Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-21T01:40:18Z",
-  "lastRunResult": "no_change",
+  "lastRunCompletedAt": "2026-12-21T02:46:49Z",
+  "lastRunResult": "error",
   "lastErrorType": "web_access_error",
-  "lastErrorAt": "2026-12-20T23:48:30Z",
-  "lastErrorMessage": "Web open: Biman Bangladesh Airlines resmî kamu ihale listesi biman.gov.bd/site/view/tenders erişilemedi (Internal Error, HTTP kodu verilmedi). Alternatif e-Tender giriş gerektiriyor; kamu e-alım indeksinde ilgili açık teknoloji ihalesi bulunmadı.",
+  "lastErrorAt": "2026-12-21T02:46:49Z",
+  "lastErrorMessage": "Web open/find: Thai Airways açık ihale listesi thaiair.thaiairways.com/Procurement/ erişilemedi (Internal Error; HTTP kodu verilmedi). Resmî alternatif SAP Ariba tedarikçi girişi gerektiriyor; indekslenmiş ilgili ilan kapanmış durumda.",
   "radarFile": "radar.json",
   "notes": "Bootstrap record. lastSuccessfulScan and lastSuccessfulRadarCommit reflect previously verified data. No automated scan has been verified since bootstrap.",
   "writePathVerified": true,
@@ -294,6 +294,21 @@
     {
       "organization": "Caribbean Airlines (procurement notices)",
       "url": "https://procurement.caribbean-airlines.com/procurement-notices/",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Air China Group",
+      "url": "https://pur.airchina.com.cn/001/001001/moreinfo.html",
+      "priority": "rotate"
+    },
+    {
+      "organization": "flydubai",
+      "url": "https://www.flydubai.com/en/information/procurement/",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Alliance Air",
+      "url": "https://plone.allianceair.in/allianceair/en/pages/tender",
       "priority": "rotate"
     }
   ]
