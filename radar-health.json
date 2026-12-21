@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
-  "status": "error",
-  "lastSuccessfulScan": "2026-12-21T01:40:18Z",
+  "status": "ok",
+  "lastSuccessfulScan": "2026-12-21T03:40:44Z",
   "lastSuccessfulRadarCommit": "72c89fcb44b50076014363c76b5c98fc4d9ab551",
-  "lastSuccessfulHeartbeat": "2026-12-21T01:40:18Z",
+  "lastSuccessfulHeartbeat": "2026-12-21T03:40:44Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-21T02:46:49Z",
-  "lastRunResult": "error",
+  "lastRunCompletedAt": "2026-12-21T03:40:44Z",
+  "lastRunResult": "no_change",
   "lastErrorType": "web_access_error",
   "lastErrorAt": "2026-12-21T02:46:49Z",
   "lastErrorMessage": "Web open/find: Thai Airways açık ihale listesi thaiair.thaiairways.com/Procurement/ erişilemedi (Internal Error; HTTP kodu verilmedi). Resmî alternatif SAP Ariba tedarikçi girişi gerektiriyor; indekslenmiş ilgili ilan kapanmış durumda.",
@@ -309,6 +309,16 @@
     {
       "organization": "Alliance Air",
       "url": "https://plone.allianceair.in/allianceair/en/pages/tender",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Uganda Airlines (IROPS ihale listesi)",
+      "url": "https://irops.ugandairlines.com/tenders",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Air Botswana (News & Events ihale duyuruları)",
+      "url": "https://www.airbotswana.co.bw/news-events?page=0",
       "priority": "rotate"
     }
   ]
