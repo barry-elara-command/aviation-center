@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
-  "status": "error",
-  "lastSuccessfulScan": "2026-12-21T10:44:51Z",
+  "status": "ok",
+  "lastSuccessfulScan": "2026-12-21T13:44:10Z",
   "lastSuccessfulRadarCommit": "72c89fcb44b50076014363c76b5c98fc4d9ab551",
-  "lastSuccessfulHeartbeat": "2026-12-21T10:44:51Z",
+  "lastSuccessfulHeartbeat": "2026-12-21T13:44:10Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-21T12:40:45Z",
-  "lastRunResult": "error",
+  "lastRunCompletedAt": "2026-12-21T13:44:10Z",
+  "lastRunResult": "no_change",
   "lastErrorType": "web_access_error",
   "lastErrorAt": "2026-12-21T12:40:45Z",
   "lastErrorMessage": "Royal Brunei Singapore ülke sayfasında web find işlemi Internal Error döndürdü (HTTP kodu verilmedi). Brunei ana resmî RFI sayfası başarıyla açıldı ve 29 Ocak 2027 17:00 Brunei son tarihi doğrulandı. Yeni uygun fırsat bulunmadı; radar.json korundu.",
@@ -339,6 +339,11 @@
     {
       "organization": "Tunisair (erişilebilir ihale listesi)",
       "url": "https://www.tunisair.com/index.php/fr/appels-d-offres",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Avianca (Nuestros proveedores)",
+      "url": "https://www.avianca.com/es/sobre-nosotros/nuestros-proveedores",
       "priority": "rotate"
     }
   ]
