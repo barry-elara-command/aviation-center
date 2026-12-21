@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
-  "status": "ok",
+  "status": "error",
   "lastSuccessfulScan": "2026-12-21T16:46:14Z",
   "lastSuccessfulRadarCommit": "72c89fcb44b50076014363c76b5c98fc4d9ab551",
   "lastSuccessfulHeartbeat": "2026-12-21T16:46:14Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-21T16:46:14Z",
-  "lastRunResult": "no_change",
+  "lastRunCompletedAt": "2026-12-21T17:44:14Z",
+  "lastRunResult": "error",
   "lastErrorType": "web_access_error",
-  "lastErrorAt": "2026-12-21T15:49:57Z",
-  "lastErrorMessage": "Oman Air resmî E-Procurement bağlantısını açma işlemi Internal Error döndürdü; URL web aracıyla erişilemedi, HTTP kodu verilmedi. Royal Brunei RFI ve Royal Jordanian açık ihale tarihleri doğrulandı; yeni uygun fırsat doğrulanmadı. radar.json korundu.",
+  "lastErrorAt": "2026-12-21T17:44:14Z",
+  "lastErrorMessage": "Aerolíneas Argentinas Portal de Compras açma işlemi web aracında Internal Error (erişilemedi; HTTP kodu verilmedi) döndürdü. Royal Brunei RFI son tarihi 29 Ocak 2027 17:00 Brunei saati olarak doğrulandı. LATAM resmî havalimanı tedarikçi portalı keşfedildi; yeni uygun fırsat doğrulanmadı. radar.json korundu.",
   "radarFile": "radar.json",
   "notes": "Bootstrap record. lastSuccessfulScan and lastSuccessfulRadarCommit reflect previously verified data. No automated scan has been verified since bootstrap.",
   "writePathVerified": true,
@@ -354,6 +354,11 @@
     {
       "organization": "EVA Air (supplier contacts)",
       "url": "https://www.evaair.com/en-global/about-eva-air/stakeholder-interest/",
+      "priority": "rotate"
+    },
+    {
+      "organization": "LATAM Airlines Group (airport suppliers)",
+      "url": "https://portal.latam.com/es/web/portal-de-proveedores",
       "priority": "rotate"
     }
   ]
