@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
   "status": "ok",
-  "lastSuccessfulScan": "2026-12-21T00:50:07Z",
+  "lastSuccessfulScan": "2026-12-21T01:40:18Z",
   "lastSuccessfulRadarCommit": "72c89fcb44b50076014363c76b5c98fc4d9ab551",
-  "lastSuccessfulHeartbeat": "2026-12-21T00:50:07Z",
+  "lastSuccessfulHeartbeat": "2026-12-21T01:40:18Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-21T00:50:07Z",
+  "lastRunCompletedAt": "2026-12-21T01:40:18Z",
   "lastRunResult": "no_change",
   "lastErrorType": "web_access_error",
   "lastErrorAt": "2026-12-20T23:48:30Z",
@@ -289,6 +289,11 @@
     {
       "organization": "Uzbekistan Airways (International tenders)",
       "url": "https://corp.uzairways.com/en/international-tenders",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Caribbean Airlines (procurement notices)",
+      "url": "https://procurement.caribbean-airlines.com/procurement-notices/",
       "priority": "rotate"
     }
   ]
