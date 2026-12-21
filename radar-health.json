@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
   "status": "ok",
-  "lastSuccessfulScan": "2026-12-21T08:41:25Z",
+  "lastSuccessfulScan": "2026-12-21T09:41:26Z",
   "lastSuccessfulRadarCommit": "72c89fcb44b50076014363c76b5c98fc4d9ab551",
-  "lastSuccessfulHeartbeat": "2026-12-21T08:41:25Z",
+  "lastSuccessfulHeartbeat": "2026-12-21T09:41:26Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-21T08:41:25Z",
+  "lastRunCompletedAt": "2026-12-21T09:41:26Z",
   "lastRunResult": "no_change",
   "lastErrorType": "web_access_error",
   "lastErrorAt": "2026-12-21T04:47:15Z",
@@ -324,6 +324,16 @@
     {
       "organization": "Finnair (Procurement and invoices)",
       "url": "https://company.finnair.com/en/company-contacts",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Vietnam Airlines",
+      "url": "https://www.vietnamairlines.com/vn/vi/vietnam-airlines/procurement/information",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Lao Airlines (News and Announcement / RFP)",
+      "url": "https://www.laoairlines.com/news-and-announcement/",
       "priority": "rotate"
     }
   ]
