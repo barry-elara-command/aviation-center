@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
-  "status": "ok",
+  "status": "error",
   "lastSuccessfulScan": "2026-12-21T10:44:51Z",
   "lastSuccessfulRadarCommit": "72c89fcb44b50076014363c76b5c98fc4d9ab551",
   "lastSuccessfulHeartbeat": "2026-12-21T10:44:51Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-21T10:44:51Z",
-  "lastRunResult": "no_change",
+  "lastRunCompletedAt": "2026-12-21T11:42:47Z",
+  "lastRunResult": "error",
   "lastErrorType": "web_access_error",
-  "lastErrorAt": "2026-12-21T04:47:15Z",
-  "lastErrorMessage": "Web open: LOT Polish Airlines Vietnam tedarikçi sayfası (https://www.lot.com/vn/en/corporate/for-suppliers) erişilemedi (Internal Error; HTTP kodu verilmedi). Croatia Airlines ihale sayfası listelenebilir içerik döndürmedi. Royal Brunei RFI son tarihi doğrulandı; radar.json korunmuştur.",
+  "lastErrorAt": "2026-12-21T11:42:47Z",
+  "lastErrorMessage": "Tunisair /fr/appels-d-offres adresi web open işleminde Internal Error döndürdü (HTTP kodu belirtilmedi). Alternatif resmî /index.php/fr/appels-d-offres adresi açıldı; ilgili yeni teknoloji ihalesi bulunmadı. Royal Brunei RFI doğrulandı, radar.json korundu.",
   "radarFile": "radar.json",
   "notes": "Bootstrap record. lastSuccessfulScan and lastSuccessfulRadarCommit reflect previously verified data. No automated scan has been verified since bootstrap.",
   "writePathVerified": true,
@@ -334,6 +334,11 @@
     {
       "organization": "Lao Airlines (News and Announcement / RFP)",
       "url": "https://www.laoairlines.com/news-and-announcement/",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Tunisair (erişilebilir ihale listesi)",
+      "url": "https://www.tunisair.com/index.php/fr/appels-d-offres",
       "priority": "rotate"
     }
   ]
