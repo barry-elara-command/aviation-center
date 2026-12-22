@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScan": "2026-12-22T05:47:59Z",
+  "lastScan": "2026-12-22T12:44:45Z",
   "sourcesScanned": 360,
   "opportunities": [
     {
@@ -122,17 +122,17 @@
       "deadline": "2026-12-22T12:00:00Z",
       "detectedAt": "2026-11-24T16:43:00Z",
       "relevance": "Medium",
-      "summary": "Royal Jordanian Airlines, bulut iletişim merkezi, agentic AI ve müşteri deneyimi platformu için resmî IT kategorisinde açık Sealed Offer yayımlıyor. Güncel portal soru son tarihini 20 Aralık 2026, teklif kapanışını 22 Aralık 2026 12:00 GMT olarak gösteriyor. RFP; çok kanallı müşteri iletişimi, AI otomasyonu, self-servis, temsilci desteği, analitik ve havayolu sistemleriyle entegrasyonu hedefliyor. Mevcut sağlayıcı ve sözleşme bitişi açıklanmadı.",
+      "summary": "Royal Jordanian Airlines, bulut iletişim merkezi, agentic AI ve müşteri deneyimi platformu için resmî IT kategorisinde açık Sealed Offer yayımlıyor. Güncel portal soru son tarihini 20 Aralık 2026, teklif kapanışını 22 Aralık 2026 12:00 GMT olarak gösteriyor. RFP; çok kanallı müşteri iletişimi, AI otomasyonu, self-servis, temsilci desteği, analitik ve havayolu sistemleriyle entegrasyonu hedefliyor. Mevcut sağlayıcı ve sözleşme bitişi açıklanmadı. 22 Aralık 2026 12:00 GMT son tarihi geçti; resmî listede hâlen açık talepler arasında görünmesine rağmen uzatma bilgisi yok. Kesin kapanış veya ihale sonucu açıklanmadı.",
       "products": [
         "Crane CCL"
       ],
       "sourceName": "Royal Jordanian Airlines Resmî Tedarik Portalı",
       "url": "https://procurement.rj.com/",
       "official": true,
-      "status": "Open",
+      "status": "Deadline passed",
       "procurementType": "Sealed Offer",
       "commercialPriority": "P2",
-      "recommendation": "Pursue",
+      "recommendation": "Monitor",
       "incumbent": null,
       "incumbentPss": null,
       "incumbentDcs": null,
@@ -140,7 +140,7 @@
       "contractEndBasis": "Açıklanmadı",
       "renewalSignal": "Resmî tedarik portalında açık satın alma talebi olarak yayımlandı; platformun ayrıntılı kapsamı ve mevcut sağlayıcı bilgisi herkese açık duyuruda yer almıyor.",
       "qualificationNotes": "Crane CCL kapsamı, kanal entegrasyonları, AI iş akışları, müşteri profili/PNR erişimi ve güvenlik gereksinimleri teklif dokümanı üzerinden doğrulanmalıdır.",
-      "futureRationale": "Resmî portalın güncel açık ihale listesinde 22 Aralık 2026 12:00 GMT teklif kapanışı doğrulandı. Önceki kapanış tarihi 6 Aralık 2026 idi; kayıt güncel açık teknoloji alımını yansıtıyor.",
+      "futureRationale": "Belgelenmiş teklif süresi 22 Aralık 2026 12:00 GMT itibarıyla geçti. Resmî portalda henüz uzatma veya sonuç görünmüyor; yeni teklif fırsatı olarak değerlendirilmemeli, olası uzatma/sonuç izlenmeli.",
       "evidence": [
         {
           "date": "2026-11-24",
@@ -150,6 +150,11 @@
         {
           "date": "2026-12-20",
           "statement": "Resmî açık talepler listesinde soru son tarihi 20 Aralık 2026, kapanış tarihi 22 Aralık 2026 12:00 GMT; önceki kapanış tarihinden farklı.",
+          "url": "https://procurement.rj.com/"
+        },
+        {
+          "date": "2026-12-22",
+          "statement": "Resmî portal 22 Aralık 2026 12:00 GMT kapanışını ve uzatma sütununda '-' işaretini göstermeye devam ediyor; son tarih geçti, portal henüz ayrı kapanış/award teyidi vermedi.",
           "url": "https://procurement.rj.com/"
         }
       ]
