@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastScan": "2026-12-22T04:40:49Z",
-  "sourcesScanned": 355,
+  "lastScan": "2026-12-22T05:47:59Z",
+  "sourcesScanned": 360,
   "opportunities": [
     {
       "id": "srilankan-ndc-offer-order-pss-transition-cpit-icb-05-25",
@@ -1219,8 +1219,8 @@
       "publishedDate": null,
       "deadline": null,
       "detectedAt": "2026-12-22T04:40:49Z",
-      "relevance": "Medium",
-      "summary": "Alhind Air, resmî sitesinde NOC aldığını, AOC sürecini yürüttüğünü ve Kochi merkezli ATR 72-600 filosuyla iç hat operasyonlarına hazırlanmakta olduğunu bildiriyor. Ana grup, 12 Haziran 2026 tarihli açıklamasında üç ATR 72 ile operasyon hedefini yineledi. Finansman ve uçak tedariki gecikmeleri bildirilmiş olup, güncel AOC, uçak teslimatı, bilet satışı veya ticari uçuş başlangıcı doğrulanmadı. Kesin lansman tarihi bilinmiyor.",
+      "relevance": "Low",
+      "summary": "Alhind Air, resmî sitesinde NOC aldığını, AOC sürecini yürüttüğünü ve Kochi merkezli ATR 72-600 filosuyla iç hat operasyonlarına hazırlanmakta olduğunu bildiriyor. Ana grup, 12 Haziran 2026 tarihli açıklamasında üç ATR 72 ile operasyon hedefini yineledi. Finansman ve uçak tedariki gecikmeleri bildirilmiş olup, güncel AOC, uçak teslimatı, bilet satışı veya ticari uçuş başlangıcı doğrulanmadı. Kesin lansman tarihi bilinmiyor. 9 Aralık 2026 tarihli The New Indian Express haberi, ismi açıklanmayan kaynaklara dayanarak lansman planının askıya alındığını ve Kochi ofisinin kapatıldığını bildirdi. Şirket veya düzenleyici kurum tarafından askıya alma durumu doğrulanmadı; aktif satış fırsatı olarak öncelik verilmemeli.",
       "products": [
         "Crane PAX",
         "Crane IBE",
@@ -1232,15 +1232,15 @@
       "official": true,
       "status": "Pre-launch",
       "procurementType": "Startup sales opportunity",
-      "commercialPriority": "P2",
-      "recommendation": "Qualify",
+      "commercialPriority": "P3",
+      "recommendation": "Monitor",
       "incumbent": null,
       "incumbentPss": null,
       "incumbentDcs": null,
       "contractEndBasis": "Bilinmiyor",
       "renewalSignal": "PSS, IBE, DCS veya WB tedarikçisi ya da açık ihale doğrulanmadı. AIR SUPPORT, Şubat 2025'te uçuş planlama çözümü PPS için uzun vadeli anlaşma imzalandığını duyurdu; bu kapsam ayrı ve açık fırsat olarak değerlendirilmedi.",
       "futureRationale": "Kendi bölgesel yolcu operasyonuna geçiş, rezervasyon, dijital satış, check-in ve yük dengeleme sistemlerine potansiyel ihtiyaç yaratır. Satış yaklaşımı, finansman ve AOC/filo ilerlemesi, mevcut PSS ve yer hizmetleri modeli doğrulandığında önceliklendirilmeli; bu bir açık ihale veya kesin satın alma planı değildir.",
-      "qualificationNotes": "12 Haziran 2026 duyurusundaki lansman hedefi doğrulanmış başlangıç tarihi değildir. Finansman ve uçak tedariki belirsiz; mevcut seyahat acentesinin teknoloji altyapısı ile havayolunun PSS ihtiyacı ayrı değerlendirilmelidir.",
+      "qualificationNotes": "12 Haziran 2026 duyurusundaki lansman hedefi doğrulanmış başlangıç tarihi değildir. Finansman ve uçak tedariki belirsiz; mevcut seyahat acentesinin teknoloji altyapısı ile havayolunun PSS ihtiyacı ayrı değerlendirilmelidir. 9 Aralık 2026 tarihli haber, projenin askıda olabileceğine ilişkin önemli bir risk sinyali içeriyor. Resmî teyit gelene kadar yeniden faaliyete hazırlık, finansman ve AOC ilerlemesi izlenmeli; askıya alınma kesin resmî durum olarak gösterilmemeli.",
       "evidence": [
         {
           "date": null,
@@ -1261,6 +1261,11 @@
           "date": "2025-02-24",
           "statement": "AIR SUPPORT, Alhind Air ile PPS Flight Planning için uzun vadeli anlaşma imzalandığını açıkladı.",
           "url": "https://ppsflightplanning.com/pps-x-optimizes-routes-reduces-fuel-consumption-and/"
+        },
+        {
+          "date": "2026-12-09",
+          "statement": "The New Indian Express, anonim kaynağa dayanarak lansmanın askıya alındığını, Kochi ofisinin kapatıldığını ve DGCA sürecinin ilerlemediğini bildirdi. Şirket/düzenleyici teyidi bulunmadığından bu yalnızca doğrulanmamış risk sinyali olarak kaydedildi.",
+          "url": "https://www.newindianexpress.com/india/2026/Dec/09/tnie-exclusive-three-new-airlines-announced-after-indigo-crisis-yet-to-take-off"
         }
       ]
     }
