@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
   "status": "ok",
-  "lastSuccessfulScan": "2026-12-22T21:46:59Z",
+  "lastSuccessfulScan": "2026-12-22T22:42:47Z",
   "lastSuccessfulRadarCommit": "1bcfa8cf1e8366d59405ceb962fad7f6721760aa",
-  "lastSuccessfulHeartbeat": "2026-12-22T21:46:59Z",
+  "lastSuccessfulHeartbeat": "2026-12-22T22:42:47Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-22T21:46:59Z",
+  "lastRunCompletedAt": "2026-12-22T22:42:47Z",
   "lastRunResult": "no_change",
   "lastErrorType": "web_source_access",
   "lastErrorAt": "2026-12-22T20:47:30Z",
@@ -459,6 +459,11 @@
     {
       "organization": "Caribbean Airlines (Annual Procurement Schedule)",
       "url": "https://procurement.caribbean-airlines.com/annual-procurement-schedule/",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Air Cambodia (Tender Announcement)",
+      "url": "https://www.aircambodia.com/en/tender-announcement",
       "priority": "rotate"
     }
   ]
