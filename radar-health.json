@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
   "status": "ok",
-  "lastSuccessfulScan": "2026-12-22T08:48:05Z",
+  "lastSuccessfulScan": "2026-12-22T09:45:36Z",
   "lastSuccessfulRadarCommit": "99a1f92297bdd8a2376e435b73a0178dfe6f1a73",
-  "lastSuccessfulHeartbeat": "2026-12-22T08:48:05Z",
+  "lastSuccessfulHeartbeat": "2026-12-22T09:45:36Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-22T08:48:05Z",
+  "lastRunCompletedAt": "2026-12-22T09:45:36Z",
   "lastRunResult": "no_change",
   "lastErrorType": "web_access_error",
   "lastErrorAt": "2026-12-21T17:44:14Z",
@@ -419,6 +419,16 @@
     {
       "organization": "Etihad Airways (Sourcing & Procurement / SAP Ariba)",
       "url": "https://www.etihad.com/en-qa/about-us/procurement",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Lufthansa Group (Information for Suppliers)",
+      "url": "https://www.lufthansagroup.com/en/suppliers.html",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Air France-KLM (Procurement portal / SAP Ariba sourcing guide)",
+      "url": "https://procurement.airfranceklm.com/procurement/files/Air_France_KLM_-_Responding_to_a_SAP_Ariba_Guided_Sourcing_Event_-_2026-08-31.pdf",
       "priority": "rotate"
     }
   ]
