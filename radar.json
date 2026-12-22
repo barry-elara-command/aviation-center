@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastScan": "2026-12-20T22:45:31Z",
-  "sourcesScanned": 350,
+  "lastScan": "2026-12-22T04:40:49Z",
+  "sourcesScanned": 355,
   "opportunities": [
     {
       "id": "srilankan-ndc-offer-order-pss-transition-cpit-icb-05-25",
@@ -1207,6 +1207,60 @@
           "date": null,
           "statement": "Şirket resmî yasal bildiriminde doğrudan hava taşıyıcısı olmadığını ve uçakların operasyonel kontrolünü üstlenmediğini belirtiyor.",
           "url": "https://www.yellobirds.com/legal-notice/"
+        }
+      ]
+    },
+    {
+      "id": "alhind-air-india-regional-startup",
+      "title": "Alhind Air — Hindistan bölgesel yolcu havayolu kuruluşu",
+      "organization": "Alhind Air / Alhind Group",
+      "country": "Hindistan",
+      "category": "Startup airline / Regional passenger operations",
+      "publishedDate": null,
+      "deadline": null,
+      "detectedAt": "2026-12-22T04:40:49Z",
+      "relevance": "Medium",
+      "summary": "Alhind Air, resmî sitesinde NOC aldığını, AOC sürecini yürüttüğünü ve Kochi merkezli ATR 72-600 filosuyla iç hat operasyonlarına hazırlanmakta olduğunu bildiriyor. Ana grup, 12 Haziran 2026 tarihli açıklamasında üç ATR 72 ile operasyon hedefini yineledi. Finansman ve uçak tedariki gecikmeleri bildirilmiş olup, güncel AOC, uçak teslimatı, bilet satışı veya ticari uçuş başlangıcı doğrulanmadı. Kesin lansman tarihi bilinmiyor.",
+      "products": [
+        "Crane PAX",
+        "Crane IBE",
+        "Crane DCS",
+        "Crane WB"
+      ],
+      "sourceName": "Alhind Air resmî sitesi, Alhind Group ve AIR SUPPORT",
+      "url": "https://www.alhindair.com/",
+      "official": true,
+      "status": "Pre-launch",
+      "procurementType": "Startup sales opportunity",
+      "commercialPriority": "P2",
+      "recommendation": "Qualify",
+      "incumbent": null,
+      "incumbentPss": null,
+      "incumbentDcs": null,
+      "contractEndBasis": "Bilinmiyor",
+      "renewalSignal": "PSS, IBE, DCS veya WB tedarikçisi ya da açık ihale doğrulanmadı. AIR SUPPORT, Şubat 2025'te uçuş planlama çözümü PPS için uzun vadeli anlaşma imzalandığını duyurdu; bu kapsam ayrı ve açık fırsat olarak değerlendirilmedi.",
+      "futureRationale": "Kendi bölgesel yolcu operasyonuna geçiş, rezervasyon, dijital satış, check-in ve yük dengeleme sistemlerine potansiyel ihtiyaç yaratır. Satış yaklaşımı, finansman ve AOC/filo ilerlemesi, mevcut PSS ve yer hizmetleri modeli doğrulandığında önceliklendirilmeli; bu bir açık ihale veya kesin satın alma planı değildir.",
+      "qualificationNotes": "12 Haziran 2026 duyurusundaki lansman hedefi doğrulanmış başlangıç tarihi değildir. Finansman ve uçak tedariki belirsiz; mevcut seyahat acentesinin teknoloji altyapısı ile havayolunun PSS ihtiyacı ayrı değerlendirilmelidir.",
+      "evidence": [
+        {
+          "date": null,
+          "statement": "Resmî havayolu sitesi NOC, devam eden AOC süreci, ATR 72-600 filo planı ve Kochi operasyon üssü hazırlığını belirtiyor.",
+          "url": "https://www.alhindair.com/"
+        },
+        {
+          "date": "2026-06-12",
+          "statement": "Ana grup, üç ATR 72 ile operasyon hedefini ve AOC sonrası başlangıç planını yayımladı.",
+          "url": "https://www.alhindgroup.com/Home/MediaDetail/10012?Type=News"
+        },
+        {
+          "date": "2026-01-02",
+          "statement": "Financial Express finansman ve uçak edinimi gecikmelerini bildirdi.",
+          "url": "https://www.financialexpress.com/business/airlines-aviation/aircraft-acquisition-funding-delays-stall-alhind-air-launch-2/4094915/"
+        },
+        {
+          "date": "2025-02-24",
+          "statement": "AIR SUPPORT, Alhind Air ile PPS Flight Planning için uzun vadeli anlaşma imzalandığını açıkladı.",
+          "url": "https://ppsflightplanning.com/pps-x-optimizes-routes-reduces-fuel-consumption-and/"
         }
       ]
     }
