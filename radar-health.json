@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
   "status": "ok",
-  "lastSuccessfulScan": "2026-12-22T14:40:18Z",
+  "lastSuccessfulScan": "2026-12-22T15:40:12Z",
   "lastSuccessfulRadarCommit": "9badd5464019f608da976258f86cc4ddcca6f3c6",
-  "lastSuccessfulHeartbeat": "2026-12-22T14:40:18Z",
+  "lastSuccessfulHeartbeat": "2026-12-22T15:40:12Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-22T14:40:18Z",
+  "lastRunCompletedAt": "2026-12-22T15:40:12Z",
   "lastRunResult": "no_change",
   "lastErrorType": "web_source_access",
   "lastErrorAt": "2026-12-22T11:49:47Z",
@@ -434,6 +434,16 @@
     {
       "organization": "Madagascar Airlines (English procurement opportunities)",
       "url": "https://madagascarairlines.com/en/informations/about-madagascar-airlines/procurements-opportunities",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Finnair (Procurement and invoices / Coupa supplier portal)",
+      "url": "https://company.finnair.com/en/procurement-and-invoices-2791038",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Norwegian (Vendor guidelines / Ariba registration)",
+      "url": "https://www.norwegian.com/en/about/vendor-guidelines-invoicing/",
       "priority": "rotate"
     }
   ]
