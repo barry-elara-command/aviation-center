@@ -80,7 +80,7 @@
       "deadline": "2026-12-03T15:28:00Z",
       "detectedAt": "2026-11-01T03:42:10.292Z",
       "relevance": "High",
-      "summary": "Royal Jordanian Airlines’in resmî tedarik portalında açık Sealed Offer olarak yayımlanan talep, yolcu mutabakatı, muhasebe, kontrol ve raporlama çözümünün güncellenmesini istiyor. Portal, soru son tarihini 10 Kasım 2026 ve teklif kapanışını 3 Aralık 2026 15:28 GMT olarak gösteriyor. Mevcut sağlayıcı veya sözleşme bitiş tarihi açıklanmadı.",
+      "summary": "Royal Jordanian Airlines’in resmî tedarik portalında açık Sealed Offer olarak yayımlanan talep, yolcu mutabakatı, muhasebe, kontrol ve raporlama çözümünün güncellenmesini istiyor. Portal, soru son tarihini 10 Kasım 2026 ve teklif kapanışını 3 Aralık 2026 15:28 GMT olarak gösteriyor. Mevcut sağlayıcı veya sözleşme bitiş tarihi açıklanmadı. 3 Aralık 2026 15:28 GMT son tarihi geçti; 22 Aralık 2026 tarihli resmî açık talepler listesinde ilan artık yer almıyor. Uzatma veya ihale sonucu doğrulanmadı.",
       "products": [
         "Crane PAX",
         "Crane BPI"
@@ -88,10 +88,10 @@
       "sourceName": "Royal Jordanian Airlines Resmî Tedarik Portalı",
       "url": "https://procurement.rj.com/",
       "official": true,
-      "status": "Open",
+      "status": "Deadline passed",
       "procurementType": "Sealed Offer",
       "commercialPriority": "P1",
-      "recommendation": "Pursue",
+      "recommendation": "Monitor",
       "incumbent": null,
       "incumbentPss": null,
       "incumbentDcs": null,
@@ -99,7 +99,7 @@
       "contractEndBasis": "Açıklanmadı",
       "renewalSignal": "Resmî portaldaki “Update” ibaresi mevcut yolcu settlement çözümünün güncellenmesi talebini gösteriyor.",
       "qualificationNotes": "PSS/finans ekipleriyle Crane PAX yolcu verisi ve Crane BPI raporlama/mutabakat uyumu teyit edilmelidir; duyuruda ürün teknik gereksinimleri yayımlanmamıştır.",
-      "futureRationale": "Resmî portalda kapanış 3 Aralık 2026 15:28 GMT olarak uzatılmış biçimde açık göründüğünden, doğrulanmış ve gelecek odaklı aktif satın alma fırsatıdır.",
+      "futureRationale": "Son doğrulanmış teklif süresi 3 Aralık 2026 15:28 GMT itibarıyla geçti. 22 Aralık 2026 tarihli resmî açık talepler listesinde bulunmuyor; yeni teklif fırsatı olarak değerlendirilmemeli, olası uzatma veya sonuç izlenmeli.",
       "evidence": [
         {
           "date": "2026-11-01",
@@ -114,6 +114,11 @@
         {
           "date": "2026-11-28",
           "statement": "Royal Jordanian resmî tedarik portalı talebi IT kategorisinde açık Sealed Offer olarak listeliyor ve teklif kapanışını 3 Aralık 2026 15:28 GMT olarak gösteriyor.",
+          "url": "https://procurement.rj.com/"
+        },
+        {
+          "date": "2026-12-22",
+          "statement": "Resmî tedarik portalının açık talepler listesinde yolcu settlement çözümü artık bulunmuyor; önceki doğrulanmış 3 Aralık 2026 15:28 GMT son tarihi geçti. Yeni uzatma veya sonuç yayımlanmış olarak doğrulanmadı.",
           "url": "https://procurement.rj.com/"
         }
       ]
