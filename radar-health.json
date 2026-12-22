@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
   "status": "ok",
-  "lastSuccessfulScan": "2026-12-22T02:44:34Z",
+  "lastSuccessfulScan": "2026-12-22T03:48:18Z",
   "lastSuccessfulRadarCommit": "72c89fcb44b50076014363c76b5c98fc4d9ab551",
-  "lastSuccessfulHeartbeat": "2026-12-22T02:44:34Z",
+  "lastSuccessfulHeartbeat": "2026-12-22T03:48:18Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-22T02:44:34Z",
+  "lastRunCompletedAt": "2026-12-22T03:48:18Z",
   "lastRunResult": "no_change",
   "lastErrorType": "web_access_error",
   "lastErrorAt": "2026-12-21T17:44:14Z",
@@ -399,6 +399,11 @@
     {
       "organization": "Air Montenegro / ToMontenegro (Nabavka roba, usluga)",
       "url": "https://javnenabavke.airmontenegro.com/",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Malaysia Aviation Group (Connect With Us / Invitations to Tender; JS-based supplier page)",
+      "url": "https://malaysiaaviationgroup.com.my/en/connect-with-us.html?wcmmode=disabled%2Cdisabled%2Cdisabled%2Cdisabled%2Cdisabled",
       "priority": "rotate"
     }
   ]
