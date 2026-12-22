@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
   "status": "ok",
-  "lastSuccessfulScan": "2026-12-22T04:40:59Z",
-  "lastSuccessfulRadarCommit": "cc2a732221d83ed7e2057bd51669d38fd198162b",
-  "lastSuccessfulHeartbeat": "2026-12-22T04:40:59Z",
+  "lastSuccessfulScan": "2026-12-22T05:48:10Z",
+  "lastSuccessfulRadarCommit": "99a1f92297bdd8a2376e435b73a0178dfe6f1a73",
+  "lastSuccessfulHeartbeat": "2026-12-22T05:48:10Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-22T04:40:59Z",
+  "lastRunCompletedAt": "2026-12-22T05:48:10Z",
   "lastRunResult": "updated",
   "lastErrorType": "web_access_error",
   "lastErrorAt": "2026-12-21T17:44:14Z",
@@ -404,6 +404,11 @@
     {
       "organization": "Malaysia Aviation Group (Connect With Us / Invitations to Tender; JS-based supplier page)",
       "url": "https://malaysiaaviationgroup.com.my/en/connect-with-us.html?wcmmode=disabled%2Cdisabled%2Cdisabled%2Cdisabled%2Cdisabled",
+      "priority": "rotate"
+    },
+    {
+      "organization": "WestJet (Our suppliers / procurement contact)",
+      "url": "https://www.westjet.com/en-us/who-we-are/our-suppliers",
       "priority": "rotate"
     }
   ]
