@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
-  "status": "error",
-  "lastSuccessfulScan": "2026-12-22T19:44:40Z",
+  "status": "ok",
+  "lastSuccessfulScan": "2026-12-22T21:46:59Z",
   "lastSuccessfulRadarCommit": "1bcfa8cf1e8366d59405ceb962fad7f6721760aa",
-  "lastSuccessfulHeartbeat": "2026-12-22T19:44:40Z",
+  "lastSuccessfulHeartbeat": "2026-12-22T21:46:59Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-22T20:47:30Z",
-  "lastRunResult": "error",
+  "lastRunCompletedAt": "2026-12-22T21:46:59Z",
+  "lastRunResult": "no_change",
   "lastErrorType": "web_source_access",
   "lastErrorAt": "2026-12-22T20:47:30Z",
   "lastErrorMessage": "LOT resmî tedarikçilerin ihale sayfasının doğrudan açılması URL not accessible döndürdü (HTTP kodu verilmedi); Croatia Airlines ihale listesi yalnız sayfa kabuğu olarak erişilebilir. Royal Brunei RFI açık; Royal Jordanian passenger settlement kaydında son tarih geçti olarak doğrulanıp radar commit edildi.",
@@ -454,6 +454,11 @@
     {
       "organization": "Drukair",
       "url": "https://drukair.com.bt/business-partners/suppliers-and-procurement/",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Caribbean Airlines (Annual Procurement Schedule)",
+      "url": "https://procurement.caribbean-airlines.com/annual-procurement-schedule/",
       "priority": "rotate"
     }
   ]
