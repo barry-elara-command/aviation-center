@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
   "status": "ok",
-  "lastSuccessfulScan": "2026-12-22T06:45:27Z",
+  "lastSuccessfulScan": "2026-12-22T07:46:08Z",
   "lastSuccessfulRadarCommit": "99a1f92297bdd8a2376e435b73a0178dfe6f1a73",
-  "lastSuccessfulHeartbeat": "2026-12-22T06:45:27Z",
+  "lastSuccessfulHeartbeat": "2026-12-22T07:46:08Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-22T06:45:27Z",
+  "lastRunCompletedAt": "2026-12-22T07:46:08Z",
   "lastRunResult": "no_change",
   "lastErrorType": "web_access_error",
   "lastErrorAt": "2026-12-21T17:44:14Z",
@@ -409,6 +409,16 @@
     {
       "organization": "WestJet (Our suppliers / procurement contact)",
       "url": "https://www.westjet.com/en-us/who-we-are/our-suppliers",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Emirates Group (EPIC procurement and contracts; supplier registration)",
+      "url": "https://epic.emirates.com/",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Etihad Airways (Sourcing & Procurement / SAP Ariba)",
+      "url": "https://www.etihad.com/en-qa/about-us/procurement",
       "priority": "rotate"
     }
   ]
