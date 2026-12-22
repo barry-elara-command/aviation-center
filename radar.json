@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScan": "2026-12-22T12:44:45Z",
+  "lastScan": "2026-12-22T13:40:55Z",
   "sourcesScanned": 360,
   "opportunities": [
     {
@@ -13,7 +13,7 @@
       "deadline": "2026-12-07",
       "detectedAt": "2026-10-09T00:33:42Z",
       "relevance": "High",
-      "summary": "SriLankan Airlines, beş yıllık New Distribution Capability (NDC) hizmeti için resmî uluslararası rekabetçi ihale açtı. Kapsam; NDC API ve shopping çözümü, B2T acente rezervasyon/servis portalı, teklif-fiyatlama-merchandising kontrolü, sürekli fiyatlama, değişiklik/iptal/iade ve ancillary servisi, loyalty entegrasyonu ile acente performans analitiğini içeriyor. Çözümün mevcut PSS’ye acil yükseltme olmadan bağlanması ve sözleşme süresinde farklı bir PSS’ye veya yeni Offer–Order Management System yapısına kesintisiz geçişi desteklemesi zorunlu. Bu ifade doğrulanmış bir PSS/Offer–Order dönüşüm sinyali ve Crane PAX–IBE–LL–CCL–BPI için ileriye dönük giriş penceresidir; PSS değişim tarihi açıklanmadı.",
+      "summary": "SriLankan Airlines, beş yıllık New Distribution Capability (NDC) hizmeti için resmî uluslararası rekabetçi ihale açtı. Kapsam; NDC API ve shopping çözümü, B2T acente rezervasyon/servis portalı, teklif-fiyatlama-merchandising kontrolü, sürekli fiyatlama, değişiklik/iptal/iade ve ancillary servisi, loyalty entegrasyonu ile acente performans analitiğini içeriyor. Çözümün mevcut PSS’ye acil yükseltme olmadan bağlanması ve sözleşme süresinde farklı bir PSS’ye veya yeni Offer–Order Management System yapısına kesintisiz geçişi desteklemesi zorunlu. Bu ifade doğrulanmış bir PSS/Offer–Order dönüşüm sinyali ve Crane PAX–IBE–LL–CCL–BPI için ileriye dönük giriş penceresidir; PSS değişim tarihi açıklanmadı. Resmî 7 Aralık 2026 teklif süresi geçti; 22 Aralık 2026 tarihli güncel ihale listesinde NDC ilanı bulunmuyor. Uzatma veya ihale sonucu doğrulanmadı.",
       "products": [
         "Crane PAX - Passenger Services System",
         "Crane IBE - Internet Booking Engine",
@@ -24,10 +24,10 @@
       "sourceName": "SriLankan Airlines Resmî İhale Dokümanı",
       "url": "https://www.srilankan.com/download/tender/TN-Tenderfortheselectio-20260928094319383.pdf",
       "official": true,
-      "status": "Open",
+      "status": "Deadline passed",
       "procurementType": "International Competitive Bidding (ICB) / NDC and future Offer–Order/PSS transition",
       "commercialPriority": "P1",
-      "recommendation": "Pursue",
+      "recommendation": "Monitor",
       "incumbent": "Mevcut PSS sağlayıcısı ihale dokümanında açıklanmadı",
       "incumbentPss": "Unknown",
       "incumbentDcs": "Unknown",
@@ -35,7 +35,7 @@
       "contractEndBasis": "Unknown",
       "renewalSignal": "Resmî şartname, beş yıllık hizmet döneminde farklı bir PSS’ye veya yeni Offer–Order Management System yapısına kesintisiz geçiş desteğini açıkça zorunlu kılıyor; PSS değişim tarihi ve ayrı PSS ihalesi henüz açıklanmadı.",
       "expectedDecisionDate": "Teklif son tarihi 2026-12-07; ihale kararı ve uygulama başlangıç tarihi açıklanmadı",
-      "futureRationale": "12 Ekim 2026 teklif katılım teyidi/NDA, 15 Ekim 2026 pre-bid toplantısı, 2 Aralık 2026 soru son tarihi ve 7 Aralık 2026 nihai teklif son tarihi gelecekteki somut aksiyon penceresini doğruluyor.",
+      "futureRationale": "7 Aralık 2026 10:00 Sri Lanka saati teklif son tarihi geçmiş ve 22 Aralık 2026 resmî ilan listesinde NDC talebi görünmüyor. Ayrı bir PSS/Offer–Order değişimi ihtimali izlenebilir ancak yeni açık satın alma süreci henüz belgelenmedi.",
       "qualificationNotes": "İlk kapı çok yakın: imzalı teklif katılım formu ve NDA 12 Ekim 2026 saat 10:00’a kadar gönderilmeli. Pre-bid toplantısı 15 Ekim 2026 13:30’da, açıklama soruları 2 Aralık 2026’ya kadar, teknik ve mali teklifler 7 Aralık 2026 saat 10:00’a kadar sunulmalı (Sri Lanka saati). Geçerli IATA NDC API sertifikası v19.2 veya üzeri zorunlu; teknik teklif T2RL ProcureIT üzerinden veriliyor. SriLankan tesisinde ürün demosu ve teklif sahibi maliyetine POC istenebilir. Hitit’in güncel NDC sertifikası, kapsam uyumu ve gerekirse partner modeli teklif katılımından önce iç teyide bağlanmalıdır.",
       "evidence": [
         {
@@ -61,6 +61,12 @@
           "type": "Mandatory qualification",
           "detail": "Teklif sahibinin IATA NDC API sertifikası v19.2 veya üzeri olmalı; kanıt, teknik teklif ve demo/olası POC yükümlülükleriyle birlikte sunulmalı.",
           "sourceUrl": "https://www.srilankan.com/download/tender/TN-Tenderfortheselectio-20260928094319383.pdf"
+        },
+        {
+          "date": "2026-12-22",
+          "type": "Official deadline and current tender list check",
+          "detail": "Resmî ihale dokümanında son teklif tarihi 7 Aralık 2026 10:00 Sri Lanka saati; 22 Aralık 2026 itibarıyla resmî güncel ihale sayfasında NDC duyurusu görünmüyor. Sonuç veya uzatma doğrulanmadı.",
+          "sourceUrl": "https://www.srilankan.com/en_uk/corporate/tender-notices"
         }
       ]
     },
