@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
   "status": "ok",
-  "lastSuccessfulScan": "2026-12-23T07:47:01Z",
+  "lastSuccessfulScan": "2026-12-23T08:41:56Z",
   "lastSuccessfulRadarCommit": "434c2d751e9dfe3ab1516cffb2027377d26dba90",
-  "lastSuccessfulHeartbeat": "2026-12-23T07:47:01Z",
+  "lastSuccessfulHeartbeat": "2026-12-23T08:41:56Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-23T07:47:01Z",
+  "lastRunCompletedAt": "2026-12-23T08:41:56Z",
   "lastRunResult": "no_change",
   "lastErrorType": "web_source_access",
   "lastErrorAt": "2026-12-23T04:48:08Z",
@@ -474,6 +474,11 @@
     {
       "organization": "Air Tanzania (NeST ulusal kamu alımları; ilanlar ve yıllık planlar)",
       "url": "https://nest.go.tz/",
+      "priority": "rotate"
+    },
+    {
+      "organization": "TAP Air Portugal (Portal do Fornecedor / SAP Ariba)",
+      "url": "https://www.tapairportugal.com/pt/sobre-nos/Fornecedores/",
       "priority": "rotate"
     }
   ]
