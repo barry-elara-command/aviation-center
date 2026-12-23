@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
-  "status": "error",
-  "lastSuccessfulScan": "2026-12-23T17:48:57Z",
+  "status": "ok",
+  "lastSuccessfulScan": "2026-12-23T19:48:50Z",
   "lastSuccessfulRadarCommit": "434c2d751e9dfe3ab1516cffb2027377d26dba90",
-  "lastSuccessfulHeartbeat": "2026-12-23T17:48:57Z",
+  "lastSuccessfulHeartbeat": "2026-12-23T19:48:50Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-23T18:40:53Z",
-  "lastRunResult": "error",
+  "lastRunCompletedAt": "2026-12-23T19:48:50Z",
+  "lastRunResult": "no_change",
   "lastErrorType": "WebSourceAccessError",
   "lastErrorAt": "2026-12-23T18:40:53Z",
   "lastErrorMessage": "Air Niugini resmî PX Tenders sayfası web aracında Internal Error (URL erişilemiyor; HTTP kodu bildirilmedi) döndürdü. İndeks özeti mevcut, canlı sayfa doğrulanamadı. Royal Brunei RFI doğrulandı; radar.json değiştirilmedi.",
@@ -499,6 +499,11 @@
     {
       "organization": "Xiamen Airlines (采购平台)",
       "url": "https://bidding.xiamenair.com.cn",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Delta Air Lines (Supplier Development & Engagement)",
+      "url": "https://www.delta.com/intl/en/about-delta/supplier-development-and-engagement",
       "priority": "rotate"
     }
   ]
