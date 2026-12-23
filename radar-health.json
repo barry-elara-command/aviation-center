@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
   "status": "ok",
-  "lastSuccessfulScan": "2026-12-23T10:42:27Z",
+  "lastSuccessfulScan": "2026-12-23T11:44:21Z",
   "lastSuccessfulRadarCommit": "434c2d751e9dfe3ab1516cffb2027377d26dba90",
-  "lastSuccessfulHeartbeat": "2026-12-23T10:42:27Z",
+  "lastSuccessfulHeartbeat": "2026-12-23T11:44:21Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-23T10:42:27Z",
+  "lastRunCompletedAt": "2026-12-23T11:44:21Z",
   "lastRunResult": "no_change",
   "lastErrorType": "web_source_access",
   "lastErrorAt": "2026-12-23T04:48:08Z",
@@ -479,6 +479,26 @@
     {
       "organization": "TAP Air Portugal (Portal do Fornecedor / SAP Ariba)",
       "url": "https://www.tapairportugal.com/pt/sobre-nos/Fornecedores/",
+      "priority": "rotate"
+    },
+    {
+      "organization": "China Eastern Airlines (集采实施平台 / procurement notices)",
+      "url": "https://caigou.ceair.com/portal/index-en",
+      "priority": "rotate"
+    },
+    {
+      "organization": "China Southern Airlines (采购招标网)",
+      "url": "https://csbidding.gtm.csair.com/cms/nfhk/webfile/index/index.html",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Hainan Airlines (招标信息)",
+      "url": "https://www.hnair.com/guanyuhaihang/hhdt/hhgg/zbxx/",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Xiamen Airlines (采购平台)",
+      "url": "https://bidding.xiamenair.com.cn",
       "priority": "rotate"
     }
   ]
