@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
-  "status": "ok",
+  "status": "error",
   "lastSuccessfulScan": "2026-12-23T03:47:20Z",
   "lastSuccessfulRadarCommit": "434c2d751e9dfe3ab1516cffb2027377d26dba90",
   "lastSuccessfulHeartbeat": "2026-12-23T03:47:20Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-23T03:47:20Z",
-  "lastRunResult": "updated",
+  "lastRunCompletedAt": "2026-12-23T04:48:08Z",
+  "lastRunResult": "error",
   "lastErrorType": "web_source_access",
-  "lastErrorAt": "2026-12-23T01:44:38Z",
-  "lastErrorMessage": "Fiji Airways TenderLink açık ihale sayfası doğrudan açılırken 'URL is not accessible via this tool' döndürdü (HTTP kodu bildirilmedi). İndekslenmiş resmî ihale listesi ve portal ana sayfası üzerinden kontrol tamamlandı; Crane kapsamına uygun yeni fırsat doğrulanmadı. Royal Brunei RFI açık; 28 mevcut radar kaydı korundu.",
+  "lastErrorAt": "2026-12-23T04:48:08Z",
+  "lastErrorMessage": "Air Tanzania ihale sayfasında doğrudan açık ilan listesi alınamadı; NeST resmî ihale listesi Air Tanzania filtresiyle açılırken 'URL is not accessible via this tool' döndürdü (HTTP kodu bildirilmedi). Diğer resmî kaynaklarda yeni uygun fırsat doğrulanmadı; Royal Brunei RFI açık ve 29 radar kaydı korundu.",
   "radarFile": "radar.json",
   "notes": "Bootstrap record. lastSuccessfulScan and lastSuccessfulRadarCommit reflect previously verified data. No automated scan has been verified since bootstrap.",
   "writePathVerified": true,
@@ -469,6 +469,11 @@
     {
       "organization": "Alaska Airlines (Supplier Portal; invitation-only supplier registration)",
       "url": "https://supplier.alaskaair.com/psc/supplier/SUPPLIER/ERP/c/SCP_SUPPLIER_PORTAL.SCP_CONTACTUS_PGLT.GBL",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Air Tanzania (NeST ulusal kamu alımları; ilanlar ve yıllık planlar)",
+      "url": "https://nest.go.tz/",
       "priority": "rotate"
     }
   ]
