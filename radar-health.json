@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
-  "status": "ok",
+  "status": "error",
   "lastSuccessfulScan": "2026-12-23T20:47:51Z",
   "lastSuccessfulRadarCommit": "434c2d751e9dfe3ab1516cffb2027377d26dba90",
   "lastSuccessfulHeartbeat": "2026-12-23T20:47:51Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-23T20:47:51Z",
-  "lastRunResult": "no_change",
+  "lastRunCompletedAt": "2026-12-23T21:40:35Z",
+  "lastRunResult": "error",
   "lastErrorType": "WebSourceAccessError",
-  "lastErrorAt": "2026-12-23T18:40:53Z",
-  "lastErrorMessage": "Air Niugini resmî PX Tenders sayfası web aracında Internal Error (URL erişilemiyor; HTTP kodu bildirilmedi) döndürdü. İndeks özeti mevcut, canlı sayfa doğrulanamadı. Royal Brunei RFI doğrulandı; radar.json değiştirilmedi.",
+  "lastErrorAt": "2026-12-23T21:40:35Z",
+  "lastErrorMessage": "Boliviana de Aviación resmî aktif ihale listesi web aracında Internal Error (URL erişilemiyor; HTTP kodu bildirilmedi) döndürdü. Royal Brunei RFI doğrulandı, radar.json değiştirilmedi.",
   "radarFile": "radar.json",
   "notes": "Bootstrap record. lastSuccessfulScan and lastSuccessfulRadarCommit reflect previously verified data. No automated scan has been verified since bootstrap.",
   "writePathVerified": true,
@@ -504,6 +504,16 @@
     {
       "organization": "Delta Air Lines (Supplier Development & Engagement)",
       "url": "https://www.delta.com/intl/en/about-delta/supplier-development-and-engagement",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Air Greenland (Danca ihale ve haber duyuruları)",
+      "url": "https://www.airgreenland.dk/medier-og-nyheder/",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Boliviana de Aviación (SICOES resmî satın alma portalı)",
+      "url": "https://capa.sicoes.gob.bo/",
       "priority": "rotate"
     }
   ]
