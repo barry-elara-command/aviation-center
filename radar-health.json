@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
-  "status": "error",
-  "lastSuccessfulScan": "2026-12-24T20:44:10Z",
+  "status": "ok",
+  "lastSuccessfulScan": "2026-12-24T23:42:19Z",
   "lastSuccessfulRadarCommit": "f35660972a94e6b75c7ac1210d4ab75dee2ca406",
-  "lastSuccessfulHeartbeat": "2026-12-24T20:44:10Z",
+  "lastSuccessfulHeartbeat": "2026-12-24T23:42:19Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-24T22:47:35Z",
-  "lastRunResult": "error",
+  "lastRunCompletedAt": "2026-12-24T23:42:19Z",
+  "lastRunResult": "no_change",
   "lastErrorType": "web_source_access",
   "lastErrorAt": "2026-12-24T22:47:35Z",
   "lastErrorMessage": "Air Niugini resmî PX Tenders sayfası web aracında Internal Error / URL not accessible döndürdü; HTTP kodu bildirilmedi. Royal Brunei RFI son tarihi değişmedi; Air Mauritius, Fiji Airways ve Drukair kaynaklarında yeni kapsam içi fırsat doğrulanmadı. radar.json korunmuştur.",
@@ -559,6 +559,11 @@
     {
       "organization": "Pakistan International Airlines (indeksli güncel ihale listesi)",
       "url": "https://www.piac.com.pk/corporate/business-with-pia/tenders?start=0",
+      "priority": "rotate"
+    },
+    {
+      "organization": "MIAT Mongolian Airlines (resmî Moğolistan kamu alım sistemi)",
+      "url": "https://www.tender.gov.mn/",
       "priority": "rotate"
     }
   ]
