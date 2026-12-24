@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
-  "status": "ok",
+  "status": "error",
   "lastSuccessfulScan": "2026-12-24T17:45:37Z",
   "lastSuccessfulRadarCommit": "f35660972a94e6b75c7ac1210d4ab75dee2ca406",
   "lastSuccessfulHeartbeat": "2026-12-24T17:45:37Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-24T17:45:37Z",
-  "lastRunResult": "updated",
+  "lastRunCompletedAt": "2026-12-24T18:40:22Z",
+  "lastRunResult": "error",
   "lastErrorType": "web_source_access",
-  "lastErrorAt": "2026-12-24T16:48:15Z",
-  "lastErrorMessage": "Avianca resmi tedarikçi sayfası (https://www.avianca.com/es/sobre-nosotros/nuestros-proveedores) web aracında Internal Error / URL not accessible hatası verdi; HTTP kodu verilmedi. Royal Brunei RFI ve Caribbean Airlines planı doğrulandı; yeni fırsat saptanmadı.",
+  "lastErrorAt": "2026-12-24T18:40:22Z",
+  "lastErrorMessage": "PIA (https://www.piac.com.pk/corporate/business-with-pia/tenders) ve Biman (https://biman.gov.bd/site/view/tenders/-) resmî ihale sayfalarının doğrudan açılması web aracında Internal Error / URL not accessible hatası verdi; HTTP kodu verilmedi. PIA güncel indeksli liste kontrol edildi; Royal Brunei RFI değişmedi, yeni doğrulanmış fırsat yok.",
   "radarFile": "radar.json",
   "notes": "Bootstrap record. lastSuccessfulScan and lastSuccessfulRadarCommit reflect previously verified data. No automated scan has been verified since bootstrap.",
   "writePathVerified": true,
@@ -554,6 +554,11 @@
     {
       "organization": "Azerbaijan Airlines (resmî kamu alım portalı)",
       "url": "https://e-tender.gov.az/",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Pakistan International Airlines (indeksli güncel ihale listesi)",
+      "url": "https://www.piac.com.pk/corporate/business-with-pia/tenders?start=0",
       "priority": "rotate"
     }
   ]
