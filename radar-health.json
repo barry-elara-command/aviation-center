@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
   "status": "ok",
-  "lastSuccessfulScan": "2026-12-23T23:42:39Z",
+  "lastSuccessfulScan": "2026-12-24T00:46:54Z",
   "lastSuccessfulRadarCommit": "434c2d751e9dfe3ab1516cffb2027377d26dba90",
-  "lastSuccessfulHeartbeat": "2026-12-23T23:42:39Z",
+  "lastSuccessfulHeartbeat": "2026-12-24T00:46:54Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-23T23:42:39Z",
+  "lastRunCompletedAt": "2026-12-24T00:46:54Z",
   "lastRunResult": "no_change",
   "lastErrorType": "WebSourceAccessError",
   "lastErrorAt": "2026-12-23T21:40:35Z",
@@ -514,6 +514,11 @@
     {
       "organization": "Boliviana de Aviación (SICOES resmî satın alma portalı)",
       "url": "https://capa.sicoes.gob.bo/",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Thai Airways (yerel dilde satın alma ilanları arama)",
+      "url": "https://thaiair.thaiairways.com/procurementThai/_new/pages/supplier-search.jsp?TYPE=BUY",
       "priority": "rotate"
     }
   ]
