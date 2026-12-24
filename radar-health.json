@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
-  "status": "ok",
+  "status": "error",
   "lastSuccessfulScan": "2026-12-24T06:40:55Z",
   "lastSuccessfulRadarCommit": "434c2d751e9dfe3ab1516cffb2027377d26dba90",
   "lastSuccessfulHeartbeat": "2026-12-24T06:40:55Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-24T06:40:55Z",
-  "lastRunResult": "no_change",
+  "lastRunCompletedAt": "2026-12-24T07:43:33Z",
+  "lastRunResult": "error",
   "lastErrorType": "web_source_access",
-  "lastErrorAt": "2026-12-24T04:40:53Z",
-  "lastErrorMessage": "Web open: Camair-Co /CF/en/annonces ve www.armp.cm ana sayfası için Internal Error (URL not accessible via this tool); HTTP kodu bildirilmedi. Royal Brunei RFI ve ARMP ihale eki doğrulandı; radar.json değiştirilmedi.",
+  "lastErrorAt": "2026-12-24T07:43:33Z",
+  "lastErrorMessage": "Web open: Pakistan International Airlines resmî ihale listesi (https://www.piac.com.pk/corporate/business-with-pia/tenders) Internal Error: URL not accessible via this tool; HTTP kodu bildirilmedi. İndeks sonuçları kısmen okundu, Royal Brunei RFI doğrulandı; radar.json değiştirilmedi.",
   "radarFile": "radar.json",
   "notes": "Bootstrap record. lastSuccessfulScan and lastSuccessfulRadarCommit reflect previously verified data. No automated scan has been verified since bootstrap.",
   "writePathVerified": true,
@@ -539,6 +539,11 @@
     {
       "organization": "Croatia Airlines (Hırvatça satın alma ve satış işlemleri merkezi)",
       "url": "https://www.croatiaairlines.com/hr/o-kompaniji/nabava",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Maldivian (Media Centre; EOI ve RFP ilanları)",
+      "url": "https://maldivian.aero/media/",
       "priority": "rotate"
     }
   ]
