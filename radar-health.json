@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
-  "status": "error",
-  "lastSuccessfulScan": "2026-12-24T15:45:42Z",
-  "lastSuccessfulRadarCommit": "434c2d751e9dfe3ab1516cffb2027377d26dba90",
-  "lastSuccessfulHeartbeat": "2026-12-24T15:45:42Z",
+  "status": "ok",
+  "lastSuccessfulScan": "2026-12-24T17:45:37Z",
+  "lastSuccessfulRadarCommit": "f35660972a94e6b75c7ac1210d4ab75dee2ca406",
+  "lastSuccessfulHeartbeat": "2026-12-24T17:45:37Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-24T16:48:15Z",
-  "lastRunResult": "error",
+  "lastRunCompletedAt": "2026-12-24T17:45:37Z",
+  "lastRunResult": "updated",
   "lastErrorType": "web_source_access",
   "lastErrorAt": "2026-12-24T16:48:15Z",
   "lastErrorMessage": "Avianca resmi tedarikçi sayfası (https://www.avianca.com/es/sobre-nosotros/nuestros-proveedores) web aracında Internal Error / URL not accessible hatası verdi; HTTP kodu verilmedi. Royal Brunei RFI ve Caribbean Airlines planı doğrulandı; yeni fırsat saptanmadı.",
@@ -544,6 +544,16 @@
     {
       "organization": "Maldivian (Media Centre; EOI ve RFP ilanları)",
       "url": "https://maldivian.aero/media/",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Air Astana Group (satın alma planları)",
+      "url": "https://tender.airastana.com/plans",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Azerbaijan Airlines (resmî kamu alım portalı)",
+      "url": "https://e-tender.gov.az/",
       "priority": "rotate"
     }
   ]
