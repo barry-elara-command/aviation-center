@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
   "status": "ok",
-  "lastSuccessfulScan": "2026-12-24T00:46:54Z",
+  "lastSuccessfulScan": "2026-12-24T01:43:55Z",
   "lastSuccessfulRadarCommit": "434c2d751e9dfe3ab1516cffb2027377d26dba90",
-  "lastSuccessfulHeartbeat": "2026-12-24T00:46:54Z",
+  "lastSuccessfulHeartbeat": "2026-12-24T01:43:55Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-24T00:46:54Z",
+  "lastRunCompletedAt": "2026-12-24T01:43:55Z",
   "lastRunResult": "no_change",
   "lastErrorType": "WebSourceAccessError",
   "lastErrorAt": "2026-12-23T21:40:35Z",
@@ -519,6 +519,11 @@
     {
       "organization": "Thai Airways (yerel dilde satın alma ilanları arama)",
       "url": "https://thaiair.thaiairways.com/procurementThai/_new/pages/supplier-search.jsp?TYPE=BUY",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Iraqi Airways (Arapça resmî ihale duyuruları)",
+      "url": "https://iraqiairways.com.iq/?tender=",
       "priority": "rotate"
     }
   ]
