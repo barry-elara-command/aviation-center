@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScan": "2026-12-23T03:47:12Z",
+  "lastScan": "2026-12-24T17:45:24Z",
   "sourcesScanned": 360,
   "opportunities": [
     {
@@ -1295,23 +1295,23 @@
       "deadline": "2026-12-23T15:59:00Z",
       "detectedAt": "2026-12-23T03:47:12Z",
       "relevance": "Medium",
-      "summary": "Air China, grup satışlarını geliştirmeye yönelik sistem projesini rekabetçi müzakere yoluyla 16 Aralık 2026 tarihinde yeniden duyurdu. Kapsam sistemin kurulması, kabulden sonra 3 yıl bakım (ilk yıl ücretsiz) ve 3 yıl fonksiyon geliştirme hizmetidir. Başvuru son tarihi 23 Aralık 2026 saat 23:59 Pekin saati; nihai teklif tarihi açıklanmadı. Çin'de kayıtlı tüzel kişi/kuruluş şartı, konsorsiyum ve alt yüklenici yasağı nedeniyle doğrudan katılım uygunluğu sınırlıdır.",
+      "summary": "Air China, grup satışlarını geliştirmeye yönelik sistem projesini rekabetçi müzakere yoluyla 16 Aralık 2026 tarihinde yeniden duyurdu. Kapsam sistemin kurulması, kabulden sonra 3 yıl bakım (ilk yıl ücretsiz) ve 3 yıl fonksiyon geliştirme hizmetidir. Başvuru son tarihi 23 Aralık 2026 saat 23:59 Pekin saati; nihai teklif tarihi açıklanmadı. Çin'de kayıtlı tüzel kişi/kuruluş şartı, konsorsiyum ve alt yüklenici yasağı nedeniyle doğrudan katılım uygunluğu sınırlıdır. 24 Aralık 2026 itibarıyla resmî başvuru süresi doldu; uzatma veya sonuç duyurusu doğrulanmadı.",
       "products": [
         "Crane PAX"
       ],
       "sourceName": "Air China Group resmî satın alma platformu",
       "url": "https://pur.airchina.com.cn/001/001001/20261216/91aae47b-385f-44a1-af78-fa89c7c236c3.html",
       "official": true,
-      "status": "Open",
+      "status": "Deadline passed",
       "procurementType": "Competitive negotiation / Open supplier registration",
       "commercialPriority": "P2",
-      "recommendation": "Qualify",
+      "recommendation": "Monitor",
       "incumbent": null,
       "incumbentPss": null,
       "incumbentDcs": null,
       "contractEndBasis": "Mevcut sağlayıcı ve sözleşme bitişi açıklanmadı.",
       "renewalSignal": "Resmî ilan grup satış sisteminin geliştirilmesini, üç yıllık bakım ve fonksiyon geliştirme hizmetini kapsıyor; PSS'nin bütünüyle değiştirilmesi talep edilmemiştir.",
-      "futureRationale": "Grup rezervasyonu ve bilet satış işlevleri Crane PAX ile potansiyel olarak eşleşir. Ayrıntılı teknik gereksinimler yalnız başvurusu kabul edilen firmalara iletilecek; kapsam uyumu ve katılım uygunluğu doğrulanmadan tam PSS fırsatı veya kesin satış olarak değerlendirilmemeli.",
+      "futureRationale": "Grup rezervasyonu ve bilet satış işlevleri Crane PAX ile potansiyel olarak eşleşir. Ayrıntılı teknik gereksinimler yalnız başvurusu kabul edilen firmalara iletilecek; kapsam uyumu ve katılım uygunluğu doğrulanmadan tam PSS fırsatı veya kesin satış olarak değerlendirilmemeli. Yeni katılım için resmî yeniden ilan veya süre uzatımı gereklidir.",
       "qualificationNotes": "Çin'de kayıtlı tüzel kişi/kuruluş ve portal ön kaydı, CMMI 3 veya üzeri, ISO 9001, ISO 20000, ISO 27001 ve 1 Ocak 2022 sonrası en az bir havayolu bilet satış veya ürün/gelir yönetimi IT uygulama referansı zorunlu. Ortak girişim, alt yüklenici ve devir yasak. Hitit'in bu şartları karşılayıp karşılamadığı belgelenmedi. 23 Aralık 2026 saat 23:59 Pekin (Türkiye 18:59) son tarih başvuru içindir, teklif tarihi değil.",
       "evidence": [
         {
@@ -1323,6 +1323,11 @@
           "date": "2026-12-23",
           "statement": "Başvuru süresi 23 Aralık 2026 23:59 Pekin saatine kadar açık; Çin'de kayıt, sertifikalar ve referans şartları ile alt yüklenici/konsorsiyum yasağı ilan edilmiş.",
           "url": "https://pur.airchina.com.cn/001/001001/20261216/91aae47b-385f-44a1-af78-fa89c7c236c3.html"
+        },
+        {
+          "date": "2026-12-24",
+          "statement": "Resmî yeniden ilan 23 Aralık 2026 23:59 Pekin saati başvuru son tarihini gösteriyor; süre doldu. Nihai teklif tarihi ve sonuç açıklanmış olarak doğrulanmadı.",
+          "url": "https://pur.airchina.com.cn/en/001/001001/20261216/91aae47b-385f-44a1-af78-fa89c7c236c3.html"
         }
       ]
     }
