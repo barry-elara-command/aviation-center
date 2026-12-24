@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
   "status": "ok",
-  "lastSuccessfulScan": "2026-12-24T01:43:55Z",
+  "lastSuccessfulScan": "2026-12-24T02:49:39Z",
   "lastSuccessfulRadarCommit": "434c2d751e9dfe3ab1516cffb2027377d26dba90",
-  "lastSuccessfulHeartbeat": "2026-12-24T01:43:55Z",
+  "lastSuccessfulHeartbeat": "2026-12-24T02:49:39Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-24T01:43:55Z",
+  "lastRunCompletedAt": "2026-12-24T02:49:39Z",
   "lastRunResult": "no_change",
   "lastErrorType": "WebSourceAccessError",
   "lastErrorAt": "2026-12-23T21:40:35Z",
@@ -524,6 +524,11 @@
     {
       "organization": "Iraqi Airways (Arapça resmî ihale duyuruları)",
       "url": "https://iraqiairways.com.iq/?tender=",
+      "priority": "rotate"
+    },
+    {
+      "organization": "China Eastern Airlines (采购管理一体化平台 / kayıt son tarihleri)",
+      "url": "https://ecp.ceair.com/",
       "priority": "rotate"
     }
   ]
