@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
   "status": "ok",
-  "lastSuccessfulScan": "2026-12-25T13:43:47Z",
+  "lastSuccessfulScan": "2026-12-25T14:49:25Z",
   "lastSuccessfulRadarCommit": "f35660972a94e6b75c7ac1210d4ab75dee2ca406",
-  "lastSuccessfulHeartbeat": "2026-12-25T13:43:47Z",
+  "lastSuccessfulHeartbeat": "2026-12-25T14:49:25Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-25T13:43:47Z",
+  "lastRunCompletedAt": "2026-12-25T14:49:25Z",
   "lastRunResult": "no_change",
   "lastErrorType": "web_source_access",
   "lastErrorAt": "2026-12-25T12:47:18Z",
@@ -569,6 +569,11 @@
     {
       "organization": "Air Cambodia (alternatif resmî ihale duyuruları)",
       "url": "https://www.aircambodia.com/en/page/tender-announcement",
+      "priority": "rotate"
+    },
+    {
+      "organization": "MIAT Mongolian Airlines (resmî satın alma planı)",
+      "url": "https://www.miat.com/mn/news/MIQHn1bI",
       "priority": "rotate"
     }
   ]
