@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
   "status": "ok",
-  "lastSuccessfulScan": "2026-12-25T01:46:51Z",
+  "lastSuccessfulScan": "2026-12-25T02:48:08Z",
   "lastSuccessfulRadarCommit": "f35660972a94e6b75c7ac1210d4ab75dee2ca406",
-  "lastSuccessfulHeartbeat": "2026-12-25T01:46:51Z",
+  "lastSuccessfulHeartbeat": "2026-12-25T02:48:08Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-25T01:46:51Z",
+  "lastRunCompletedAt": "2026-12-25T02:48:08Z",
   "lastRunResult": "no_change",
   "lastErrorType": "web_source_access",
   "lastErrorAt": "2026-12-24T22:47:35Z",
@@ -564,6 +564,11 @@
     {
       "organization": "MIAT Mongolian Airlines (resmî Moğolistan kamu alım sistemi)",
       "url": "https://www.tender.gov.mn/",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Air Cambodia (alternatif resmî ihale duyuruları)",
+      "url": "https://www.aircambodia.com/en/page/tender-announcement",
       "priority": "rotate"
     }
   ]
