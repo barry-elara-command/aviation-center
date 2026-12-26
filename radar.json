@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScan": "2026-12-24T17:45:24Z",
+  "lastScan": "2026-12-26T19:50:40Z",
   "sourcesScanned": 360,
   "opportunities": [
     {
@@ -256,7 +256,7 @@
     },
     {
       "id": "cherrie-aviation-australian-startup-2027",
-      "title": "Cherrie Aviation Avustralya iç hat havayolu kuruluşu",
+      "title": "Cherrie Aviation / Vietjet Australia – Avustralya iç hat havayolu kuruluşu",
       "organization": "Cherrie Aviation",
       "country": "Avustralya",
       "category": "Startup airline / Domestic passenger operations",
@@ -264,16 +264,16 @@
       "deadline": null,
       "detectedAt": "2026-12-06T08:43:05.622Z",
       "relevance": "Medium",
-      "summary": "Vietjet destekli Cherrie Aviation, Avustralya iç hatlarında 2027 lansmanı için hazırlık yapıyor. Şirket CASA'ya AOC başvurusu yaptığını ve ilk ekiplerin eğitimini tamamladığını açıkladı. Hatlar ve bilet fiyatları henüz açıklanmadı; ticari uçuş ve satış başlamadı.",
+      "summary": "Cherrie Aviation, Vietjet Australia markasıyla 2027 Avustralya iç hat operasyonuna hazırlanıyor. Resmî şirket sayfasına göre ilk Boeing 737-8 (VH-T8A, Wattle) 24 Aralık 2026’da Avustralya’ya ulaştı. CASA AOC başvurusu devam ediyor; şirket rota ve lansman teklifleri için ön bilgilendirme kaydı alıyor, uçuşlar düzenleyici onaya bağlı. Ticari uçuş veya bilet satışının başladığına dair kanıt yok.",
       "products": [
         "Crane PAX",
         "Crane IBE",
         "Crane DCS",
         "Crane WB"
       ],
-      "sourceName": "Australian Aviation ve Karryon",
-      "url": "https://australianaviation.com.au/2026/12/cherrie-ramps-up-recruitment-hints-at-2027-launch/",
-      "official": false,
+      "sourceName": "Vietjet Australia / Cherrie Aviation resmî şirket sayfası ve Reuters",
+      "url": "https://au.linkedin.com/company/cherrie-aviation",
+      "official": true,
       "status": "Pre-launch",
       "procurementType": "Startup sales opportunity",
       "commercialPriority": "P2",
@@ -283,7 +283,7 @@
       "incumbentDcs": null,
       "contractEndBasis": "Bilinmiyor",
       "renewalSignal": "Sistem tedarikçisi veya bağımsız teknoloji ihalesi açıklanmadı.",
-      "futureRationale": "Planlanan yolcu operasyonu rezervasyon, satış, check-in ve ağırlık denge süreçleri için potansiyel sistem ihtiyacı yaratır. Grup sistemlerinin kullanımı, ürün uyumu ve satın alma planı teyit edilmelidir.",
+      "futureRationale": "İlk uçağın teslimi ve AOC hazırlıkları, planlanan yolcu operasyonunun somut ilerlediğini gösteriyor; rezervasyon, satış, check-in ve ağırlık denge sistemleri açısından potansiyel ihtiyaç var. Marka lisansı nedeniyle Vietjet grup sistemlerinin kullanımı, bağımsız satın alma yetkisi ve ürün uygunluğu mutlaka teyit edilmeli; açık RFP veya teknoloji tedarik kararı açıklanmadı.",
       "evidence": [
         {
           "date": "2026-12-03",
@@ -294,6 +294,21 @@
           "date": "2026-12-04",
           "statement": "Yerel haber kaynağı, 2027 iç hat planının düzenleyici onaya bağlı olduğunu; hatların, fiyatların ve AOC'nin henüz bulunmadığını bildiriyor.",
           "url": "https://karryon.com.au/industry-news/airline/cherrie-aviation-crews-2027/"
+        },
+        {
+          "date": "2026-12-24",
+          "statement": "Şirketin resmî LinkedIn sayfası ilk Boeing 737-8 (VH-T8A, Wattle) uçağının Noel arifesinde Avustralya'ya ulaştığını duyurdu.",
+          "url": "https://au.linkedin.com/company/cherrie-aviation"
+        },
+        {
+          "date": null,
+          "statement": "Resmî şirket profili CASA AOC başvurusunu ve Avustralya iç hat planını doğruluyor. Uçuşlar düzenleyici onaya bağlı; sayfa yalnızca gelecekteki rota/lansman teklifleri için ön bilgilendirme kaydı çağrısı yapıyor.",
+          "url": "https://au.linkedin.com/company/cherrie-aviation"
+        },
+        {
+          "date": "2026-12-24",
+          "statement": "Reuters, Cherrie Aviation'ın Vietjet marka lisansıyla ilk uçağı Brisbane'de teslim aldığını, erken 2027 hedefinin düzenleyici değerlendirmeye bağlı olduğunu şirket sözcüsünden doğruladı.",
+          "url": "https://www.reuters.com/world/asia-pacific/vietjet-branded-australian-airline-receives-first-boeing-jet-targets-2027-launch-2026-12-24/"
         }
       ]
     },
