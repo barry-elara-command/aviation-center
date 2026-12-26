@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
   "status": "ok",
-  "lastSuccessfulScan": "2026-12-26T15:41:55Z",
+  "lastSuccessfulScan": "2026-12-26T16:42:41Z",
   "lastSuccessfulRadarCommit": "f35660972a94e6b75c7ac1210d4ab75dee2ca406",
-  "lastSuccessfulHeartbeat": "2026-12-26T15:41:55Z",
+  "lastSuccessfulHeartbeat": "2026-12-26T16:42:41Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-26T15:41:55Z",
+  "lastRunCompletedAt": "2026-12-26T16:42:41Z",
   "lastRunResult": "no_change",
   "lastErrorType": "SourceAttachmentAccessError",
   "lastErrorAt": "2026-12-26T08:45:35Z",
@@ -629,6 +629,11 @@
     {
       "organization": "Air Côte d’Ivoire (DGMP resmî kamu ihale portalı)",
       "url": "https://www.marchespublics.ci/appel_offre",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Singapore Airlines (Supplier Portal / public SAP Business Network Discovery sourcing events)",
+      "url": "https://www.singaporeair.com/en_UK/gr/about-us/supplier-portal/",
       "priority": "rotate"
     }
   ]
