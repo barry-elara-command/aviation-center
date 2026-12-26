@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
   "status": "ok",
-  "lastSuccessfulScan": "2026-12-26T00:48:18Z",
+  "lastSuccessfulScan": "2026-12-26T01:48:40Z",
   "lastSuccessfulRadarCommit": "f35660972a94e6b75c7ac1210d4ab75dee2ca406",
-  "lastSuccessfulHeartbeat": "2026-12-26T00:48:18Z",
+  "lastSuccessfulHeartbeat": "2026-12-26T01:48:40Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-26T00:48:18Z",
+  "lastRunCompletedAt": "2026-12-26T01:48:40Z",
   "lastRunResult": "no_change",
   "lastErrorType": "web_source_access",
   "lastErrorAt": "2026-12-25T12:47:18Z",
@@ -579,6 +579,16 @@
     {
       "organization": "Air Cambodia (alternatif alt dizin ihale ilanları)",
       "url": "https://www.aircambodia.com/en/baggage-policy/tender-announcement",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Air Montenegro (güncel yerel dil ihale merkezi)",
+      "url": "https://airmontenegro.com/me/nabavke/",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Air Montenegro (yıllık satın alma planları)",
+      "url": "https://airmontenegro.com/me/planovi/",
       "priority": "rotate"
     }
   ]
