@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
   "status": "ok",
-  "lastSuccessfulScan": "2026-12-26T14:49:07Z",
+  "lastSuccessfulScan": "2026-12-26T15:41:55Z",
   "lastSuccessfulRadarCommit": "f35660972a94e6b75c7ac1210d4ab75dee2ca406",
-  "lastSuccessfulHeartbeat": "2026-12-26T14:49:07Z",
+  "lastSuccessfulHeartbeat": "2026-12-26T15:41:55Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-26T14:49:07Z",
+  "lastRunCompletedAt": "2026-12-26T15:41:55Z",
   "lastRunResult": "no_change",
   "lastErrorType": "SourceAttachmentAccessError",
   "lastErrorAt": "2026-12-26T08:45:35Z",
@@ -624,6 +624,11 @@
     {
       "organization": "SAS Group (Supplier information / procurement terms)",
       "url": "https://www.sasgroup.net/contact/supplier-information/",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Air Côte d’Ivoire (DGMP resmî kamu ihale portalı)",
+      "url": "https://www.marchespublics.ci/appel_offre",
       "priority": "rotate"
     }
   ]
