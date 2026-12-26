@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
   "status": "ok",
-  "lastSuccessfulScan": "2026-12-26T06:48:10Z",
+  "lastSuccessfulScan": "2026-12-26T07:42:27Z",
   "lastSuccessfulRadarCommit": "f35660972a94e6b75c7ac1210d4ab75dee2ca406",
-  "lastSuccessfulHeartbeat": "2026-12-26T06:48:10Z",
+  "lastSuccessfulHeartbeat": "2026-12-26T07:42:27Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-26T06:48:10Z",
+  "lastRunCompletedAt": "2026-12-26T07:42:27Z",
   "lastRunResult": "no_change",
   "lastErrorType": "web_source_access",
   "lastErrorAt": "2026-12-25T12:47:18Z",
@@ -609,6 +609,11 @@
     {
       "organization": "Air Mauritius (alternatif resmî ihale merkezi)",
       "url": "https://my.airmauritius.com/en/footer/supplier-opportunities/tender-notice",
+      "priority": "rotate"
+    },
+    {
+      "organization": "SriLankan Airlines",
+      "url": "https://onboard.srilankan.com/en_uk/corporate/tender-notices",
       "priority": "rotate"
     }
   ]
