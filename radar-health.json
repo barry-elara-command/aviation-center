@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
   "status": "ok",
-  "lastSuccessfulScan": "2026-12-26T12:49:42Z",
+  "lastSuccessfulScan": "2026-12-26T13:46:09Z",
   "lastSuccessfulRadarCommit": "f35660972a94e6b75c7ac1210d4ab75dee2ca406",
-  "lastSuccessfulHeartbeat": "2026-12-26T12:49:42Z",
+  "lastSuccessfulHeartbeat": "2026-12-26T13:46:09Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-26T12:49:42Z",
+  "lastRunCompletedAt": "2026-12-26T13:46:09Z",
   "lastRunResult": "no_change",
   "lastErrorType": "SourceAttachmentAccessError",
   "lastErrorAt": "2026-12-26T08:45:35Z",
@@ -619,6 +619,11 @@
     {
       "organization": "Air Niugini (E-Procurement TenderLink)",
       "url": "https://portal.tenderlink.com/airniugini/login?ReturnUrl=%2Fairniugini%2Ftenderfunction%2F",
+      "priority": "rotate"
+    },
+    {
+      "organization": "SAS Group (Supplier information / procurement terms)",
+      "url": "https://www.sasgroup.net/contact/supplier-information/",
       "priority": "rotate"
     }
   ]
