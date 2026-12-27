@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
-  "status": "ok",
+  "status": "error",
   "lastSuccessfulScan": "2026-12-27T05:49:31Z",
   "lastSuccessfulRadarCommit": "1a59a1152b0f263f6cd73519699fea363710fa8f",
   "lastSuccessfulHeartbeat": "2026-12-27T05:49:31Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-27T05:49:31Z",
-  "lastRunResult": "no_change",
-  "lastErrorType": "web_source_access",
-  "lastErrorAt": "2026-12-26T19:50:57Z",
-  "lastErrorMessage": "Vietjet Australia için ek Vietnam hükûmet haber sayfası web connector open işleminde Internal Error / URL not accessible döndü (HTTP kodu verilmedi). Şirketin resmî sayfası ve Reuters ile mevcut fırsat doğrulandı ve radar.json commit edildi; tarama kısmen hatalı.",
+  "lastRunCompletedAt": "2026-12-27T06:47:35Z",
+  "lastRunResult": "error",
+  "lastErrorType": "source_verification_incomplete",
+  "lastErrorAt": "2026-12-27T06:47:35Z",
+  "lastErrorMessage": "Air Macau resmî satın alma platformu ana sayfada tespit edildi ancak web open/find okunabilir satır veya ilan bağlantısı döndürmedi; ilan listesi doğrulanamadı (HTTP kodu bildirilmedi). Radar verisi değiştirilmedi.",
   "radarFile": "radar.json",
   "notes": "Bootstrap record. lastSuccessfulScan and lastSuccessfulRadarCommit reflect previously verified data. No automated scan has been verified since bootstrap.",
   "writePathVerified": true,
@@ -659,6 +659,11 @@
     {
       "organization": "SalamAir (vendor registration)",
       "url": "https://www.salamair.com/en/contact-us/vendor-registration-form",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Air Macau (resmî satın alma platformu, ana sayfa bağlantısı)",
+      "url": "https://www.airmacau.com.mo/index.mo.html",
       "priority": "rotate"
     }
   ]
