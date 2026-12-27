@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
   "status": "ok",
-  "lastSuccessfulScan": "2026-12-27T01:40:50Z",
+  "lastSuccessfulScan": "2026-12-27T02:45:33Z",
   "lastSuccessfulRadarCommit": "1a59a1152b0f263f6cd73519699fea363710fa8f",
-  "lastSuccessfulHeartbeat": "2026-12-27T01:40:50Z",
+  "lastSuccessfulHeartbeat": "2026-12-27T02:45:33Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-27T01:40:50Z",
+  "lastRunCompletedAt": "2026-12-27T02:45:33Z",
   "lastRunResult": "no_change",
   "lastErrorType": "web_source_access",
   "lastErrorAt": "2026-12-26T19:50:57Z",
@@ -639,6 +639,11 @@
     {
       "organization": "Air France-KLM (One Procurement / Ariba RF events)",
       "url": "https://procurement.airfranceklm.com/procurement/en/pageStandard/Ariba.html",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Qantas Group (Procurement)",
+      "url": "https://www.qantas.com/en-gb/about-us/procurement",
       "priority": "rotate"
     }
   ]
