@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
   "status": "ok",
-  "lastSuccessfulScan": "2026-12-27T08:40:28Z",
+  "lastSuccessfulScan": "2026-12-27T09:48:11Z",
   "lastSuccessfulRadarCommit": "1a59a1152b0f263f6cd73519699fea363710fa8f",
-  "lastSuccessfulHeartbeat": "2026-12-27T08:40:28Z",
+  "lastSuccessfulHeartbeat": "2026-12-27T09:48:11Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-27T08:40:28Z",
+  "lastRunCompletedAt": "2026-12-27T09:48:11Z",
   "lastRunResult": "no_change",
   "lastErrorType": "source_verification_incomplete",
   "lastErrorAt": "2026-12-27T06:47:35Z",
@@ -669,6 +669,16 @@
     {
       "organization": "Camair-Co (Fransızca duyuru ve tedarikçi ilanları)",
       "url": "https://www.camair-co.cm/vol%20interieur/fr/annonces",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Somon Air (Rusça teknoloji ve satın alma ilanları)",
+      "url": "https://www.somonair.com/ru/tenders",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Somon Air (İngilizce ihale ilanları)",
+      "url": "https://www.somonair.com/en/tenders",
       "priority": "rotate"
     }
   ]
