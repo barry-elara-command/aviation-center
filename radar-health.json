@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
-  "status": "error",
-  "lastSuccessfulScan": "2026-12-27T05:49:31Z",
+  "status": "ok",
+  "lastSuccessfulScan": "2026-12-27T07:42:35Z",
   "lastSuccessfulRadarCommit": "1a59a1152b0f263f6cd73519699fea363710fa8f",
-  "lastSuccessfulHeartbeat": "2026-12-27T05:49:31Z",
+  "lastSuccessfulHeartbeat": "2026-12-27T07:42:35Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-27T06:47:35Z",
-  "lastRunResult": "error",
+  "lastRunCompletedAt": "2026-12-27T07:42:35Z",
+  "lastRunResult": "no_change",
   "lastErrorType": "source_verification_incomplete",
   "lastErrorAt": "2026-12-27T06:47:35Z",
   "lastErrorMessage": "Air Macau resmî satın alma platformu ana sayfada tespit edildi ancak web open/find okunabilir satır veya ilan bağlantısı döndürmedi; ilan listesi doğrulanamadı (HTTP kodu bildirilmedi). Radar verisi değiştirilmedi.",
@@ -664,6 +664,11 @@
     {
       "organization": "Air Macau (resmî satın alma platformu, ana sayfa bağlantısı)",
       "url": "https://www.airmacau.com.mo/index.mo.html",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Camair-Co (Fransızca duyuru ve tedarikçi ilanları)",
+      "url": "https://www.camair-co.cm/vol%20interieur/fr/annonces",
       "priority": "rotate"
     }
   ]
