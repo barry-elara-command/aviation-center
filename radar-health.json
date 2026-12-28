@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
-  "status": "error",
-  "lastSuccessfulScan": "2026-12-27T22:43:46Z",
+  "status": "ok",
+  "lastSuccessfulScan": "2026-12-28T00:47:04Z",
   "lastSuccessfulRadarCommit": "1a59a1152b0f263f6cd73519699fea363710fa8f",
-  "lastSuccessfulHeartbeat": "2026-12-27T22:43:46Z",
+  "lastSuccessfulHeartbeat": "2026-12-28T00:47:04Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-27T23:47:10Z",
-  "lastRunResult": "error",
+  "lastRunCompletedAt": "2026-12-28T00:47:04Z",
+  "lastRunResult": "no_change",
   "lastErrorType": "web_source_access",
   "lastErrorAt": "2026-12-27T23:47:10Z",
   "lastErrorMessage": "LOT Polish Airlines Lehçe tedarikçi/ihale sayfası açılırken web aracı Internal Error (URL not accessible) döndürdü; HTTP kodu verilmedi. İngilizce tedarikçi sayfası erişilebilir; Royal Brunei RFI son tarihi değişmedi, diğer adaylarda doğrulanmış yeni fırsat bulunmadı. radar.json korunmuştur.",
@@ -714,6 +714,11 @@
     {
       "organization": "Royal Air Maroc (Open tenders)",
       "url": "https://ram-esourcing.royalairmaroc.com/esop/guest/go/public/opportunity/current?customLoginPage=%2Fweb_en%2Flogin.html&locale=en_GB",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Solomon Airlines (careers and EOI document discovery)",
+      "url": "https://www.flysolomons.com/careers/",
       "priority": "rotate"
     }
   ]
