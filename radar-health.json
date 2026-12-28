@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
-  "status": "error",
-  "lastSuccessfulScan": "2026-12-28T00:47:04Z",
+  "status": "ok",
+  "lastSuccessfulScan": "2026-12-28T02:46:18Z",
   "lastSuccessfulRadarCommit": "1a59a1152b0f263f6cd73519699fea363710fa8f",
-  "lastSuccessfulHeartbeat": "2026-12-28T00:47:04Z",
+  "lastSuccessfulHeartbeat": "2026-12-28T02:46:18Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-28T01:46:32Z",
-  "lastRunResult": "error",
+  "lastRunCompletedAt": "2026-12-28T02:46:18Z",
+  "lastRunResult": "no_change",
   "lastErrorType": "web_source_access",
   "lastErrorAt": "2026-12-28T01:46:32Z",
   "lastErrorMessage": "Oman Air ReleasedRFPS.aspx resmî açık RFP bağlantısı web aracında Internal Error (URL not accessible) döndürdü; HTTP kodu verilmedi. Royal Brunei RFI son tarihi değişmedi; diğer adaylarda doğrulanmış yeni fırsat yok. radar.json korunmuştur.",
@@ -724,6 +724,11 @@
     {
       "organization": "Oman Air (Released RFPs; government-linked opportunity list)",
       "url": "https://e-procurement.omanair.com/Pages/ReleasedRFPS.aspx",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Air Astana Group (official procurement lots)",
+      "url": "https://tender.airastana.com/en/lots",
       "priority": "rotate"
     }
   ]
