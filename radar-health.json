@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
   "status": "ok",
-  "lastSuccessfulScan": "2026-12-28T11:45:50Z",
+  "lastSuccessfulScan": "2026-12-28T12:44:52Z",
   "lastSuccessfulRadarCommit": "1a59a1152b0f263f6cd73519699fea363710fa8f",
-  "lastSuccessfulHeartbeat": "2026-12-28T11:45:50Z",
+  "lastSuccessfulHeartbeat": "2026-12-28T12:44:52Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-28T11:45:50Z",
+  "lastRunCompletedAt": "2026-12-28T12:44:52Z",
   "lastRunResult": "no_change",
   "lastErrorType": "web_source_access",
   "lastErrorAt": "2026-12-28T01:46:32Z",
@@ -734,6 +734,11 @@
     {
       "organization": "EgyptAir Cargo (resmî ihale listesi)",
       "url": "https://egyptair-cargo.com/tender.aspx",
+      "priority": "rotate"
+    },
+    {
+      "organization": "HNA Group (云采购平台 / ihale ve tedarikçi merkezi)",
+      "url": "https://www.espb2b.com/",
       "priority": "rotate"
     }
   ]
