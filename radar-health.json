@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
   "status": "ok",
-  "lastSuccessfulScan": "2026-12-28T18:41:07Z",
+  "lastSuccessfulScan": "2026-12-28T19:44:15Z",
   "lastSuccessfulRadarCommit": "1a59a1152b0f263f6cd73519699fea363710fa8f",
-  "lastSuccessfulHeartbeat": "2026-12-28T18:41:07Z",
+  "lastSuccessfulHeartbeat": "2026-12-28T19:44:15Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-28T18:41:07Z",
+  "lastRunCompletedAt": "2026-12-28T19:44:15Z",
   "lastRunResult": "no_change",
   "lastErrorType": "web_source_access",
   "lastErrorAt": "2026-12-28T17:44:22Z",
@@ -739,6 +739,11 @@
     {
       "organization": "HNA Group (云采购平台 / ihale ve tedarikçi merkezi)",
       "url": "https://www.espb2b.com/",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Madagascar Airlines (English alternative official procurement hub)",
+      "url": "https://airmadagascar.com/en/informations/about-madagascar-airlines/procurements-opportunities",
       "priority": "rotate"
     }
   ]
