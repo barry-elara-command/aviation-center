@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScan": "2026-12-26T19:50:40Z",
+  "lastScan": "2026-12-29T11:45:08Z",
   "sourcesScanned": 360,
   "opportunities": [
     {
@@ -832,7 +832,7 @@
       "deadline": null,
       "detectedAt": "2026-12-16T04:40:01.474Z",
       "relevance": "Medium",
-      "summary": "BlueStar Air Group, Florida Sanford merkezli yolcu uçuşlarını 1 Nisan 2027'de başlatmayı hedefliyor. Şirket, ilk A320 uçağının temini ve işletilmesi için GlobalX ile niyet mektubu imzaladığını ve kendi FAA havayolu sertifikasını hedeflediğini bildiriyor. Uçuş ve bilet satışı henüz başlamadı; takvim ve filo hedefleri değişebilir.",
+      "summary": "BlueStar Air Group, Florida Sanford merkezli yolcu uçuşlarını önceki 1 Nisan 2027 hedefi yerine 1 Temmuz 2027'de iki Airbus A320 ile başlatmayı hedefliyor. Şirket, ilk A320'nin temini ve işletilmesi için GlobalX ile niyet mektubu imzaladığını ve kendi FAA havayolu sertifikasını hedeflediğini bildiriyor. Uçuş ve bilet satışı henüz başlamadı; takvim ve filo hedefleri değişebilir.",
       "products": [
         "Crane PAX",
         "Crane IBE",
@@ -862,6 +862,11 @@
           "date": null,
           "statement": "Şirket sitesi, yolcu havayolunun geliştirilmekte olduğunu ve bekleme listesinin uçuş rezervasyonu oluşturmadığını belirtiyor.",
           "url": "https://bluestarairgroup.com/"
+        },
+        {
+          "date": null,
+          "statement": "29 Aralık 2026 kontrolünde resmî yatırımcı sayfası ilk uçuş hedefini 1 Temmuz 2027 ve başlangıç filosunu iki A320 olarak güncelledi; GlobalX ilk uçak için niyet mektubu ve kendi FAA sertifikası hedefi devam ediyor. Tarihler kesinleşmiş değil.",
+          "url": "https://bluestarairgroup.com/investors"
         }
       ]
     },
