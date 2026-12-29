@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
   "status": "ok",
-  "lastSuccessfulScan": "2026-12-29T20:46:00Z",
-  "lastSuccessfulRadarCommit": "01c270224306973760d81d62c73485d8efbd7655",
-  "lastSuccessfulHeartbeat": "2026-12-29T20:46:00Z",
+  "lastSuccessfulScan": "2026-12-29T21:48:36Z",
+  "lastSuccessfulRadarCommit": "f72f57240b4e5a710aa7ecded0a900d8c0cf4016",
+  "lastSuccessfulHeartbeat": "2026-12-29T21:48:36Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-29T20:46:00Z",
-  "lastRunResult": "no_change",
+  "lastRunCompletedAt": "2026-12-29T21:48:36Z",
+  "lastRunResult": "updated",
   "lastErrorType": "source_access_error",
   "lastErrorAt": "2026-12-29T19:47:31Z",
   "lastErrorMessage": "Royal Air Maroc eSourcing açık ihaleler listesi web aracı tarafından erişilemez (Internal Error, HTTP kodu bildirilmedi). Royal Brunei RFI açık; incelenen diğer kaynaklarda doğrulanmış yeni fırsat yok. radar.json değiştirilmedi.",
@@ -764,6 +764,11 @@
     {
       "organization": "Air India Supplier Corner (güncel resmî bağlantı)",
       "url": "https://www.airindia.com/in/en/supplier-corner.html",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Uzbekistan Airways (ana ihale merkezi)",
+      "url": "https://corp.uzairways.com/en/press-center/tenders",
       "priority": "rotate"
     }
   ]
