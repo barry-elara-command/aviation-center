@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
-  "status": "ok",
+  "status": "error",
   "lastSuccessfulScan": "2026-12-29T16:49:09Z",
   "lastSuccessfulRadarCommit": "01c270224306973760d81d62c73485d8efbd7655",
   "lastSuccessfulHeartbeat": "2026-12-29T16:49:09Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-29T16:49:09Z",
-  "lastRunResult": "no_change",
+  "lastRunCompletedAt": "2026-12-29T17:47:10Z",
+  "lastRunResult": "error",
   "lastErrorType": "source_access_error",
-  "lastErrorAt": "2026-12-29T15:46:39Z",
-  "lastErrorMessage": "Web connector: JAL https://www.jal.com/en/about/client/ açılırken Internal Error (URL not accessible via this tool); HTTP kodu bildirilmedi. Alternatif resmî https://www.jal.com/en-jp/about/client/ arama sonucunda doğrulandı. Royal Brunei RFI açık; yeni uygun fırsat doğrulanmadı; radar.json korunmuştur.",
+  "lastErrorAt": "2026-12-29T17:47:10Z",
+  "lastErrorMessage": "Biman Bangladesh Airlines resmî Tender bağlantısı (https://biman.gov.bd/pages/tenders/) web aracında Internal Error: URL erişilemez; HTTP kodu bildirilmedi. Royal Brunei RFI açık, doğrulanmış yeni fırsat bulunmadı; radar.json değiştirilmedi.",
   "radarFile": "radar.json",
   "notes": "Bootstrap record. lastSuccessfulScan and lastSuccessfulRadarCommit reflect previously verified data. No automated scan has been verified since bootstrap.",
   "writePathVerified": true,
@@ -759,6 +759,11 @@
     {
       "organization": "Vietnam Airlines (English procurement information)",
       "url": "https://www.vietnamairlines.com/vn/en/vietnam-airlines/procurement/information",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Air India Supplier Corner (güncel resmî bağlantı)",
+      "url": "https://www.airindia.com/in/en/supplier-corner.html",
       "priority": "rotate"
     }
   ]
