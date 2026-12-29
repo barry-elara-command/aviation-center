@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastScan": "2026-12-29T11:45:08Z",
-  "sourcesScanned": 360,
+  "lastScan": "2026-12-29T21:48:25Z",
+  "sourcesScanned": 365,
   "opportunities": [
     {
       "id": "srilankan-ndc-offer-order-pss-transition-cpit-icb-05-25",
@@ -1348,6 +1348,60 @@
           "date": "2026-12-24",
           "statement": "Resmî yeniden ilan 23 Aralık 2026 23:59 Pekin saati başvuru son tarihini gösteriyor; süre doldu. Nihai teklif tarihi ve sonuç açıklanmış olarak doğrulanmadı.",
           "url": "https://pur.airchina.com.cn/en/001/001001/20261216/91aae47b-385f-44a1-af78-fa89c7c236c3.html"
+        }
+      ]
+    },
+    {
+      "id": "fly-dar-airlines-syria-startup",
+      "title": "Fly Dar Airlines — Suriye yolcu havayolu kuruluşu",
+      "organization": "Fly Dar Airlines",
+      "country": "Suriye",
+      "category": "Startup airline / Passenger operations",
+      "publishedDate": "2026-09-24",
+      "deadline": null,
+      "detectedAt": "2026-12-29T21:48:25Z",
+      "relevance": "Medium",
+      "summary": "Suriye Sivil Havacılık ve Hava Taşımacılığı Genel Kurumu, Fly Dar Airlines'a 24 Eylül 2026'da AOC teslim etti; devlet haber ajansı SANA bunu aynı gün doğruladı. Kurum başkanına göre düzenleyici, teknik ve operasyonel şartlar tamamlandı. Şirket yönetimi bölgesel ve Avrupa yolcu uçuşlarını hedeflediğini açıkladı. 22 Aralık 2026 güncellemeli bağımsız havayolu kaynağı şirketi hâlen planlama aşamasında gösteriyor. Ticari uçuş veya bilet satışının başladığına dair kanıt bulunmadı; kesin lansman tarihi ve filo bilinmiyor.",
+      "products": [
+        "Crane PAX",
+        "Crane IBE",
+        "Crane DCS",
+        "Crane WB"
+      ],
+      "sourceName": "Suriye Sivil Havacılık ve Hava Taşımacılığı Genel Kurumu açıklaması / SANA (devlet haber ajansı)",
+      "url": "https://sana.sy/en/syria/2345741/",
+      "official": true,
+      "status": "Pre-launch",
+      "procurementType": "Startup sales opportunity",
+      "commercialPriority": "P2",
+      "recommendation": "Monitor",
+      "incumbent": null,
+      "incumbentPss": null,
+      "incumbentDcs": null,
+      "contractEndBasis": "Bilinmiyor",
+      "renewalSignal": "AOC verilmiş; açık teknoloji ihalesi, sistem tedarikçisi veya sözleşme teyit edilmedi.",
+      "futureRationale": "Yolcu operasyonuna geçiş, rezervasyon ve biletleme, çevrimiçi satış, kalkış kontrolü ve ağırlık-denge işlevlerine potansiyel ihtiyaç oluşturur. Ürün eşleşmeleri olası operasyon gereksinimleridir; satın alma kararı veya ihale değildir.",
+      "qualificationNotes": "Güncel pre-launch durumu bağımsız 22 Aralık kaynağıyla destekleniyor; şirketin kendi güncel resmî lansman/rezervasyon sayfası doğrulanamadı. Lansman tarihi, filo, mevcut PSS ve yer hizmetleri modeli teyit edilmeli. Ticari adım öncesinde uygunluk ve yaptırım kontrolleri yapılmalı.",
+      "evidence": [
+        {
+          "date": "2026-09-24",
+          "statement": "SANA, sivil havacılık otoritesinin AOC teslimini doğruladı.",
+          "url": "https://sana.sy/en/syria/2345741/"
+        },
+        {
+          "date": "2026-09-24",
+          "statement": "Suriye devlet televizyonu, otorite başkanının düzenleyici, teknik ve operasyonel şartların tamamlandığı ve Şam Uluslararası Havalimanı'nın üs olduğu açıklamasını aktardı.",
+          "url": "https://alikhbariah.com/%D8%A8%D8%B9%D8%AF-%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%81%D9%84%D8%A7%D9%8A-%D8%AF%D8%A7%D8%B1-%D9%84%D9%84%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%AD%D8%B5%D9%84/"
+        },
+        {
+          "date": "2026-09-26",
+          "statement": "Genel müdür yardımcısı bölgesel ve Avrupa uçuşlarıyla başlayıp ağı genişletme planını açıkladı.",
+          "url": "https://www.sy-24.com/194741/"
+        },
+        {
+          "date": "2026-12-22",
+          "statement": "Bağımsız havayolu veritabanı hâlen Planned statüsü bildiriyor; lansman tarihi açıklanmamış.",
+          "url": "https://airlinehistory.co.uk/airline/fly-dar-airlines/"
         }
       ]
     }
