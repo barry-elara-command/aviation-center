@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
   "status": "ok",
-  "lastSuccessfulScan": "2026-12-30T11:46:06Z",
+  "lastSuccessfulScan": "2026-12-30T12:48:14Z",
   "lastSuccessfulRadarCommit": "f72f57240b4e5a710aa7ecded0a900d8c0cf4016",
-  "lastSuccessfulHeartbeat": "2026-12-30T11:46:06Z",
+  "lastSuccessfulHeartbeat": "2026-12-30T12:48:14Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-30T11:46:06Z",
+  "lastRunCompletedAt": "2026-12-30T12:48:14Z",
   "lastRunResult": "no_change",
   "lastErrorType": "SourceAccessError",
   "lastErrorAt": "2026-12-30T10:40:22Z",
@@ -774,6 +774,11 @@
     {
       "organization": "Tunisair (Fransa bölgesel güncel açık ihale listesi)",
       "url": "https://www.tunisair.com/fr-fr/appels-d-offres",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Caribbean Airlines (Current Tenders)",
+      "url": "https://procurement.caribbean-airlines.com/tender_status/current-tenders/",
       "priority": "rotate"
     }
   ]
