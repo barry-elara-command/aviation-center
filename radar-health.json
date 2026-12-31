@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
   "status": "ok",
-  "lastSuccessfulScan": "2026-12-31T19:43:45Z",
+  "lastSuccessfulScan": "2026-12-31T20:47:21Z",
   "lastSuccessfulRadarCommit": "f72f57240b4e5a710aa7ecded0a900d8c0cf4016",
-  "lastSuccessfulHeartbeat": "2026-12-31T19:43:45Z",
+  "lastSuccessfulHeartbeat": "2026-12-31T20:47:21Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-31T19:43:45Z",
+  "lastRunCompletedAt": "2026-12-31T20:47:21Z",
   "lastRunResult": "no_change",
   "lastErrorType": "SourceAccessError",
   "lastErrorAt": "2026-12-31T15:46:24Z",
@@ -799,6 +799,11 @@
     {
       "organization": "Lufthansa Group (buy:source, resmî tedarikçi kayıt ve ihale platformu)",
       "url": "https://buysource.app.lufthansa.com",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Cayman Airways (Cayman Islands Government resmî Bonfire kamu alım portalı)",
+      "url": "https://cayman.bonfirehub.com/portal/?tab=openOpportunities",
       "priority": "rotate"
     }
   ]
