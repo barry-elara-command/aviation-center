@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
   "status": "ok",
-  "lastSuccessfulScan": "2026-12-31T16:43:21Z",
+  "lastSuccessfulScan": "2026-12-31T17:43:49Z",
   "lastSuccessfulRadarCommit": "f72f57240b4e5a710aa7ecded0a900d8c0cf4016",
-  "lastSuccessfulHeartbeat": "2026-12-31T16:43:21Z",
+  "lastSuccessfulHeartbeat": "2026-12-31T17:43:49Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-31T16:43:21Z",
+  "lastRunCompletedAt": "2026-12-31T17:43:49Z",
   "lastRunResult": "no_change",
   "lastErrorType": "SourceAccessError",
   "lastErrorAt": "2026-12-31T15:46:24Z",
@@ -789,6 +789,11 @@
     {
       "organization": "Camair-Co (Kamerun Fransızca resmî duyuru merkezi)",
       "url": "https://camair-co.cm/CM/fr/annonces",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Korean Air (Korece resmî tedarikçi kayıt ve procurement iletişim merkezi)",
+      "url": "https://www.koreanair.com/contents/footer/about-us/sustainable-management/contribution/mutual-growth?hl=ko",
       "priority": "rotate"
     }
   ]
