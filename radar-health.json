@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
-  "status": "ok",
+  "status": "error",
   "lastSuccessfulScan": "2026-12-31T14:48:50Z",
   "lastSuccessfulRadarCommit": "f72f57240b4e5a710aa7ecded0a900d8c0cf4016",
   "lastSuccessfulHeartbeat": "2026-12-31T14:48:50Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-31T14:48:50Z",
-  "lastRunResult": "no_change",
-  "lastErrorType": "source_access_error",
-  "lastErrorAt": "2026-12-31T09:48:37Z",
-  "lastErrorMessage": "Web aracı Internal Error: Oman Air e-Procurement (LoginPage.aspx) ve Bahrain Tender Board 34/2026/GFG ilanı açılamadı; HTTP kodu bildirilmedi. Radar kayıtlarına dokunulmadı.",
+  "lastRunCompletedAt": "2026-12-31T15:46:24Z",
+  "lastRunResult": "error",
+  "lastErrorType": "SourceAccessError",
+  "lastErrorAt": "2026-12-31T15:46:24Z",
+  "lastErrorMessage": "Web open işlemi Camair-Co Fransızca duyuru sayfası ve Royal Brunei Singapur RFI sayfasında Internal Error (HTTP kodu bildirilmedi) döndürdü; RwandAir erişim doğrulama ekranı, Air Tanzania boş JavaScript kabuğu döndürdü. Alternatif resmî indeks sonuçlarında Royal Brunei RFI aynı tarihle doğrulandı; diğer açık teknoloji fırsatı doğrulanamadı. radar.json korunmuştur.",
   "radarFile": "radar.json",
   "notes": "Bootstrap record. lastSuccessfulScan and lastSuccessfulRadarCommit reflect previously verified data. No automated scan has been verified since bootstrap.",
   "writePathVerified": true,
@@ -784,6 +784,11 @@
     {
       "organization": "Garuda Indonesia (Sourcing/Bidding duyuru arşivi)",
       "url": "https://eproc.garuda-indonesia.com/webcontent/archive/announcement",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Camair-Co (Kamerun Fransızca resmî duyuru merkezi)",
+      "url": "https://camair-co.cm/CM/fr/annonces",
       "priority": "rotate"
     }
   ]
