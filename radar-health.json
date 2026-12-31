@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
   "status": "ok",
-  "lastSuccessfulScan": "2026-12-31T20:47:21Z",
+  "lastSuccessfulScan": "2026-12-31T21:48:14Z",
   "lastSuccessfulRadarCommit": "f72f57240b4e5a710aa7ecded0a900d8c0cf4016",
-  "lastSuccessfulHeartbeat": "2026-12-31T20:47:21Z",
+  "lastSuccessfulHeartbeat": "2026-12-31T21:48:14Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2026-12-31T20:47:21Z",
+  "lastRunCompletedAt": "2026-12-31T21:48:14Z",
   "lastRunResult": "no_change",
   "lastErrorType": "SourceAccessError",
   "lastErrorAt": "2026-12-31T15:46:24Z",
@@ -804,6 +804,11 @@
     {
       "organization": "Cayman Airways (Cayman Islands Government resmî Bonfire kamu alım portalı)",
       "url": "https://cayman.bonfirehub.com/portal/?tab=openOpportunities",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Cabo Verde Airlines (resmî TACV ihale ilanında belirtilen kamu satın alma portalı)",
+      "url": "http://mf.gov.cv/web/ecompras",
       "priority": "rotate"
     }
   ]
