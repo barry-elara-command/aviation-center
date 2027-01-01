@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastScan": "2026-12-29T21:48:25Z",
+  "lastScan": "2027-01-01T03:43:18Z",
   "sourcesScanned": 365,
   "opportunities": [
     {
@@ -403,7 +403,7 @@
       "deadline": null,
       "detectedAt": "2026-12-06T12:46:50.101Z",
       "relevance": "Medium",
-      "summary": "Gana hükümeti yeni ulusal havayolu için stratejik yatırımcı seçimini yürütüyor; Boeing ile filo planlama, uçak temini, finansman ve AOC desteği dahil operasyonel hazırlıkları görüşüyor. Proje henüz kuruluş aşamasında. Basında 2027'nin ilk çeyreği hedefi bildiriliyor; ortak ve filo henüz kesinleşmedi.",
+      "summary": "Gana hükümeti yeni ulusal havayolu için stratejik yatırımcı seçimini yürütüyor; Boeing ile filo planlama, uçak temini, finansman ve AOC desteği dahil operasyonel hazırlıkları görüşüyor. Proje henüz kuruluş aşamasında. Basında 2027'nin ilk çeyreği hedefi bildiriliyor; ortak ve filo henüz kesinleşmedi. 8 Aralık 2026 tarihinde Ulaştırma Bakanı, ulusal havayolunun kuruluşunun son aşamasını yürütmek üzere dört üyeli yeni başkanlık görev gücünü göreve başlattı; stratejik yatırımcı seçimi görevin kapsamındadır. AOC, filo, satış başlangıcı ve teknoloji ihalesi henüz doğrulanmadı.",
       "products": [
         "Crane PAX",
         "Crane IBE",
@@ -422,7 +422,7 @@
       "incumbentDcs": null,
       "contractEndBasis": "Bilinmiyor",
       "renewalSignal": "Teknoloji ihalesi veya sistem tedarikçisi açıklanmadı.",
-      "futureRationale": "Planlanan yolcu havayolunun rezervasyon, satış, check-in ve ağırlık denge sistemlerine ihtiyacı oluşabilir. Ortak seçimi, finansman ve satın alma kararları teyit edilmelidir.",
+      "futureRationale": "Planlanan yolcu havayolunun rezervasyon, satış, check-in ve ağırlık denge sistemlerine ihtiyacı oluşabilir. Ortak seçimi, finansman ve satın alma kararları teyit edilmelidir. Yeni görev gücü, yatırımcı seçimi aşamasını ilerletmekle görevlendirildi; teknoloji tedarik kararından önce karar vericilerle temas kurulması değerlendirilebilir.",
       "evidence": [
         {
           "date": "2026-11-25",
@@ -433,6 +433,11 @@
           "date": "2026-11-26",
           "statement": "Basında altı adayın değerlendirildiği ve 2027 ilk çeyrek hedefi bildirildi; hedef hükümet açıklamasında doğrulanmadı.",
           "url": "https://nairametrics.com/2026/11/26/ghana-shortlists-six-bidders-for-proposed-national-airline-project/"
+        },
+        {
+          "date": "2026-12-08",
+          "statement": "Gana hükümeti, yeni ulusal havayolunun kuruluş sürecinin son aşamasını ve stratejik yatırımcı seçimini yürütmek için dört kişilik yeni başkanlık görev gücünü göreve başlattığını açıkladı.",
+          "url": "https://www.isd.gov.gh/transport-minister-inaugurates-new-presidential-task-force/"
         }
       ]
     },
