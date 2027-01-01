@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
-  "status": "error",
-  "lastSuccessfulScan": "2027-01-01T16:44:24Z",
+  "status": "ok",
+  "lastSuccessfulScan": "2027-01-01T18:40:00Z",
   "lastSuccessfulRadarCommit": "bebbfeccd0d1199cf4d9cf6bd203b402e90d586b",
-  "lastSuccessfulHeartbeat": "2027-01-01T16:44:24Z",
+  "lastSuccessfulHeartbeat": "2027-01-01T18:40:00Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2027-01-01T17:41:48Z",
-  "lastRunResult": "error",
+  "lastRunCompletedAt": "2027-01-01T18:40:00Z",
+  "lastRunResult": "no_change",
   "lastErrorType": "source_access_error",
   "lastErrorAt": "2027-01-01T17:41:48Z",
   "lastErrorMessage": "Royal Brunei RFI: web open, Brunei ve Hong Kong resmî sayfalarında Internal Error / URL is not accessible via this tool (HTTP kodu bildirilmedi). Resmî indeks 29 Ocak 2027 17:00 son tarihini doğruluyor; canlı erişim doğrulanamadı.",
@@ -824,6 +824,16 @@
     {
       "organization": "Uzbekistan Airways (resmî havayolu ilanlarında belirtilen UZEX e-tender portalı)",
       "url": "https://etender.uzex.uz/home",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Virgin Australia (Work with us / supplier procurement)",
+      "url": "https://www.virginaustralia.com/nz/en/about-us/work-with-us/",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Jetstar (Accounts Payable and Procurement / Coupa)",
+      "url": "https://www.jetstar.com/nz/en/purchasing",
       "priority": "rotate"
     }
   ]
