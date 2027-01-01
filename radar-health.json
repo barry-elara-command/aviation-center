@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
-  "status": "error",
-  "lastSuccessfulScan": "2027-01-01T00:48:21Z",
+  "status": "ok",
+  "lastSuccessfulScan": "2027-01-01T02:42:04Z",
   "lastSuccessfulRadarCommit": "f72f57240b4e5a710aa7ecded0a900d8c0cf4016",
-  "lastSuccessfulHeartbeat": "2027-01-01T00:48:21Z",
+  "lastSuccessfulHeartbeat": "2027-01-01T02:42:04Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2027-01-01T01:46:22Z",
-  "lastRunResult": "error",
+  "lastRunCompletedAt": "2027-01-01T02:42:04Z",
+  "lastRunResult": "no_change",
   "lastErrorType": "source_access_error",
   "lastErrorAt": "2027-01-01T01:46:22Z",
   "lastErrorMessage": "Nepal Airlines Cargo Management System ihale ayrıntısı: resmî tender-notice bağlantısı web aracında Internal Error / URL not accessible döndürdü; HTTP kodu verilmedi. Açık durum ve son tarih doğrulanamadı. Royal Brunei kanonik resmî kaynak ile doğrulandı; radar.json değişmedi.",
@@ -809,6 +809,16 @@
     {
       "organization": "Cabo Verde Airlines (resmî TACV ihale ilanında belirtilen kamu satın alma portalı)",
       "url": "http://mf.gov.cv/web/ecompras",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Singapore Airlines (resmî IT ürün ve hizmet ihale ilanları)",
+      "url": "https://www.singaporeair.com/zh_CN/sg/about-us/invitation-to-tender/itd-tenders/",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Singapore Airlines (Procurement Department; SESAMi açık ihale ve teklif merkezi)",
+      "url": "https://www.singaporeair.com/zh_CN/sg/about-us/invitation-to-tender/csd-procurement/",
       "priority": "rotate"
     }
   ]
