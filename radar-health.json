@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
-  "status": "error",
-  "lastSuccessfulScan": "2027-01-01T22:49:08Z",
+  "status": "ok",
+  "lastSuccessfulScan": "2027-01-02T00:41:42Z",
   "lastSuccessfulRadarCommit": "bebbfeccd0d1199cf4d9cf6bd203b402e90d586b",
-  "lastSuccessfulHeartbeat": "2027-01-01T22:49:08Z",
+  "lastSuccessfulHeartbeat": "2027-01-02T00:41:42Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2027-01-01T23:48:37Z",
-  "lastRunResult": "error",
+  "lastRunCompletedAt": "2027-01-02T00:41:42Z",
+  "lastRunResult": "no_change",
   "lastErrorType": "source_access_error",
   "lastErrorAt": "2027-01-01T23:48:37Z",
   "lastErrorMessage": "Royal Air Maroc eSourcing açık ihale listesi: web open Internal Error / URL is not accessible via this tool; HTTP kodu bildirilmedi. Tunisair Fransızca sayfa erişim hatası İngilizce resmî liste ile giderildi. Royal Brunei RFI son tarihi değişmedi.",
@@ -834,6 +834,11 @@
     {
       "organization": "Jetstar (Accounts Payable and Procurement / Coupa)",
       "url": "https://www.jetstar.com/nz/en/purchasing",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Greater Bay Airlines (Cargo RFP page)",
+      "url": "https://www.greaterbay-airlines.com/th/en_TH/gba-partners/cargo-service.html",
       "priority": "rotate"
     }
   ]
