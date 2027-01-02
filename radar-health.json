@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "component": "ELARA Aviation Tender Radar",
-  "status": "ok",
+  "status": "error",
   "lastSuccessfulScan": "2027-01-02T07:46:04Z",
   "lastSuccessfulRadarCommit": "bebbfeccd0d1199cf4d9cf6bd203b402e90d586b",
   "lastSuccessfulHeartbeat": "2027-01-02T07:46:04Z",
   "lastRunStartedAt": null,
-  "lastRunCompletedAt": "2027-01-02T07:46:04Z",
-  "lastRunResult": "no_change",
+  "lastRunCompletedAt": "2027-01-02T08:47:45Z",
+  "lastRunResult": "error",
   "lastErrorType": "source_access_error",
-  "lastErrorAt": "2027-01-01T23:48:37Z",
-  "lastErrorMessage": "Royal Air Maroc eSourcing açık ihale listesi: web open Internal Error / URL is not accessible via this tool; HTTP kodu bildirilmedi. Tunisair Fransızca sayfa erişim hatası İngilizce resmî liste ile giderildi. Royal Brunei RFI son tarihi değişmedi.",
+  "lastErrorAt": "2027-01-02T08:47:45Z",
+  "lastErrorMessage": "Sichuan Airlines resmî ihale portalının ana sayfası ve alternatif liste URL'si web aracında Internal Error / URL erişilemiyor hatası verdi; güncel liste doğrulanamadı. Radar değiştirilmedi.",
   "radarFile": "radar.json",
   "notes": "Bootstrap record. lastSuccessfulScan and lastSuccessfulRadarCommit reflect previously verified data. No automated scan has been verified since bootstrap.",
   "writePathVerified": true,
@@ -849,6 +849,21 @@
     {
       "organization": "SWISS (Corporate Procurement / supplier inquiry)",
       "url": "https://www.swiss.com/corporate/en/company/about-us/procurement",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Shandong Airlines (采购公告 / procurement notices)",
+      "url": "https://www.sda.cn/channel/purchase/index.html",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Sichuan Airlines (招标系统 / tender portal)",
+      "url": "https://bid.sichuanair.com/",
+      "priority": "rotate"
+    },
+    {
+      "organization": "Shenzhen Airlines (电子采购平台 / supplier portal guide)",
+      "url": "https://www.shenzhenair.com/szair_B2C/velocity/module/User_Manual.htm",
       "priority": "rotate"
     }
   ]
